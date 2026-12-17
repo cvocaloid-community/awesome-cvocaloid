@@ -11,7 +11,7 @@
 7. [qqwqqk/Vocaloid.github.io](https://github.com/qqwqqk/Vocaloid.github.io) `★1 · TypeScript · tags: Audio & Assets, Community, Voicebank, Music` — vsinger music player
 8. [1449256968-dev/ace-studio-ling-tianyi](https://github.com/1449256968-dev/ace-studio-ling-tianyi) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Voicebank, MCP / Agent` — ACE Studio 中文歌声调教 Skill：乐正绫主唱、洛天依和声，含双声部案例与离线检查工具
 9. [koibi2/Vocaloid-singer-name-in-VSQX](https://github.com/koibi2/Vocaloid-singer-name-in-VSQX) `tags: Data & Tools, Audio & Assets, Voicebank` — Vocaloid歌手信息的对应表。vocaloid singer's name in vsqx(vocaloid3、4)。
-10. [LIGHT-just/luotianyi.github.io](https://github.com/LIGHT-just/luotianyi.github.io) `HTML · tags: Audio & Assets, Community, Voicebank` — 洛天依百科：单页资料站
+10. [LIGHT-just/luotianyi.github.io](https://github.com/LIGHT-just/luotianyi.github.io) `HTML · tags: Community, Audio & Assets, Voicebank` — 洛天依百科：单页资料站
 11. [mistrain1128/rainlove-opensource](https://github.com/mistrain1128/rainlove-opensource) `Python · tags: Audio & Assets, Voicebank, Music` — 洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜
 12. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
 13. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · tags: Audio & Assets, Community, Voicebank, Music` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选

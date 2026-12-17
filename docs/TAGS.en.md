@@ -8,11 +8,11 @@ Each tag has its own ranked document.
 | --- | --- |
 | [Desktop Pet](tags/desktop-pet.en.md) | 17 |
 | [Live2D](tags/live2d.en.md) | 20 |
-| [TTS & AI](tags/tts-ai.en.md) | 29 |
+| [TTS & AI](tags/tts-ai.en.md) | 28 |
 | [Theme & Skin](tags/theme-skin.en.md) | 35 |
 | [Data & Tools](tags/data-tools.en.md) | 25 |
-| [Game & Mod](tags/game-mod.en.md) | 22 |
-| [Audio & Assets](tags/audio-assets.en.md) | 50 |
+| [Game & Mod](tags/game-mod.en.md) | 21 |
+| [Audio & Assets](tags/audio-assets.en.md) | 49 |
 | [Community](tags/community-site.en.md) | 36 |
 | [Docs](tags/docs.en.md) | 4 |
 | [Minecraft](tags/minecraft.en.md) | 5 |
@@ -22,7 +22,7 @@ Each tag has its own ranked document.
 | [Wallpaper](tags/wallpaper.en.md) | 6 |
 | [Sticker](tags/sticker.en.md) | 4 |
 | [Web](tags/web.en.md) | 14 |
-| [AI Agent](tags/agent.en.md) | 9 |
+| [AI Agent](tags/agent.en.md) | 8 |
 | [Music](tags/music.en.md) | 25 |
 | [Countdown](tags/countdown.en.md) | 5 |
 | [Images](tags/image.en.md) | 3 |

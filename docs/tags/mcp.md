@@ -4,7 +4,7 @@
 
 1. [SheepLiu712/Agent-LuoTianyi](https://github.com/SheepLiu712/Agent-LuoTianyi) `★106 · Python · 标签: 语音合成与对话 AI, 音频·乐谱·素材, MCP / Agent 插件, AI Agent` — 虚拟歌手洛天依（Luo Tianyi）智能对话Agent。
 2. [lty-hongsejinwei/dsh-luotianyi-skin](https://github.com/lty-hongsejinwei/dsh-luotianyi-skin) `★12 · JavaScript · 标签: 主题·美化·壁纸, MCP / Agent 插件` — 洛天依主题皮肤 for DeepSeek Harness (DSH) — /洛天依和雅音宫羽 #66CCFF
-3. [qifanmaker/LuoTianyi-Agent](https://github.com/qifanmaker/LuoTianyi-Agent) `★8 · Python · 标签: Live2D, 语音合成与对话 AI, GPT-SoVITS, MCP / Agent 插件, AI Agent` — LuoTianyi-Agent with LLM, GPT-SoVITS, Live2D
+3. [qifanmaker/LuoTianyi-Agent](https://github.com/qifanmaker/LuoTianyi-Agent) `★8 · Python · 标签: 语音合成与对话 AI, Live2D, GPT-SoVITS, MCP / Agent 插件, AI Agent` — LuoTianyi-Agent with LLM, GPT-SoVITS, Live2D
 4. [ChinaYosh007/LuoTianYi-pet](https://github.com/ChinaYosh007/LuoTianYi-pet) `★5 · 标签: 桌面宠物, MCP / Agent 插件` — New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\pets" / Out-Null
 5. [luotianyi-dev/luotianyi-wordpress-librelive2d](https://github.com/luotianyi-dev/luotianyi-wordpress-librelive2d) `★4 · PHP · 标签: Live2D, MCP / Agent 插件` — 开源的 Wordpress Live2D 插件
 6. [MUKEKANN/Luo-Agent](https://github.com/MUKEKANN/Luo-Agent) `★4 · TypeScript · 标签: 语音合成与对话 AI, 主题·美化·壁纸, MCP / Agent 插件, AI Agent` — 洛天依风格的本地桌面 AI Agent 实验项目
@@ -14,8 +14,8 @@
 10. [zb23333ww/astrbot_plugin_vsinger_gacha](https://github.com/zb23333ww/astrbot_plugin_vsinger_gacha) `★2 · Python · 标签: 语音合成与对话 AI, 游戏·模组·硬件, 社区站点与服务, MCP / Agent 插件` — B站收藏集抽卡 · AstrBot 移植版（Pillow 渲染，积分与 Azure 打卡互通）
 11. [Abc133123/LTYAI-Agent](https://github.com/Abc133123/LTYAI-Agent) `★1 · Python · 标签: 语音合成与对话 AI, MCP / Agent 插件, AI Agent` — 洛天依AI基于现代AI技术制作的脚本 让你第一时间知道怎么实现LTYAI-ASI目标
 12. [HuTao71566/dsh-skin-tianyi-azure](https://github.com/HuTao71566/dsh-skin-tianyi-azure) `★1 · JavaScript · 标签: 主题·美化·壁纸, MCP / Agent 插件` — DeepSeek Harness洛天依皮肤
-13. [jinyiwei2012/Luo-Sandbox](https://github.com/jinyiwei2012/Luo-Sandbox) `★1 · Java · 标签: 语音合成与对话 AI, 游戏·模组·硬件, 社区站点与服务, Minecraft, MCP / Agent 插件` — 让洛天依在 Minecraft 中生活：Agent-LuoTianyi 深度绑定的 Forge 1.20.1 服务端居民与世界集成蓝本（MIT，尚未实现）
-14. [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python · 标签: 桌面宠物, Live2D, 语音合成与对话 AI, 数据·知识库·工具链, MCP / Agent 插件` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
+13. [jinyiwei2012/Luo-Sandbox](https://github.com/jinyiwei2012/Luo-Sandbox) `★1 · Java · 标签: 游戏·模组·硬件, 语音合成与对话 AI, 社区站点与服务, Minecraft, MCP / Agent 插件` — 让洛天依在 Minecraft 中生活：Agent-LuoTianyi 深度绑定的 Forge 1.20.1 服务端居民与世界集成蓝本（MIT，尚未实现）
+14. [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python · 标签: 语音合成与对话 AI, 桌面宠物, Live2D, 数据·知识库·工具链, MCP / Agent 插件` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
 15. [zb23333ww/koishi-plugin-vsinger-gacha](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha) `★1 · JavaScript · 标签: 游戏·模组·硬件, 社区站点与服务, MCP / Agent 插件` — 基于js的一套VSinger b站收藏集模拟抽卡插件
 16. [1449256968-dev/ace-studio-ling-tianyi](https://github.com/1449256968-dev/ace-studio-ling-tianyi) `Python · 标签: 语音合成与对话 AI, 数据·知识库·工具链, 音频·乐谱·素材, 声库与调教, MCP / Agent 插件` — ACE Studio 中文歌声调教 Skill：乐正绫主唱、洛天依和声，含双声部案例与离线检查工具
 17. [Aoi-Karlin/astrbot_plugin_luoyiba](https://github.com/Aoi-Karlin/astrbot_plugin_luoyiba) `Python · 标签: 语音合成与对话 AI, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件, 音乐作品` — 洛一把 · 中V 猜曲：内置洛天依入门曲库与经典曲目预设

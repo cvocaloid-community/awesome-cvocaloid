@@ -8,11 +8,11 @@
 | --- | --- |
 | [桌面宠物](tags/desktop-pet.md) | 17 |
 | [Live2D](tags/live2d.md) | 20 |
-| [语音合成与对话 AI](tags/tts-ai.md) | 29 |
+| [语音合成与对话 AI](tags/tts-ai.md) | 28 |
 | [主题·美化·壁纸](tags/theme-skin.md) | 35 |
 | [数据·知识库·工具链](tags/data-tools.md) | 25 |
-| [游戏·模组·硬件](tags/game-mod.md) | 22 |
-| [音频·乐谱·素材](tags/audio-assets.md) | 50 |
+| [游戏·模组·硬件](tags/game-mod.md) | 21 |
+| [音频·乐谱·素材](tags/audio-assets.md) | 49 |
 | [社区站点与服务](tags/community-site.md) | 36 |
 | [教程与文档](tags/docs.md) | 4 |
 | [Minecraft](tags/minecraft.md) | 5 |
@@ -22,7 +22,7 @@
 | [壁纸与主题](tags/wallpaper.md) | 6 |
 | [表情包](tags/sticker.md) | 4 |
 | [Web 前端](tags/web.md) | 14 |
-| [AI Agent](tags/agent.md) | 9 |
+| [AI Agent](tags/agent.md) | 8 |
 | [音乐作品](tags/music.md) | 25 |
 | [纪念与倒计时](tags/countdown.md) | 5 |
 | [图像素材](tags/image.md) | 3 |
