@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "org": "cvocaloid-community",
+  "main": "awesome-cvocaloid",
+  "subrepos": [
+    {
+      "character": "luotianyi",
+      "zh": "洛天依",
+      "en": "Luo Tianyi",
+      "group": "Vsinger",
+      "repo": "awesome-luotianyi",
+      "color": "#66CCFF"
+    },
+    {
+      "character": "lezhengling",
+      "zh": "乐正绫",
+      "en": "Yuezheng Ling",
+      "group": "Vsinger",
+      "repo": "awesome-lezhengling",
+      "color": "#EE0000"
+    },
+    {
+      "character": "yanhe",
+      "zh": "言和",
+      "en": "Yan He",
+      "group": "Vsinger",
+      "repo": "awesome-yanhe",
+      "color": "#00FFCC"
+    },
+    {
+      "character": "lezhenglongya",
+      "zh": "乐正龙牙",
+      "en": "Yuezheng Longya",
+      "group": "Vsinger",
+      "repo": "awesome-lezhenglongya",
+      "color": "#00A0A0"
+    },
+    {
+      "character": "zhiyumoke",
+      "zh": "徵羽摩柯",
+      "en": "Zhiyu Moke",
+      "group": "Vsinger",
+      "repo": "awesome-zhiyumoke",
+      "color": "#1E90FF"
+    },
+    {
+      "character": "moqingxian",
+      "zh": "墨清弦",
+      "en": "Mo Qingxian",
+      "group": "Vsinger",
+      "repo": "awesome-moqingxian",
+      "color": "#8A2BE2"
+    },
+    {
+      "character": "xingchen",
+      "zh": "星尘",
+      "en": "Xingchen",
+      "group": "五维介质",
+      "repo": "awesome-xingchen",
+      "color": "#9B59B6"
+    },
+    {
+      "character": "chiyu",
+      "zh": "赤羽",
+      "en": "Chiyu",
+      "group": "五维介质",
+      "repo": "awesome-chiyu",
+      "color": "#E74C3C"
+    },
+    {
+      "character": "shian",
+      "zh": "诗岸",
+      "en": "Shian",
+      "group": "五维介质",
+      "repo": "awesome-shian",
+      "color": "#3498DB"
+    },
+    {
+      "character": "haiyi",
+      "zh": "海伊",
+      "en": "Haiyi",
+      "group": "五维介质",
+      "repo": "awesome-haiyi",
+      "color": "#1ABC9C"
+    },
+    {
+      "character": "cangqiong",
+      "zh": "苍穹",
+      "en": "Cangqiong",
+      "group": "五维介质",
+      "repo": "awesome-cangqiong",
+      "color": "#2C3E50"
+    },
+    {
+      "character": "xinhua",
+      "zh": "心华",
+      "en": "Xin Hua",
+      "group": "独立",
+      "repo": "awesome-xinhua",
+      "color": "#FFB6C1"
+    },
+    {
+      "character": "other",
+      "zh": "其他中V角色",
+      "en": "Other Chinese Vocaloids",
+      "group": "其他",
+      "repo": "awesome-cvocaloid-others",
+      "color": "#95A5A6"
+    }
+  ]
+}

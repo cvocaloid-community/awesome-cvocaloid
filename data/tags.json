@@ -1,0 +1,473 @@
+{
+  "version": 1,
+  "tags": [
+    {
+      "id": "desktop-pet",
+      "zh": "桌面宠物",
+      "en": "Desktop Pet",
+      "kind": "topic",
+      "order": 1,
+      "keywords": [
+        "桌宠",
+        "desktop pet",
+        "desktoppet",
+        "pet",
+        "看板娘",
+        "宠物",
+        "companion",
+        "桌搭",
+        "mascot",
+        "悬浮",
+        "floating",
+        "陪伴"
+      ]
+    },
+    {
+      "id": "live2d",
+      "zh": "Live2D",
+      "en": "Live2D",
+      "kind": "topic",
+      "order": 2,
+      "keywords": [
+        "live2d",
+        "live 2d",
+        "模型",
+        "model",
+        "widget",
+        "mascot",
+        "动作",
+        "mmd",
+        "vtuber",
+        "骨骼",
+        "贴图",
+        "texture"
+      ]
+    },
+    {
+      "id": "tts-ai",
+      "zh": "语音合成与对话 AI",
+      "en": "TTS & AI",
+      "kind": "topic",
+      "order": 3,
+      "keywords": [
+        "tts",
+        "gpt-sovits",
+        "sovits",
+        "语音",
+        "voice",
+        "声线",
+        "chatbot",
+        "对话",
+        "agent",
+        "llm",
+        "大模型",
+        "推理",
+        "vits",
+        "rvc",
+        "diffsinger",
+        "chat",
+        "模型",
+        "bot",
+        "识别"
+      ]
+    },
+    {
+      "id": "theme-skin",
+      "zh": "主题·美化·壁纸",
+      "en": "Theme & Skin",
+      "kind": "topic",
+      "order": 4,
+      "keywords": [
+        "theme",
+        "skin",
+        "皮肤",
+        "主题",
+        "壁纸",
+        "wallpaper",
+        "grub",
+        "表盘",
+        "watchface",
+        "美化",
+        "配色",
+        "sticker",
+        "表情包",
+        "chrome",
+        "浏览器",
+        "启动器",
+        "pcl",
+        "桌面",
+        "desktop",
+        "图标",
+        "icon",
+        "鼠标",
+        "cursor"
+      ]
+    },
+    {
+      "id": "data-tools",
+      "zh": "数据·知识库·工具链",
+      "en": "Data & Tools",
+      "kind": "topic",
+      "order": 5,
+      "keywords": [
+        "数据库",
+        "database",
+        "dataset",
+        "wiki",
+        "知识",
+        "tool",
+        "工具",
+        "parser",
+        "解析",
+        "歌词",
+        "lyric",
+        "统计",
+        "scraper",
+        "爬虫",
+        "数据",
+        "statistics",
+        "列表",
+        "list",
+        "排行",
+        "rank",
+        "索引",
+        "index",
+        "收集",
+        "collection",
+        "整理"
+      ]
+    },
+    {
+      "id": "game-mod",
+      "zh": "游戏·模组·硬件",
+      "en": "Game & Mod",
+      "kind": "topic",
+      "order": 6,
+      "keywords": [
+        "mod",
+        "game",
+        "游戏",
+        "minecraft",
+        "pcb",
+        "硬件",
+        "桌游",
+        "fabric",
+        "音游",
+        "rhythm",
+        "card",
+        "实体",
+        "我的世界",
+        "forge",
+        "整合包",
+        "资源包"
+      ]
+    },
+    {
+      "id": "audio-assets",
+      "zh": "音频·乐谱·素材",
+      "en": "Audio & Assets",
+      "kind": "topic",
+      "order": 7,
+      "keywords": [
+        "audio",
+        "music",
+        "音乐",
+        "乐谱",
+        "midi",
+        "vocaloid",
+        "声库",
+        "voicebank",
+        "vsqx",
+        "工程",
+        "混音",
+        "cover",
+        "ust",
+        "钢琴",
+        "piano",
+        "曲",
+        "歌",
+        "mp3",
+        "wav",
+        "音频",
+        "sound",
+        "bgm",
+        "乐"
+      ]
+    },
+    {
+      "id": "community-site",
+      "zh": "社区站点与服务",
+      "en": "Community",
+      "kind": "topic",
+      "order": 8,
+      "keywords": [
+        "blog",
+        "博客",
+        "site",
+        "website",
+        "社区",
+        "服务",
+        "api",
+        "bot",
+        "机器人",
+        "qq",
+        "discord",
+        "导航",
+        "站点",
+        "网站",
+        "主页",
+        "homepage",
+        "站",
+        "fanclub",
+        "粉丝"
+      ]
+    },
+    {
+      "id": "docs",
+      "zh": "教程与文档",
+      "en": "Docs",
+      "kind": "topic",
+      "order": 9,
+      "keywords": [
+        "教程",
+        "文档",
+        "doc",
+        "docs",
+        "tutorial",
+        "guide",
+        "手册",
+        "learning",
+        "示例",
+        "说明"
+      ]
+    },
+    {
+      "id": "minecraft",
+      "zh": "Minecraft",
+      "en": "Minecraft",
+      "kind": "feature",
+      "order": 10,
+      "keywords": [
+        "minecraft",
+        "我的世界",
+        "forge",
+        "fabric",
+        "mcmod",
+        "资源包"
+      ]
+    },
+    {
+      "id": "gptsovits",
+      "zh": "GPT-SoVITS",
+      "en": "GPT-SoVITS",
+      "kind": "feature",
+      "order": 11,
+      "keywords": [
+        "gpt-sovits",
+        "gptsovits",
+        "sovits"
+      ]
+    },
+    {
+      "id": "voicebank",
+      "zh": "声库与调教",
+      "en": "Voicebank",
+      "kind": "feature",
+      "order": 12,
+      "keywords": [
+        "声库",
+        "voicebank",
+        "vsqx",
+        "ust",
+        "svp",
+        "调教",
+        "vocaloid",
+        "ace studio",
+        "x studio",
+        "openutau",
+        "diffsinger"
+      ]
+    },
+    {
+      "id": "mcp",
+      "zh": "MCP / Agent 插件",
+      "en": "MCP / Agent",
+      "kind": "feature",
+      "order": 13,
+      "keywords": [
+        "mcp",
+        "agent",
+        "插件",
+        "plugin",
+        "skill",
+        "dsh",
+        "claude code",
+        "codex"
+      ]
+    },
+    {
+      "id": "wallpaper",
+      "zh": "壁纸与主题",
+      "en": "Wallpaper",
+      "kind": "feature",
+      "order": 14,
+      "keywords": [
+        "壁纸",
+        "wallpaper",
+        "主题包",
+        "theme pack",
+        "grub",
+        "plymouth"
+      ]
+    },
+    {
+      "id": "sticker",
+      "zh": "表情包",
+      "en": "Sticker",
+      "kind": "feature",
+      "order": 15,
+      "keywords": [
+        "表情包",
+        "sticker",
+        "表情",
+        "emoji",
+        "pack"
+      ]
+    },
+    {
+      "id": "web",
+      "zh": "Web 前端",
+      "en": "Web",
+      "kind": "feature",
+      "order": 16,
+      "keywords": [
+        "html",
+        "css",
+        "javascript",
+        "typescript",
+        "react",
+        "vue",
+        "网页",
+        "前端",
+        "website",
+        "web"
+      ]
+    },
+    {
+      "id": "agent",
+      "zh": "AI Agent",
+      "en": "AI Agent",
+      "kind": "feature",
+      "order": 17,
+      "keywords": [
+        "agent",
+        "chatbot",
+        "对话",
+        "llm",
+        "大模型",
+        "prompt",
+        "提示词"
+      ]
+    },
+    {
+      "id": "music",
+      "zh": "音乐作品",
+      "en": "Music",
+      "kind": "feature",
+      "order": 18,
+      "keywords": [
+        "music",
+        "音乐",
+        "歌曲",
+        "单曲",
+        "专辑",
+        "album",
+        "song",
+        "翻唱",
+        "cover",
+        "pv",
+        "mv",
+        "合唱",
+        "曲"
+      ]
+    },
+    {
+      "id": "countdown",
+      "zh": "纪念与倒计时",
+      "en": "Countdown",
+      "kind": "feature",
+      "order": 19,
+      "keywords": [
+        "countdown",
+        "倒计时",
+        "生日",
+        "纪念",
+        "birthday",
+        "周年"
+      ]
+    },
+    {
+      "id": "image",
+      "zh": "图像素材",
+      "en": "Images",
+      "kind": "feature",
+      "order": 20,
+      "keywords": [
+        "image",
+        "图片",
+        "图集",
+        "插画",
+        "illustration",
+        "立绘",
+        "壁纸集",
+        "png",
+        "jpg"
+      ]
+    },
+    {
+      "id": "hardware",
+      "zh": "硬件与实体",
+      "en": "Hardware",
+      "kind": "feature",
+      "order": 21,
+      "keywords": [
+        "pcb",
+        "硬件",
+        "arduino",
+        "esp32",
+        "键盘",
+        "手表",
+        "watch",
+        "表盘",
+        "实体"
+      ]
+    },
+    {
+      "id": "game",
+      "zh": "游戏",
+      "en": "Game",
+      "kind": "feature",
+      "order": 22,
+      "keywords": [
+        "game",
+        "游戏",
+        "音游",
+        "rhythm",
+        "小游戏",
+        "unity",
+        "godot",
+        "pygame",
+        "贪吃蛇",
+        "数独"
+      ]
+    },
+    {
+      "id": "other",
+      "zh": "其他",
+      "en": "Other",
+      "kind": "feature",
+      "order": 99,
+      "keywords": []
+    }
+  ]
+}

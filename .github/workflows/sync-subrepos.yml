@@ -1,0 +1,53 @@
+name: sync-subrepos
+
+# Pulls every sub-repo's listed.json into data/aggregate.json and re-renders the main
+# index. Runs hourly; the sub-repos do the scanning, this only aggregates.
+on:
+  schedule:
+    - cron: "43 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync sub-repos
+        env:
+          GITHUB_TOKEN: ${{ secrets.CV_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-subrepos.mjs
+
+      - name: Render index
+        run: node scripts/render-readme.mjs --main --site https://cvocaloid-community.github.io/awesome-cvocaloid/
+
+      - name: Build site
+        run: node scripts/build-site.mjs
+
+      - name: Unit tests
+        run: node --test "tests/*.test.mjs"
+
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- data docs README.md README_EN.md
+          if git diff --cached --quiet; then echo 'no change'; exit 0; fi
+          git commit -q -m 'chore(sync): aggregate sub-repos [skip ci]'
+          git push

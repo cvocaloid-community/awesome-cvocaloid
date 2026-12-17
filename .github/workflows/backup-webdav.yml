@@ -1,0 +1,84 @@
+name: backup-webdav
+
+# Daily off-site backup of every repo in the org: source tree, issues, discussions.
+#
+# GitHub holds the canonical copy and Software Heritage holds the Git history, so this is
+# a third location rather than the only one. The manifest is written last: its presence is
+# what marks a day's backup complete, so a partial run leaves no manifest behind.
+on:
+  schedule:
+    - cron: "10 4 * * *"
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "备份日期目录（YYYY-MM-DD，留空为今天）"
+        required: false
+        default: ""
+        type: string
+      dry_run:
+        description: "演练模式：不实际上传"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  issues: read
+  discussions: read
+
+concurrency:
+  group: backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # The backup script archives the working copies under /tmp, which only exist when a
+      # bootstrap run left them. Clone them here so a fresh runner still has source.
+      - name: Prepare working copies
+        env:
+          GH_TOKEN: ${{ secrets.CV_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/cvocaloid-push
+          node -e "
+            const fs=require('fs');
+            const subs=JSON.parse(fs.readFileSync('data/subrepos.json','utf8')).subrepos;
+            console.log(subs.map(s=>s.repo).join('\\n'));
+          " > /tmp/repos.txt
+          echo 'awesome-cvocaloid' >> /tmp/repos.txt
+          while read -r repo; do
+            [ -z "$repo" ] && continue
+            git clone --quiet --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/cvocaloid-community/${repo}.git" "/tmp/cvocaloid-push/${repo}" || echo "::warning::clone failed: ${repo}"
+          done < /tmp/repos.txt
+
+      - name: Backup to WebDAV
+        env:
+          GITHUB_TOKEN: ${{ secrets.CV_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          WEBDAV_URL: ${{ secrets.WEBDAV_URL }}
+          WEBDAV_USERNAME: ${{ secrets.WEBDAV_USERNAME }}
+          WEBDAV_PASSWORD: ${{ secrets.WEBDAV_PASSWORD }}
+          DAY: ${{ github.event.inputs.day || '' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          args=()
+          if [ -n "${DAY}" ]; then args+=(--day "${DAY}"); fi
+          if [ "${DRY_RUN}" = "true" ]; then args+=(--dry-run); fi
+          node scripts/backup-webdav.mjs "${args[@]}"
+
+      - name: Report
+        if: always()
+        run: |
+          echo "### backup-webdav" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "- outcome: ${{ job.status }}" >> "$GITHUB_STEP_SUMMARY"

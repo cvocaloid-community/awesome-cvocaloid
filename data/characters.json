@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "luotianyi",
+      "zh": "洛天依",
+      "en": "Luo Tianyi",
+      "repo": "awesome-luotianyi",
+      "group": "Vsinger",
+      "color": "#66CCFF",
+      "aliases": [
+        "洛天依",
+        "乐天依",
+        "天依",
+        "Luo Tianyi",
+        "Luo Tanyi",
+        "LuoTianyi",
+        "luotianyi",
+        "天依craft",
+        "tianyicraft",
+        "66ccff",
+        "tianyi"
+      ],
+      "queries": [
+        "洛天依",
+        "luotianyi",
+        "\"Luo Tianyi\"",
+        "tianyicraft"
+      ]
+    },
+    {
+      "id": "lezhengling",
+      "zh": "乐正绫",
+      "en": "Yuezheng Ling",
+      "repo": "awesome-lezhengling",
+      "group": "Vsinger",
+      "color": "#EE0000",
+      "aliases": [
+        "乐正绫",
+        "樂正綾",
+        "Yuezheng Ling",
+        "yuezhengling",
+        "lezhengling",
+        "阿绫",
+        "绫"
+      ],
+      "queries": [
+        "乐正绫",
+        "lezhengling"
+      ]
+    },
+    {
+      "id": "yanhe",
+      "zh": "言和",
+      "en": "Yan He",
+      "repo": "awesome-yanhe",
+      "group": "Vsinger",
+      "color": "#00FFCC",
+      "aliases": [
+        "言和",
+        "Yan He",
+        "yanhe"
+      ],
+      "queries": [
+        "言和",
+        "yanhe"
+      ]
+    },
+    {
+      "id": "lezhenglongya",
+      "zh": "乐正龙牙",
+      "en": "Yuezheng Longya",
+      "repo": "awesome-lezhenglongya",
+      "group": "Vsinger",
+      "color": "#00A0A0",
+      "aliases": [
+        "乐正龙牙",
+        "樂正龍牙",
+        "Yuezheng Longya",
+        "lezhenglongya",
+        "龙牙"
+      ],
+      "queries": [
+        "乐正龙牙",
+        "lezhenglongya"
+      ]
+    },
+    {
+      "id": "zhiyumoke",
+      "zh": "徵羽摩柯",
+      "en": "Zhiyu Moke",
+      "repo": "awesome-zhiyumoke",
+      "group": "Vsinger",
+      "color": "#1E90FF",
+      "aliases": [
+        "徵羽摩柯",
+        "征羽摩柯",
+        "Zhiyu Moke",
+        "zhiyumoke",
+        "摩柯"
+      ],
+      "queries": [
+        "徵羽摩柯",
+        "zhiyumoke"
+      ]
+    },
+    {
+      "id": "moqingxian",
+      "zh": "墨清弦",
+      "en": "Mo Qingxian",
+      "repo": "awesome-moqingxian",
+      "group": "Vsinger",
+      "color": "#8A2BE2",
+      "aliases": [
+        "墨清弦",
+        "Mo Qingxian",
+        "moqingxian",
+        "清弦"
+      ],
+      "queries": [
+        "墨清弦",
+        "moqingxian"
+      ]
+    },
+    {
+      "id": "xingchen",
+      "zh": "星尘",
+      "en": "Xingchen",
+      "repo": "awesome-xingchen",
+      "group": "五维介质",
+      "color": "#9B59B6",
+      "aliases": [
+        "星尘",
+        "星塵",
+        "Xingchen",
+        "xingchen",
+        "Infinity"
+      ],
+      "queries": [
+        "星尘",
+        "xingchen"
+      ]
+    },
+    {
+      "id": "chiyu",
+      "zh": "赤羽",
+      "en": "Chiyu",
+      "repo": "awesome-chiyu",
+      "group": "五维介质",
+      "color": "#E74C3C",
+      "aliases": [
+        "赤羽",
+        "Chiyu",
+        "chiyu"
+      ],
+      "queries": [
+        "赤羽",
+        "chiyu"
+      ]
+    },
+    {
+      "id": "shian",
+      "zh": "诗岸",
+      "en": "Shian",
+      "repo": "awesome-shian",
+      "group": "五维介质",
+      "color": "#3498DB",
+      "aliases": [
+        "诗岸",
+        "詩岸",
+        "Shian",
+        "shian"
+      ],
+      "queries": [
+        "诗岸",
+        "shian"
+      ]
+    },
+    {
+      "id": "haiyi",
+      "zh": "海伊",
+      "en": "Haiyi",
+      "repo": "awesome-haiyi",
+      "group": "五维介质",
+      "color": "#1ABC9C",
+      "aliases": [
+        "海伊",
+        "Haiyi",
+        "haiyi"
+      ],
+      "queries": [
+        "海伊",
+        "haiyi"
+      ]
+    },
+    {
+      "id": "cangqiong",
+      "zh": "苍穹",
+      "en": "Cangqiong",
+      "repo": "awesome-cangqiong",
+      "group": "五维介质",
+      "color": "#2C3E50",
+      "aliases": [
+        "苍穹",
+        "蒼穹",
+        "Cangqiong",
+        "cangqiong"
+      ],
+      "queries": [
+        "苍穹",
+        "cangqiong"
+      ]
+    },
+    {
+      "id": "xinhua",
+      "zh": "心华",
+      "en": "Xin Hua",
+      "repo": "awesome-xinhua",
+      "group": "独立",
+      "color": "#FFB6C1",
+      "aliases": [
+        "心华",
+        "心華",
+        "Xin Hua",
+        "xinhua"
+      ],
+      "queries": [
+        "心华",
+        "xinhua"
+      ]
+    }
+  ],
+  "other": {
+    "id": "other",
+    "zh": "其他中V角色",
+    "en": "Other Chinese Vocaloids",
+    "repo": "awesome-cvocaloid-others",
+    "group": "其他",
+    "color": "#95A5A6"
+  }
+}

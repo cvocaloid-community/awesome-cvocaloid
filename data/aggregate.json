@@ -1,0 +1,3075 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-17T04:22:55.649Z",
+  "total": 121,
+  "sources": [
+    {
+      "repo": "awesome-luotianyi",
+      "sha": "500a535",
+      "entries": 121,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-lezhengling",
+      "sha": "f1f86ee",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-yanhe",
+      "sha": "e7257da",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-lezhenglongya",
+      "sha": "6e628d0",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-zhiyumoke",
+      "sha": "d93efcd",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-moqingxian",
+      "sha": "2bb414a",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-xingchen",
+      "sha": "4dcd87f",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-chiyu",
+      "sha": "e85de60",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-shian",
+      "sha": "5cded47",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-haiyi",
+      "sha": "e8b923a",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-cangqiong",
+      "sha": "23439bc",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-xinhua",
+      "sha": "51f94b3",
+      "entries": 0,
+      "featured": 0
+    },
+    {
+      "repo": "awesome-cvocaloid-others",
+      "sha": "0041597",
+      "entries": 0,
+      "featured": 0
+    }
+  ],
+  "entries": [
+    {
+      "id": 1026976908,
+      "full_name": "SheepLiu712/Agent-LuoTianyi",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "虚拟歌手洛天依（Luo Tianyi）智能对话Agent。",
+      "stars": 106,
+      "language": "Python",
+      "pushed_at": "2026-12-14T10:13:33Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:177"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "audio-assets",
+        "mcp",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 484832595,
+      "full_name": "cyjin-yl/tianyitap",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "TianyiTap：Mikutap 的多音源改版，支持多歌姬音源",
+      "stars": 32,
+      "language": "JavaScript",
+      "pushed_at": "2022-09-04T13:46:53Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "audio-assets"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 521366333,
+      "full_name": "LazyCreeper/LuoTianyi",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "该主题基于宝塔Linux面板 8.0.4 制作。",
+      "stars": 32,
+      "language": "CSS",
+      "pushed_at": "2025-04-07T17:13:31Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:78"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 182939764,
+      "full_name": "unsignedzhang/luotianyi-live2d",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "为你的博客或网站添加一个洛天依live2D看板娘",
+      "stars": 26,
+      "language": "JavaScript",
+      "pushed_at": "2019-04-23T08:33:45Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:100"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "live2d",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1133685018,
+      "full_name": "xdedmmc2/GPT-SoVITS-Luo-Tianyi",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "让天依亲口说爱你！——基于GPT-SoVITS的一款模拟洛天依声线的语音生成模型",
+      "stars": 26,
+      "language": null,
+      "pushed_at": "2026-02-08T02:00:27Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:151"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "gptsovits"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 442627209,
+      "full_name": "luotianyi-dev/stickers-bilibili-chinese-vocaloid",
+      "aliases": [
+        "luotianyi-dev/vocaloid-bilibili-stickers"
+      ],
+      "category": "audio-assets",
+      "desc": "哔哩哔哩 V 家表情包合集，提供 Telegram Sticker 与 CDN 分发",
+      "stars": 18,
+      "language": "Python",
+      "pushed_at": "2024-08-17T04:37:36Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "audio-assets",
+        "voicebank",
+        "sticker"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 281003219,
+      "full_name": "x66ccff/lty-lv2d-v3",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "💙🩵LuoTianyi洛天依 v3 interactive mascot / Live2d widget for blog / 看板娘🩵💙",
+      "stars": 18,
+      "language": "JavaScript",
+      "pushed_at": "2026-05-22T04:03:16Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:171"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "live2d",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 838626846,
+      "full_name": "include-xb/LuoPulse_Adornment",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "中文虚拟歌手同人音乐游戏（Godot），曲目含洛天依作品",
+      "stars": 14,
+      "language": "GDScript",
+      "pushed_at": "2026-11-11T15:29:37Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "audio-assets",
+        "music",
+        "game"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 929780783,
+      "full_name": "Pearl-Luo/Tianyicraft",
+      "aliases": [],
+      "category": "game-mod",
+      "stars": 14,
+      "language": null,
+      "pushed_at": "2026-12-14T02:57:17Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:151"
+      ],
+      "desc": "Tianyicraft 是美化 Minecraft 的洛天依主题资源包，覆盖死亡提示到界面文案",
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "game-mod",
+        "minecraft"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 54115202,
+      "full_name": "1a57danc3/chrome-luotianyi-theme",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "Chrome 擴展商店的舊版本不再更新, 我也想上傳到官方平臺， 可惜註冊費用太貴算了。。。",
+      "stars": 13,
+      "language": null,
+      "pushed_at": "2016-03-17T13:28:55Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:76"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1370075727,
+      "full_name": "w8888-hh/luotianyi-running-app",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛天依陪跑应用 - 节拍器 + 心率监测 + 音乐播放 + 语音引导的跑步健身 Web 应用",
+      "stars": 13,
+      "language": "Java",
+      "pushed_at": "2026-11-29T15:07:05Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "issue:2",
+      "evidence": [
+        "issue:2 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "audio-assets",
+        "community-site",
+        "web",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1447110730,
+      "full_name": "lty-hongsejinwei/dsh-luotianyi-skin",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "洛天依主题皮肤 for DeepSeek Harness (DSH) — /洛天依和雅音宫羽 #66CCFF",
+      "stars": 12,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-11T11:36:47Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:135"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1350635162,
+      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
+      "stars": 11,
+      "language": null,
+      "pushed_at": "2026-12-16T14:14:04Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:131"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "game-mod",
+        "countdown",
+        "hardware"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 677294530,
+      "full_name": "luotianyi-dev/luotianyi-random-lyric",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "此项目提供了一个 洛天依 的经典曲目歌词选段的数据库，并以此实现了一个获得随机歌词的程序。",
+      "stars": 11,
+      "language": "Python",
+      "pushed_at": "2025-03-03T17:09:46Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:116"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1243240481,
+      "full_name": "wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "《Outer Wilds》世末歌者同人剧情 MOD，洛天依作为可对话 NPC 登场，另含乐正绫",
+      "stars": 9,
+      "language": "C#",
+      "pushed_at": "2026-06-06T16:31:22Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "game-mod",
+        "audio-assets",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 445354119,
+      "full_name": "luotianyi-dev/stickers-luotianyi-http-code",
+      "aliases": [
+        "luotianyi-dev/luotianyi-http-stickers"
+      ],
+      "category": "data-tools",
+      "stars": 8,
+      "language": "Python",
+      "pushed_at": "2023-12-28T06:41:27Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:110"
+      ],
+      "desc": "洛天依 HTTP 状态码表情包生成",
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "data-tools",
+        "sticker"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1068902436,
+      "full_name": "qifanmaker/LuoTianyi-Agent",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "LuoTianyi-Agent with LLM, GPT-SoVITS, Live2D",
+      "stars": 8,
+      "language": "Python",
+      "pushed_at": "2026-02-18T15:59:07Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:131"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "gptsovits",
+        "mcp",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1261787530,
+      "full_name": "fyf-buaa/LuoTianyi-db",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "洛天依（LuoTianyi）为主，以及和其相关的中V知识。包括：音乐，创作者，演唱会，活动，人设，世界观，角色观，重要的时间和事件节点等等...",
+      "stars": 7,
+      "language": "Python",
+      "pushed_at": "2026-12-05T07:42:07Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:161"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 425279639,
+      "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "Statistics of Chinese Virtual Singers，中文虚拟歌手调查。主要用于发布中文虚拟歌手领域有关数据。",
+      "stars": 6,
+      "language": null,
+      "pushed_at": "2022-04-19T12:41:04Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:64"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1319980291,
+      "full_name": "LonakoBc/luo-yi-ba",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "洛一把：洛天依等 14 位歌姬的猜歌网页游戏，540 首曲库，含多人联机与曲目喜好表",
+      "stars": 6,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-22T09:32:29Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "audio-assets",
+        "web",
+        "music",
+        "game"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1273456632,
+      "full_name": "ChinaYosh007/LuoTianYi-pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "stars": 5,
+      "language": null,
+      "pushed_at": "2026-06-18T14:53:29Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:81"
+      ],
+      "desc": "New-Item -ItemType Directory -Force \"$env:USERPROFILE\\.codex\\pets\" | Out-Null",
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 164273080,
+      "full_name": "Jobsecond/pigeon-pv-list",
+      "aliases": [],
+      "category": "data-tools",
+      "stars": 5,
+      "language": null,
+      "pushed_at": "2019-04-20T15:31:24Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:69"
+      ],
+      "desc": "洛天依、言和《鸽子》PV 集合索引",
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 281150380,
+      "full_name": "MeetWq/vocal-album-list",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "中V & SV 相关专辑列表，数据主要来自 VocaDB",
+      "stars": 5,
+      "language": null,
+      "pushed_at": "2023-03-07T04:13:28Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1423274670,
+      "full_name": "Rhonsua/deskpet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依桌宠：Windows 音乐桌宠，默认 V3 公式服 Live2D，支持歌单播放与模型聊天",
+      "stars": 5,
+      "language": "Python",
+      "pushed_at": "2026-11-25T12:29:09Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "live2d",
+        "tts-ai",
+        "audio-assets",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1102682870,
+      "full_name": "LinusTrevian/New-Singer-Grub",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "少女乐队 GRUB 主题合集，含天依、初音等主题",
+      "stars": 4,
+      "language": null,
+      "pushed_at": "2025-12-07T15:35:21Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "audio-assets",
+        "voicebank",
+        "wallpaper"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1337910076,
+      "full_name": "llly712/tianyi-desktop-pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依桌面AI助手 - PMX/Live2D渲染 + TTS + 本地Agent + AstrBot接入",
+      "stars": 4,
+      "language": "Python",
+      "pushed_at": "2026-12-05T13:01:23Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:61"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "live2d",
+        "tts-ai",
+        "theme-skin",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 107293531,
+      "full_name": "Luke-lujunxian/Vocaloid-files",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "个人 Vocaloid 工程存档（XML），以洛天依 Tianyi_CHN 为主，兼含乐正绫、心华等",
+      "stars": 4,
+      "language": null,
+      "pushed_at": "2018-09-27T06:02:00Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "voicebank"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 503525852,
+      "full_name": "luotianyi-dev/luotianyi-wordpress-librelive2d",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "开源的 Wordpress Live2D 插件",
+      "stars": 4,
+      "language": "PHP",
+      "pushed_at": "2024-12-31T07:35:35Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:80"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1354688534,
+      "full_name": "mcxianyujun/luo-tianyi-piano",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "中文 洛天依-midi-钢琴 | English luo-tianyi-midi-piano",
+      "stars": 4,
+      "language": "JavaScript",
+      "pushed_at": "2026-09-08T16:53:32Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:101"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1312508326,
+      "full_name": "MUKEKANN/Luo-Agent",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "洛天依风格的本地桌面 AI Agent 实验项目",
+      "stars": 4,
+      "language": "TypeScript",
+      "pushed_at": "2026-07-26T09:08:31Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:61"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "theme-skin",
+        "mcp",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 658213453,
+      "full_name": "tianyi-fanclub/tianyi-birthday-countdown",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "这是洛天依饭制 生日会倒计时🎂 网站。",
+      "stars": 4,
+      "language": "CSS",
+      "pushed_at": "2025-11-16T06:36:23Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:95"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "community-site",
+        "countdown"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1331552235,
+      "full_name": "YYRMMAYO/xuxin-desktop-pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "安卓悬浮窗桌宠：初音未来/洛天依/乐正绫程序化角色建模、骨骼动画、语音互动与陪伴系统（Kotlin/Canvas）",
+      "stars": 4,
+      "language": "Kotlin",
+      "pushed_at": "2026-10-31T11:58:35Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:94"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "live2d",
+        "tts-ai",
+        "theme-skin",
+        "audio-assets"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1359224288,
+      "full_name": "bai111111/dsh-pet-luotianyi",
+      "aliases": [
+        "bai111111/dsh-pet-luotianyi"
+      ],
+      "category": "desktop-pet",
+      "desc": "洛天依桌宠：住在 DSH 里的虚拟歌姬。可拖动可互动，台词支持预设/AI 两种模式，内置 token 用量与费用统计栏，支持换图 + AI 自动抠图与预览微调。",
+      "stars": 3,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-30T10:39:38Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:154"
+      ],
+      "supersededBy": "IPF-Sinon/dsh-pet-luotianyi",
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "data-tools",
+        "audio-assets",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1248167522,
+      "full_name": "Cartethyia-0612/Tianyicraft-Soundpack",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "存储Tianyicraft音乐附加包的仓库",
+      "stars": 3,
+      "language": null,
+      "pushed_at": "2026-08-01T04:02:33Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:131"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "audio-assets",
+        "sticker",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 736369146,
+      "full_name": "ClF3/tianyi-grub-theme",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "洛天依 GRUB 主题，附背景图预览",
+      "stars": 3,
+      "language": null,
+      "pushed_at": "2024-01-03T07:48:35Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "wallpaper"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1127217350,
+      "full_name": "Eiheir/Luo_Tianyi_Image",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "洛佬の美图：洛天依图片素材仓库",
+      "stars": 3,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-17T03:02:38Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "image"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1389297988,
+      "full_name": "fyf-buaa/luotianyi-feicuishi",
+      "aliases": [],
+      "category": "live2d",
+      "stars": 3,
+      "language": null,
+      "pushed_at": "2026-09-26T14:05:57Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:131"
+      ],
+      "desc": "洛天依「翡翠石」Live2D 模型",
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1249276956,
+      "full_name": "hedanbaomi/tianyi-inspired-companion",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依陪伴 Skill - 日常聊天、学习陪跑、音乐讨论与轻度安慰",
+      "stars": 3,
+      "language": null,
+      "pushed_at": "2026-05-25T14:30:48Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:61"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "audio-assets",
+        "mcp",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1383475168,
+      "full_name": "Kevin14827/LuoTianyi-TTS",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "基于 GPT-SoVITS v2Pro 微调的洛天依语音合成模型，权重见 Releases",
+      "stars": 3,
+      "language": "Python",
+      "pushed_at": "2026-09-23T13:53:05Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:146"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "gptsovits"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1337911872,
+      "full_name": "llly712/pocket-tianyi",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "Pocket-sized Luo Tianyi vocal synthesizer based on ESP32-S3",
+      "stars": 3,
+      "language": "Python",
+      "pushed_at": "2026-10-05T03:44:04Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:69"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "hardware"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1319734920,
+      "full_name": "Aoi-Karlin/Luo_Tianyi_v6Accel",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "本仓库存储来自Azured的第六版洛天依人设。请自行取用。",
+      "stars": 2,
+      "language": null,
+      "pushed_at": "2026-08-02T01:54:06Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:70"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1175163459,
+      "full_name": "Drigrow/120712",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "A website for Luo Tianyi",
+      "stars": 2,
+      "language": "HTML",
+      "pushed_at": "2026-11-10T16:00:08Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:94"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "community-site",
+        "web"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1449331079,
+      "full_name": "fanquanpp/mingyige",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "鸣依阁 —— 洛天依个人站·在线访问：https://mingyige.pages.dev/",
+      "stars": 2,
+      "language": "TypeScript",
+      "pushed_at": "2026-11-17T10:08:23Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-12",
+      "source": "issue:24",
+      "evidence": [
+        "issue:24 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "community-site",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1340672212,
+      "full_name": "jinyiwei2012/ar-tianyi",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "洛天依 AR：把 Live2D 角色实时放入真实环境的 Android AR 应用（Unity 6 + ARCore）",
+      "stars": 2,
+      "language": "C#",
+      "pushed_at": "2026-11-22T14:56:06Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "game"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1245858366,
+      "full_name": "StarryFirefly-Armillary/Tianyi-Claude-Pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依 Claude Code 桌宠，基于 aemeath_withclaude 修改。",
+      "stars": 2,
+      "language": "Rust",
+      "pushed_at": "2026-06-05T03:44:19Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:86"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 761255367,
+      "full_name": "tianyi-fanclub/tianyi-covered-song-lyrics",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "为 B 站上的 VOCALOID·UTAU 分区的音乐提供现成的LRC歌词文件",
+      "stars": 2,
+      "language": null,
+      "pushed_at": "2024-11-10T05:25:19Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:71"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "community-site",
+        "voicebank",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1203843386,
+      "full_name": "yunmianY/luotianyi_blog",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "关于洛天依的fastapi，vue3,mysql的博客",
+      "stars": 2,
+      "language": "Vue",
+      "pushed_at": "2026-04-07T12:54:07Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:75"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "community-site",
+        "web"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1466393067,
+      "full_name": "YYYYYuno/gouzhi-qishi-mv",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "洛天依 / ilem《勾指起誓》同人 MV 工程：画面由代码逐帧绘制",
+      "stars": 2,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-21T09:46:41Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1447031336,
+      "full_name": "zb23333ww/astrbot_plugin_vsinger_gacha",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "B站收藏集抽卡 · AstrBot 移植版（Pillow 渲染，积分与 Azure 打卡互通）",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at": "2026-12-13T13:58:47Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:70"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "game-mod",
+        "community-site",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1157723010,
+      "full_name": "2024080911015/luotianyi_model",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "一个可爱的洛天依桌面宠物应用，可以在Windows桌面上显示一个交互式的Q版洛天依。",
+      "stars": 1,
+      "language": "HTML",
+      "pushed_at": "2026-02-15T15:15:59Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:101"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "live2d",
+        "theme-skin",
+        "game-mod"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1168840595,
+      "full_name": "Abc133123/LTYAI-Agent",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "洛天依AI基于现代AI技术制作的脚本 让你第一时间知道怎么实现LTYAI-ASI目标",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at": "2026-03-01T02:13:33Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:55"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "mcp",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1168819873,
+      "full_name": "Abc133123/LTYAI-ASI",
+      "aliases": [],
+      "category": "docs",
+      "desc": "洛天依 超级人工智能 白皮书---高中生期待能创建ASI吗 可以的这是梦想或者幻象 能打造AIGC项目吗 没时间  能管理项目吗 这个真没能力",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at": "2026-03-02T10:13:52Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:86"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "docs",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1280367926,
+      "full_name": "Agnarr1800/yanhe-luotianyi-1314",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "言和 13 周年 × 洛天依 14 周年生日纪念网页（1314·一生一世）：角色档案、时光轴、经典合唱曲目、生日倒计时、祝福墙与数据管理后台，纯静态零依赖",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-06-27T02:00:23Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "issue:19",
+      "evidence": [
+        "issue:19 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "community-site",
+        "web",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1464881986,
+      "full_name": "cyu85289-gif/tianyi-dream-studio",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "天依绘梦所：洛天依主题在线绘画工作台，纯前端 Canvas 画板 + 图生图代理",
+      "stars": 1,
+      "language": "HTML",
+      "pushed_at": "2026-11-20T02:30:55Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "community-site",
+        "web"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1452018320,
+      "full_name": "D-6CF-X/vmap",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "V-Map 虚拟歌姬演出城市打卡地图（洛天依·依你随行 / 初音未来·因音而遇），Kotlin + Compose 自绘中国地图",
+      "stars": 1,
+      "language": "Kotlin",
+      "pushed_at": "2026-11-12T18:12:31Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-12",
+      "source": "issue:23",
+      "evidence": [
+        "issue:23 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 112372290,
+      "full_name": "duoduoeeee/hbv",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛天依与言和生日自动祝福脚本：在指定日期自动向网页插入生日元素，引一行 JS 即可使用",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2017-11-28T18:39:20Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "issue:7",
+      "evidence": [
+        "issue:7 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "community-site",
+        "web",
+        "countdown"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 723569083,
+      "full_name": "ffccyy555/-",
+      "aliases": [],
+      "category": "docs",
+      "desc": "《洛天依：跨越维度的音乐之旅》：洛天依形象与声音的介绍文章",
+      "stars": 1,
+      "language": null,
+      "pushed_at": "2023-11-26T09:00:53Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "docs",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 911285894,
+      "full_name": "Hermite215/ACE-Vsinger-software-",
+      "aliases": [],
+      "category": "docs",
+      "desc": "Help more people know Vsinger",
+      "stars": 1,
+      "language": null,
+      "pushed_at": "2025-01-02T17:02:32Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:131"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "docs",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1425837714,
+      "full_name": "HuTao71566/dsh-skin-tianyi-azure",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "DeepSeek Harness洛天依皮肤",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-20T12:26:12Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:86"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1428237765,
+      "full_name": "jinyiwei2012/Luo-Sandbox",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "让洛天依在 Minecraft 中生活：Agent-LuoTianyi 深度绑定的 Forge 1.20.1 服务端居民与世界集成蓝本（MIT，尚未实现）",
+      "stars": 1,
+      "language": "Java",
+      "pushed_at": "2026-11-10T19:08:48Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-12",
+      "source": "issue:22",
+      "evidence": [
+        "issue:22 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "game-mod",
+        "community-site",
+        "minecraft",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 608913369,
+      "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source",
+      "aliases": [],
+      "category": "audio-assets",
+      "stars": 1,
+      "language": null,
+      "pushed_at": "2023-03-03T01:37:24Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:147"
+      ],
+      "desc": "洛天依、乐正绫、言和的 VOCALOID5 官方声库资源整理",
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "voicebank"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 41724144,
+      "full_name": "klovelovely/6cf-f00",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛天依 × 乐正绫 主题单页",
+      "stars": 1,
+      "language": "HTML",
+      "pushed_at": "2015-09-01T07:44:31Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "audio-assets",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 877318669,
+      "full_name": "leisquid/vsinger-voicebank-packages-design",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "Vsinger voicebank packages design",
+      "stars": 1,
+      "language": null,
+      "pushed_at": "2024-10-31T14:48:43Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:114"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "audio-assets",
+        "voicebank",
+        "sticker"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 364659132,
+      "full_name": "luo-tian-yi/lty_ver",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "洛天依殿下包子铺 ver2.0 · Live2D 模型文件",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2021-05-05T17:43:46Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-09",
+      "source": "issue:1",
+      "evidence": [
+        "issue:1 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1406821155,
+      "full_name": "Maitokine/luotianyipet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依桌面宠物 - Windows 桌面陪伴桌宠（Electron 二创，个人自用）",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-06T12:07:57Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:125"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "theme-skin"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1353770565,
+      "full_name": "ourcx/luotianyi-ai-passport",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "Tianyi Player：FoloToy AI Passport 上的洛天依主题独立音乐播放器",
+      "stars": 1,
+      "language": "C",
+      "pushed_at": "2026-09-02T03:03:09Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "theme-skin",
+        "audio-assets",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 176635847,
+      "full_name": "qqwqqk/Vocaloid.github.io",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "vsinger music player",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at": "2020-07-07T07:06:58Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:61"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "community-site",
+        "voicebank",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1284852273,
+      "full_name": "Sakaki773/Vsinger_reversi",
+      "aliases": [],
+      "category": "game-mod",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at": "2026-07-04T09:28:02Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:139"
+      ],
+      "desc": "洛天依与言和主题的翻转棋小游戏",
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "game-mod",
+        "game"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1287308602,
+      "full_name": "Sakaki773/VsingerShudu",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "洛天依主题 9x9 数独游戏，包含 PC Tkinter 原型和原生 Android APK 版本。主题色以洛天依应援色 66CCFF 为主，界面使用淡化/虚化背景图，尽量保证主题感和可读性平衡。",
+      "stars": 1,
+      "language": "Java",
+      "pushed_at": "2026-07-04T02:55:01Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:64"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "game-mod",
+        "game"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1441882853,
+      "full_name": "SamXiaoyiyuan/luotianyi-chatbot",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "以 洛天依 身份陪你聊天的对话机器人： 原生 HTML / CSS / JavaScript 前端（用 axios 对接后端）+ FastAPI 后端（用 uv 管理依赖）+ DeepSeek 大模型 。",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at": "2026-11-01T14:24:01Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:101"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "community-site",
+        "web",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1492688844,
+      "full_name": "SomeVincentZyuMaths/luo-tianyi-chuang-pv",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV：渲染源码与版本备份",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at": "2026-12-15T08:54:53Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "community-site",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 194849536,
+      "full_name": "ssYanhuo/LuoTianyi-Watchface",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "洛天依概念表盘，适用于Wear OS by Google。A Wear OS watchface based on Vsinger official Luo Tianyi concept watch.",
+      "stars": 1,
+      "language": "Java",
+      "pushed_at": "2019-07-03T12:06:01Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:138"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "hardware"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1484986965,
+      "full_name": "XEsx630/xiaoluobao-pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "小洛包桌面宠物：天依蓝配色与「羽」印记 Logo，含粉丝二创角色素材",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-06T14:20:15Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "theme-skin",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1132127354,
+      "full_name": "YiGuMoYan/lty_agent",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at": "2026-02-15T14:15:28Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-09",
+      "source": "issue:4",
+      "evidence": [
+        "issue:4 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "live2d",
+        "tts-ai",
+        "data-tools",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1446351349,
+      "full_name": "zb23333ww/koishi-plugin-vsinger-gacha",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "基于js的一套VSinger b站收藏集模拟抽卡插件",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-13T13:58:49Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:100"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "community-site",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1497672912,
+      "full_name": "1449256968-dev/ace-studio-ling-tianyi",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "ACE Studio 中文歌声调教 Skill：乐正绫主唱、洛天依和声，含双声部案例与离线检查工具",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-15T11:17:17Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "data-tools",
+        "audio-assets",
+        "voicebank",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1114130912,
+      "full_name": "2362371984/luotianyi-website",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛天依主题网站页面改动方案与修改版页面（含 index.html 与修改脚本）",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-10-21T17:51:57Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:70"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "data-tools",
+        "community-site",
+        "web"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1488669435,
+      "full_name": "Aoi-Karlin/astrbot_plugin_luoyiba",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛一把 · 中V 猜曲：内置洛天依入门曲库与经典曲目预设",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-08T15:38:29Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "audio-assets",
+        "community-site",
+        "mcp",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 563546343,
+      "full_name": "Arce0406/vsinger-translation",
+      "aliases": [],
+      "category": "docs",
+      "desc": "VSinger 相關公告、訪談與募資說明的中文翻譯，以及從海外贈送花籃（スタンド花）到日本的教學文件",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2024-10-22T16:01:38Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:115"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "docs",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 661064292,
+      "full_name": "dajunHuang/Luotianyi_Firework_Fabric_Mod",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "Add some fireworks for Luo's 11th birthday.",
+      "stars": 0,
+      "language": "Java",
+      "pushed_at": "2024-11-06T14:21:16Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:70"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "minecraft",
+        "countdown"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1336715276,
+      "full_name": "dmnkx/vsinger-rn",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "React Native List App",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-08-17T05:32:46Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:70"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "web"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1379840955,
+      "full_name": "Dragonzhi/luotianyi-song-list",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-09-21T13:58:37Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:101"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1235919640,
+      "full_name": "Fujishima-Rurino/vsinger-song-finder",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "node.js utility to search through vsinger/tuber streams for specific songs",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-05-11T21:52:20Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:100"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1091095304,
+      "full_name": "FunnyMudTureGoPee/CK3_Vsinger_mod",
+      "aliases": [],
+      "category": "game-mod",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-06-07T06:58:05Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:70"
+      ],
+      "desc": "CK3（十字军之王3）Vsinger 肖像 mod",
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1424560834,
+      "full_name": "fzr110911G/luotianyi",
+      "aliases": [],
+      "category": "community-site",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-10-25T04:53:54Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:75"
+      ],
+      "desc": "洛天依介绍页（HTML 静态站）",
+      "character": "luotianyi",
+      "tags": [
+        "community-site",
+        "web"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1413486387,
+      "full_name": "haufionect/tianyi-playground",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-10T17:40:36Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:86"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "game-mod",
+        "audio-assets",
+        "web",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1423895083,
+      "full_name": "hiluoxiaohe/luo-tianyi-sddm-login",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "Luo Tianyi theme for SDDM (Qt6)",
+      "stars": 0,
+      "language": "QML",
+      "pushed_at": "2026-10-18T05:11:04Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:114"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1476492478,
+      "full_name": "Hobjl-lian/astrobox-resource-979851832216",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "AstroBox 洛天依资源包",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-11-29T10:29:19Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "game-mod",
+        "minecraft"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1246481459,
+      "full_name": "HuxiaoRoar/Poilive2dNLTY1lingshi",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "新·洛天依 Live2D：WordPress 插件，支持新旧模型自由切换与后台自定义样式",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-07-12T10:53:59Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1078292805,
+      "full_name": "indoly/celestial-grub",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "洛天依 GRUB 启动菜单主题",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2025-10-17T15:42:26Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "wallpaper"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1498692764,
+      "full_name": "IPF-Sinon/dsh-pet-luotianyi",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-16T06:55:04Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "curation",
+      "evidence": [
+        "continuation of bai111111/dsh-pet-luotianyi (upstream account and repo deleted)",
+        "maintained by IPF-Sinon"
+      ],
+      "supersedes": "bai111111/dsh-pet-luotianyi",
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "audio-assets",
+        "community-site",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1469630189,
+      "full_name": "IPF-Sinon/LuoCast",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15T07:46:41Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "curation",
+      "evidence": [
+        "added by maintainer request",
+        "theme colour 66CCFF / 天依蓝"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "data-tools"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1351054666,
+      "full_name": "J-SLY/LuoTianyi",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "洛天依概念表盘（Wear OS）",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-09-03T13:17:36Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:70"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "hardware"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1431076475,
+      "full_name": "jmgay114514/LuoTianyi",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-10-24T12:21:21Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1136747471,
+      "full_name": "Karunari-luoling/LuoTianYi_GrubTheme",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "洛天依 GRUB 启动菜单主题（含效果预览图）",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-01-18T09:34:01Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "wallpaper"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1477527355,
+      "full_name": "kindedddddddddddit/aliyun-luotianyi",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-11-30T08:07:43Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "tts-ai",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 184075388,
+      "full_name": "koibi2/Vocaloid-singer-name-in-VSQX",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "Vocaloid歌手信息的对应表。vocaloid singer's name in vsqx(vocaloid3、4)。",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2019-05-29T13:32:57Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:64"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "voicebank"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1427104678,
+      "full_name": "Kotokowa/luotianyiPost",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "来自瓦纳海姆 · LUOTY：天依蓝 #66ccff 主题个人站，含天依立绘素材",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-14T05:59:26Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "community-site",
+        "image"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 261752391,
+      "full_name": "LIGHT-just/luotianyi.github.io",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛天依百科：单页资料站",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2021-05-07T14:17:55Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "community-site",
+        "voicebank"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1491326932,
+      "full_name": "linhongyu3/Luo-Tianyi-cosplay-prompts",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "洛天依角色扮演模型提示词集：面向长上下文模型的人设与对话提示工程",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-10T13:18:23Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "audio-assets",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1263775584,
+      "full_name": "lishu620/luotianyi-wiki",
+      "aliases": [],
+      "category": "community-site",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-10-26T13:11:32Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:131"
+      ],
+      "desc": "虚拟歌手 洛天依 的资料站：介绍角色、管理她的歌，并把同好制作的页面整理成一套可以一键跳转的导航。",
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 364250034,
+      "full_name": "luo-tian-yi/lty",
+      "aliases": [],
+      "category": "live2d",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2021-05-04T12:39:07Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:135"
+      ],
+      "desc": "洛天依 Live2D 模型文件（洛天依殿下的包子铺）",
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1288210315,
+      "full_name": "luotianyi712-lab/luotianyi",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "Flask + 通义千问构建的洛天依人格对话应用，内置分层人设提示词（语言风格／性格行为），带本地记忆存储",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-07-06T16:24:46Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-09",
+      "source": "issue:17",
+      "evidence": [
+        "issue:17 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 468213689,
+      "full_name": "memorydream/CyanStars",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "CyanStars：Vsinger 相关音乐游戏企划（Unity）",
+      "stars": 0,
+      "language": "C#",
+      "pushed_at": "2024-10-26T07:27:51Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "audio-assets",
+        "music",
+        "game"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1463908725,
+      "full_name": "mistrain1128/rainlove-opensource",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-11-19T09:11:45Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "voicebank",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1475822819,
+      "full_name": "Nico-cop/luotianyi-qwen3-14b-beta",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-11-29T03:09:43Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "theme-skin",
+        "agent"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1432117491,
+      "full_name": "Not-the-same/luotianyi",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛天依 · 天依蓝档案：Next.js 搭建的天依主题站点",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-10-24T12:41:42Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1494853307,
+      "full_name": "Oallay2/dsh-pet-luotianyi",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-13T11:39:17Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1351027489,
+      "full_name": "orge-8/cv_lyric_context",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-11-28T09:58:49Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "data-tools",
+        "audio-assets",
+        "community-site",
+        "mcp"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1236431677,
+      "full_name": "sunny-luoyun/bilibili_vc",
+      "aliases": [],
+      "category": "data-tools",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-06-13T01:50:44Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:64"
+      ],
+      "desc": "B 站中文 VOCALOID 周刊统计数据整理",
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "community-site",
+        "voicebank"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1479289324,
+      "full_name": "tito-xiao/tianyin",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-01T12:35:19Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "community-site",
+        "voicebank",
+        "music"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1475413139,
+      "full_name": "Vctrkk/JingHuaShuiYue-ShuangSheng",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "《镜花水月》唱谱：双笙 / 洛天依 等演唱，含 MIDI、MuseScore 源文件与差分程序",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-11-28T09:49:08Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "other"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1183919025,
+      "full_name": "Vel044/vsinger-fanclub-card",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-03-17T04:52:53Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:146"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "audio-assets",
+        "community-site"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1208420397,
+      "full_name": "xiaoluo-712/luotianyi-chat",
+      "aliases": [],
+      "category": "tts-ai",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-04-12T14:18:56Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:83"
+      ],
+      "desc": "洛天依虚拟歌手聊天室（HTML 前端）",
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "audio-assets",
+        "web"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1127101084,
+      "full_name": "XinChengP/Luo_Tianyi_Image",
+      "aliases": [],
+      "category": "data-tools",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-01-03T10:47:41Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:101"
+      ],
+      "desc": "这是一个用于存放洛天依相关图片的图床仓库，方便统一管理和引用素材。",
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "image"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1403184989,
+      "full_name": "xxy150310git/LTY-GAME",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-12T04:06:46Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "game-mod",
+        "audio-assets",
+        "music",
+        "game"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1420279806,
+      "full_name": "Yiying-P/VOCAL-Browser",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "洛天依主题的轻量级 Electron 浏览器：天依蓝 #66ccff 主题 UI，多标签／书签／下载管理，新标签页为洛天依壁纸，提供 Windows MSI 安装包",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-10-15T07:53:01Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-09",
+      "source": "issue:9",
+      "evidence": [
+        "issue:9 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "wallpaper"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 834191305,
+      "full_name": "yumuq/Luo-Tianyi",
+      "aliases": [],
+      "category": "game-mod",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2024-07-26T16:25:19Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:70"
+      ],
+      "desc": "洛天依 Minecraft 材质包，当前包含天空材质",
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "minecraft"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 976439027,
+      "full_name": "Zenflash233/luotianyi-10th-grub-theme",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "洛天依 10 周年纪念 GRUB 主题: 光与影的对白",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2024-12-31T07:32:35Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:125"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "wallpaper",
+        "countdown"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1138714601,
+      "full_name": "zxt4230980/LuoTianyiVOCALOID",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-01-21T03:01:51Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "voicebank"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1447238448,
+      "full_name": "ZYZXYYDS/LuoTianYi",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛天依主题前端练习页",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-11-11T05:49:06Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "community-site",
+        "web"
+      ],
+      "subrepo": "awesome-luotianyi"
+    }
+  ]
+}

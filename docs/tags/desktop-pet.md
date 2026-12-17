@@ -1,0 +1,21 @@
+# 桌面宠物 (17)
+
+← [返回标签索引](../TAGS.md)
+
+1. [unsignedzhang/luotianyi-live2d](https://github.com/unsignedzhang/luotianyi-live2d) `★26 · JavaScript · 标签: 桌面宠物, Live2D, 社区站点与服务` — 为你的博客或网站添加一个洛天依live2D看板娘
+2. [x66ccff/lty-lv2d-v3](https://github.com/x66ccff/lty-lv2d-v3) `★18 · JavaScript · 标签: 桌面宠物, Live2D, 社区站点与服务` — 💙🩵LuoTianyi洛天依 v3 interactive mascot / Live2d widget for blog / 看板娘🩵💙
+3. [ChinaYosh007/LuoTianYi-pet](https://github.com/ChinaYosh007/LuoTianYi-pet) `★5 · 标签: 桌面宠物, MCP / Agent 插件` — New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\pets" / Out-Null
+4. [Rhonsua/deskpet](https://github.com/Rhonsua/deskpet) `★5 · Python · 标签: 桌面宠物, Live2D, 语音合成与对话 AI, 音频·乐谱·素材, 音乐作品` — 洛天依桌宠：Windows 音乐桌宠，默认 V3 公式服 Live2D，支持歌单播放与模型聊天
+5. [llly712/tianyi-desktop-pet](https://github.com/llly712/tianyi-desktop-pet) `★4 · Python · 标签: 桌面宠物, Live2D, 语音合成与对话 AI, 主题·美化·壁纸, 社区站点与服务` — 洛天依桌面AI助手 - PMX/Live2D渲染 + TTS + 本地Agent + AstrBot接入
+6. [YYRMMAYO/xuxin-desktop-pet](https://github.com/YYRMMAYO/xuxin-desktop-pet) `★4 · Kotlin · 标签: 桌面宠物, Live2D, 语音合成与对话 AI, 主题·美化·壁纸, 音频·乐谱·素材` — 安卓悬浮窗桌宠：初音未来/洛天依/乐正绫程序化角色建模、骨骼动画、语音互动与陪伴系统（Kotlin/Canvas）
+7. [bai111111/dsh-pet-luotianyi](https://github.com/bai111111/dsh-pet-luotianyi) `★3 · JavaScript · 标签: 桌面宠物, 数据·知识库·工具链, 音频·乐谱·素材, MCP / Agent 插件` — 洛天依桌宠：住在 DSH 里的虚拟歌姬。可拖动可互动，台词支持预设/AI 两种模式，内置 token 用量与费用统计栏，支持换图 + AI 自动抠图与预览微调。 → 原仓库已失效，由 [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) 接续
+8. [hedanbaomi/tianyi-inspired-companion](https://github.com/hedanbaomi/tianyi-inspired-companion) `★3 · 标签: 桌面宠物, 音频·乐谱·素材, MCP / Agent 插件, 音乐作品` — 洛天依陪伴 Skill - 日常聊天、学习陪跑、音乐讨论与轻度安慰
+9. [StarryFirefly-Armillary/Tianyi-Claude-Pet](https://github.com/StarryFirefly-Armillary/Tianyi-Claude-Pet) `★2 · Rust · 标签: 桌面宠物, MCP / Agent 插件` — 洛天依 Claude Code 桌宠，基于 aemeath_withclaude 修改。
+10. [2024080911015/luotianyi_model](https://github.com/2024080911015/luotianyi_model) `★1 · HTML · 标签: 桌面宠物, Live2D, 主题·美化·壁纸, 游戏·模组·硬件` — 一个可爱的洛天依桌面宠物应用，可以在Windows桌面上显示一个交互式的Q版洛天依。
+11. [Maitokine/luotianyipet](https://github.com/Maitokine/luotianyipet) `★1 · JavaScript · 标签: 桌面宠物, 主题·美化·壁纸` — 洛天依桌面宠物 - Windows 桌面陪伴桌宠（Electron 二创，个人自用）
+12. [XEsx630/xiaoluobao-pet](https://github.com/XEsx630/xiaoluobao-pet) `★1 · JavaScript · 标签: 桌面宠物, 主题·美化·壁纸, 社区站点与服务` — 小洛包桌面宠物：天依蓝配色与「羽」印记 Logo，含粉丝二创角色素材
+13. [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python · 标签: 桌面宠物, Live2D, 语音合成与对话 AI, 数据·知识库·工具链, MCP / Agent 插件` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
+14. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `标签: 桌面宠物, 游戏·模组·硬件, Minecraft` — AstroBox 洛天依资源包
+15. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · 标签: 桌面宠物, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
+16. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · 标签: 桌面宠物, 语音合成与对话 AI, 社区站点与服务` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
+17. [Oallay2/dsh-pet-luotianyi](https://github.com/Oallay2/dsh-pet-luotianyi) `标签: 桌面宠物, MCP / Agent 插件` — 洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用
