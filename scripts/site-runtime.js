@@ -9,9 +9,7 @@
   function norm(s) { return String(s || '').toLowerCase().normalize('NFKC').replace(/\s+/g, ' ').trim(); }
   function subseq(n, h) { var i = 0; for (var k = 0; k < h.length; k++) { if (h[k] === n[i]) i++; if (i >= n.length) return true; } return n.length === 0; }
   function dist(a, b) {
-    if (a === b) return 0;
-    if (!a.length) return b.length;
-    if (!b.length) return a.length;
+    if (a === b) return 0; if (!a.length) return b.length; if (!b.length) return a.length;
     var p = []; for (var j = 0; j <= b.length; j++) p[j] = j;
     for (var i = 1; i <= a.length; i++) {
       var c = [i];
@@ -21,11 +19,11 @@
     return p[b.length];
   }
   function score(tok, it) {
-    var n = norm(it.n), d = norm(it.d), t = norm((it.t || []).join(' ')), c = norm(it.c);
+    var n = norm(it.n), d = norm(it.d), t = norm((it.t || []).join(' ')), c = norm(it.c), ce = norm(it.ce || '');
     if (n.indexOf(tok) === 0) return 100;
     if (n.indexOf(tok) >= 0) return 80;
-    if (t.indexOf(tok) >= 0) return 60;
-    if (c.indexOf(tok) >= 0) return 50;
+    if (t.indexOf(tok) >= 0 || norm((it.te || []).join(' ')).indexOf(tok) >= 0) return 60;
+    if (c.indexOf(tok) >= 0 || ce.indexOf(tok) >= 0) return 50;
     if (d.indexOf(tok) >= 0) return 40;
     if (tok.length >= 4 && subseq(tok, n)) return 20;
     if (tok.length >= 4 && dist(tok, n) <= 1) return 15;
@@ -49,20 +47,16 @@
     return h + '</a>';
   }
 
-  var feat = items.filter(function (x) { return x.f; });
-  var pool = items.filter(function (x) { return !x.f; }).sort(function (a, b) { return (b.s || 0) - (a.s || 0); });
-  var rec = pool.filter(function (x) { return (x.s || 0) > 0; }).slice(0, 12);
-  var fEl = document.getElementById('featured');
-  fEl.innerHTML = feat.length ? feat.slice(0, 12).map(card).join('') : '<p class="muted">暂无精选，欢迎在 GitHub 提名。</p>';
-  document.getElementById('recommended').innerHTML = rec.map(card).join('');
-
-  function rnd() {
-    var it = items[Math.floor(Math.random() * items.length)];
-    document.getElementById('randomBox').innerHTML = card(it);
+  // --- index page: random pick + theme swatches ---
+  var rb = document.getElementById('randomBtn');
+  if (rb) {
+    var rnd = function () {
+      var it = items[Math.floor(Math.random() * items.length)];
+      document.getElementById('randomBox').innerHTML = card(it);
+    };
+    rb.addEventListener('click', rnd);
+    rnd();
   }
-  document.getElementById('randomBtn').addEventListener('click', rnd);
-  rnd();
-
   var sws = document.querySelectorAll('.sw');
   for (var i = 0; i < sws.length; i++) {
     sws[i].addEventListener('click', function () {
@@ -73,26 +67,27 @@
     });
   }
 
+  // --- projects page: search + filters ---
+  if (!list) return;
   function render(rows) {
-    count.textContent = '共 ' + rows.length + ' 个条目';
+    if (count) count.textContent = '共 ' + rows.length + ' 个条目';
     var h = '';
     for (var i = 0; i < rows.length; i++) {
       var r = rows[i];
-      h += '<li><a href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(r.n) + '</a> <span class="muted">' + (r.s ? '★' + r.s + ' · ' : '') + esc(r.l) + (r.c ? ' · ' + esc(r.c) : '') + '</span>';
+      h += '<li><a href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(r.n) + '</a> <span class="muted">' + (r.s ? '★' + r.s + ' · ' : '') + esc(r.l) + ' · ' + esc(r.c) + '</span>';
       if (r.d) h += '<div class="muted">' + esc(r.d) + '</div>';
       h += '</li>';
     }
     list.innerHTML = h;
   }
-
   function run() {
     var toks = norm(q.value).split(' ').filter(Boolean);
-    var tsel = tg.value, csel = ch.value;
+    var tsel = tg ? tg.value : '', csel = ch ? ch.value : '';
     var out = [];
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
       if (tsel && (it.ti || []).indexOf(tsel) < 0) continue;
-      if (csel && it.c !== csel) continue;
+      if (csel && ((it.ce || '') !== csel) && it.c !== csel) continue;
       var total = 0, ok = true;
       for (var k = 0; k < toks.length; k++) { var s = score(toks[k], it); if (!s) { ok = false; break; } total += s; }
       if (!ok) continue;
@@ -102,13 +97,12 @@
     else out.sort(function (a, b) { return (b[0] - a[0]) || ((b[1].s || 0) - (a[1].s || 0)); });
     render(out.map(function (x) { return x[1]; }));
   }
-
-  q.addEventListener('input', run);
-  tg.addEventListener('change', run);
-  ch.addEventListener('change', run);
+  if (q) q.addEventListener('input', run);
+  if (tg) tg.addEventListener('change', run);
+  if (ch) ch.addEventListener('change', run);
   var p = new URLSearchParams(location.search);
-  if (p.get('q')) q.value = p.get('q');
-  if (p.get('tag')) tg.value = p.get('tag');
-  if (p.get('char')) ch.value = p.get('char');
+  if (p.get('q') && q) q.value = p.get('q');
+  if (p.get('tag') && tg) tg.value = p.get('tag');
+  if (p.get('char') && ch) ch.value = p.get('char');
   run();
 })();
