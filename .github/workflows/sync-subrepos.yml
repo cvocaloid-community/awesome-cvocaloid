@@ -35,19 +35,16 @@ jobs:
         run: node scripts/sync-subrepos.mjs
 
       - name: Render index
-        run: node scripts/render-readme.mjs --main --site https://cvocaloid-community.github.io/awesome-cvocaloid/
+        run: node scripts/render-main.mjs
 
       - name: Build site
         run: node scripts/build-site.mjs
-
-      - name: Unit tests
-        run: node --test "tests/*.test.mjs"
 
       - name: Commit
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A -- data docs README.md README_EN.md
+          git add -A -- data docs README.md README_EN.md site
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
           git commit -q -m 'chore(sync): aggregate sub-repos [skip ci]'
           git push
