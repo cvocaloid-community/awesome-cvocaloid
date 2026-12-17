@@ -1,18 +1,24 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseArgs } from './lib/util.mjs';
-import { search } from './lib/search.mjs';
 
 // Static site: no build step, no framework, no network at runtime. The full index is
 // embedded so the page works offline and from file:// as well as from Pages.
-function esc(s) {
+//
+// Layout intentionally puts the curated showcase first and search second: this is an
+// index site, not a search engine. 天依蓝 (66CCFF) is the default accent, with the other
+// character colours available as switches.
+
+export function esc(s) {
   return String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-function payload(entries, tagsConfig, charactersConfig) {
+export function payload(entries, tagsConfig, charactersConfig, featuredNames) {
   const tagName = new Map((tagsConfig.tags || []).map((t) => [t.id, t.zh]));
   const charName = new Map((charactersConfig.characters || []).map((c) => [c.id, c.zh]));
   if (charactersConfig.other) charName.set(charactersConfig.other.id, charactersConfig.other.zh);
+  if (charactersConfig.general) charName.set(charactersConfig.general.id, charactersConfig.general.zh);
+  const feat = new Set((featuredNames || []).map((n) => String(n).toLowerCase()));
   return entries.map((e) => ({
     n: e.full_name,
     d: e.desc || '',
@@ -22,73 +28,112 @@ function payload(entries, tagsConfig, charactersConfig) {
     s: Number(e.stars || 0),
     u: 'https://github.com/' + e.full_name,
     l: e.language || '',
-    sub: e.subrepo || ''
+    f: feat.has(String(e.full_name).toLowerCase())
   }));
 }
 
-function html(items, tagsConfig, charactersConfig, opts) {
+const THEME = {
+  name: '天依蓝',
+  accent: '#66CCFF',
+  soft: 'rgba(102,204,255,.16)'
+};
+
+export function themeList(charactersConfig) {
+  const out = [THEME];
+  for (const c of charactersConfig.characters || []) {
+    if (c.color && c.id !== 'luotianyi') out.push({ name: c.zh, accent: c.color, soft: 'rgba(0,0,0,.06)' });
+  }
+  return out;
+}
+
+function css() {
+  return [
+    ':root{--bg:#f7fbff;--fg:#17212b;--muted:#5d6b7a;--line:#dde8f2;--accent:#66ccff;--soft:rgba(102,204,255,.16);--card:#fff}',
+    '@media(prefers-color-scheme:dark){:root{--bg:#0d141c;--fg:#e6eef7;--muted:#93a3b3;--line:#1e2b38;--card:#121c26;--soft:rgba(102,204,255,.14)}}',
+    '*{box-sizing:border-box}',
+    'html{scroll-behavior:smooth}',
+    'body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif}',
+    'a{color:inherit}',
+    '.hero{position:relative;padding:64px 20px 44px;text-align:center;background:radial-gradient(1000px 320px at 50% -40px,var(--soft),transparent 70%)}',
+    '.hero h1{margin:0 0 10px;font-size:38px;letter-spacing:-.5px}',
+    '.hero h1 .c{color:var(--accent)}',
+    '.hero p{margin:0;color:var(--muted)}',
+    '.hero .links{margin-top:14px;font-size:14px}',
+    '.hero .links a{margin:0 8px;color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line)}',
+    '.wrap{max-width:1120px;margin:0 auto;padding:0 20px 80px}',
+    '.themes{display:flex;gap:8px;justify-content:center;margin-top:16px;flex-wrap:wrap}',
+    '.sw{width:22px;height:22px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}',
+    '.sw.on{border-color:var(--fg)}',
+    'h2{font-size:20px;margin:44px 0 4px;display:flex;align-items:center;gap:8px}',
+    'h2 .n{font-size:13px;font-weight:400;color:var(--muted)}',
+    '.sub{color:var(--muted);font-size:13px;margin:0 0 14px}',
+    '.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}',
+    '.card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:transform .12s ease,border-color .12s ease}',
+    '.card:hover{transform:translateY(-2px);border-color:var(--accent)}',
+    '.card .nm{font-weight:650;font-size:15px;word-break:break-all}',
+    '.card .meta{color:var(--muted);font-size:12.5px;margin-top:5px}',
+    '.card .ds{color:var(--muted);margin-top:7px;font-size:13.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}',
+    '.tags{margin-top:8px;display:flex;flex-wrap:wrap;gap:5px}',
+    '.tg{font-size:11.5px;padding:1px 8px;border-radius:99px;background:var(--soft);color:var(--fg)}',
+    '.star{color:var(--accent);font-weight:600}',
+    '.top{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 20px}',
+    '.top .big{font-size:28px;font-weight:700;color:var(--accent);min-width:44px;text-align:center}',
+    '.btn{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:8px 14px;cursor:pointer;font:inherit}',
+    '.btn:hover{border-color:var(--accent)}',
+    '#randomBox{margin-top:12px}',
+    '.searchbox{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}',
+    '.searchbox input{flex:1;min-width:240px}',
+    'input,select{padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:inherit}',
+    '.rows{list-style:none;padding:0;margin:14px 0 0}',
+    '.rows li{padding:10px 0;border-bottom:1px solid var(--line)}',
+    '.rows a{font-weight:600;text-decoration:none}',
+    '.rows a:hover{color:var(--accent)}',
+    '.muted{color:var(--muted);font-size:13px}',
+    'footer{color:var(--muted);font-size:12.5px;text-align:center;padding:34px 20px;border-top:1px solid var(--line)}'
+  ].join('');
+}
+
+export function html(items, tagsConfig, charactersConfig, opts) {
   const o = opts || {};
+  const themes = themeList(charactersConfig);
+  const sw = themes.map((t, i) => '<button class="sw' + (i === 0 ? ' on' : '') + '" data-color="' + esc(t.accent) + '" data-soft="' + esc(t.soft) + '" title="' + esc(t.name) + '" style="background:' + esc(t.accent) + '"></button>').join('');
   const tagList = (tagsConfig.tags || []).map((t) => '<option value="' + esc(t.id) + '">' + esc(t.zh) + '</option>').join('');
-  const charList = (charactersConfig.characters || []).map((c) => '<option value="' + esc(c.id) + '">' + esc(c.zh) + '</option>').join('');
+  const charList = (charactersConfig.characters || []).map((c) => '<option value="' + esc(c.id) + '">' + esc(c.zh) + '</option>').join('')
+    + (charactersConfig.other ? '<option value="other">' + esc(charactersConfig.other.zh) + '</option>' : '')
+    + (charactersConfig.general ? '<option value="general">' + esc(charactersConfig.general.zh) + '</option>' : '');
   return [
     '<!doctype html>',
     '<html lang="zh-CN"><head>',
     '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width,initial-scale=1">',
-    '<title>中V 开源生态索引</title>',
-    '<style>',
-    ':root{--bg:#fbfcfe;--fg:#1b1f24;--muted:#5b6570;--line:#e3e8ef;--accent:#66ccff}',
-    '@media(prefers-color-scheme:dark){:root{--bg:#0f1318;--fg:#e6ebf1;--muted:#96a1ad;--line:#232b35}}',
-    '*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif}',
-    'header{padding:28px 20px 12px;max-width:1100px;margin:0 auto}',
-    'h1{margin:0 0 6px;font-size:24px}h1 small{font-size:14px;color:var(--muted);font-weight:400}',
-    '.bar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}',
-    'input,select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font:inherit}',
-    'input{flex:1;min-width:220px}',
-    'main{max-width:1100px;margin:0 auto;padding:0 20px 60px}',
-    '#count{color:var(--muted);font-size:13px;margin:6px 0 14px}',
-    'ul{list-style:none;padding:0;margin:0}',
-    'li{padding:12px 0;border-bottom:1px solid var(--line)}',
-    'li a{color:var(--fg);font-weight:600;text-decoration:none}li a:hover{color:var(--accent)}',
-    '.meta{color:var(--muted);font-size:13px;margin-top:3px}',
-    '.tag{display:inline-block;padding:1px 7px;margin-right:5px;border-radius:99px;background:rgba(102,204,255,.14);color:#2b8fbf;font-size:12px}',
-    '.desc{color:var(--muted);margin-top:4px}',
-    '</style></head><body>',
-    '<header>',
-    '<h1>中V 开源生态索引 <small>Awesome 中V</small></h1>',
-    '<div style="color:var(--muted)">中V（中文虚拟歌手）相关开源仓库、工具、资源与二创项目</div>',
-    '<div class="bar">',
-    '<input id="q" type="search" placeholder="搜索名称、标签或描述（支持模糊匹配）" autocomplete="off">',
+    '<title>中V 开源生态索引 · Awesome 中V</title>',
+    '<meta name="description" content="中V（中文虚拟歌手）开源项目索引">',
+    '<style>' + css() + '</style></head><body>',
+    '<header class="hero">',
+    '<h1>中V <span class="c">开源生态索引</span></h1>',
+    '<p>中文虚拟歌手 · Chinese VOCALOID · 开源项目 · 工具 · 二创</p>',
+    '<div class="links"><a href="https://github.com/cvocaloid-community/awesome-cvocaloid">GitHub 主仓库</a><a href="https://github.com/cvocaloid-community">组织主页</a></div>',
+    '<div class="themes" id="themes">' + sw + '</div>',
+    '</header>',
+    '<div class="wrap">',
+    '<section><h2>✨ 精选推荐 <span class="n">maintainer curated</span></h2><p class="sub">由维护者人工认定的优秀项目</p><div id="featured" class="grid"></div></section>',
+    '<section><h2>🏆 推荐优秀项目 <span class="n">top by stars</span></h2><p class="sub">按 Star 数排名，已排除精选与星数为 0 的项目</p><div id="recommended" class="grid"></div></section>',
+    '<section><h2>🎲 随机看看</h2><p class="sub">从全站随机抽一个项目</p><button class="btn" id="randomBtn">换一个</button><div id="randomBox"></div></section>',
+    '<section><h2>🔍 搜索全部 <span class="n">' + items.length + ' 个项目</span></h2>',
+    '<p class="sub">按名称、标签、描述搜索，支持模糊匹配</p>',
+    '<div class="searchbox">',
+    '<input id="q" type="search" placeholder="搜索：名称 / 标签 / 描述" autocomplete="off">',
     '<select id="tag"><option value="">全部标签</option>' + tagList + '</select>',
     '<select id="char"><option value="">全部角色</option>' + charList + '</select>',
     '</div>',
-    '<div id="count"></div>',
-    '</header>',
-    '<main><ul id="list"></ul></main>',
+    '<div class="muted" id="count"></div>',
+    '<ul class="rows" id="list"></ul>',
+    '</section>',
+    '</div>',
+    '<footer>中V社区 · 非官方社区索引 · 数据每日自动更新</footer>',
     '<script>window.__ITEMS__=' + JSON.stringify(items) + ';</script>',
     '<script>' + o.runtime + '</script>',
     '</body></html>'
-  ].join('\n');
-}
-
-// The browser runtime is the same search implementation, serialised in. Writing it twice
-// would let the page and the tests drift apart.
-function runtimeSource() {
-  return [
-    '(function(){',
-    'var items=window.__ITEMS__||[];',
-    'var q=document.getElementById("q"),tg=document.getElementById("tag"),ch=document.getElementById("char"),list=document.getElementById("list"),count=document.getElementById("count");',
-    'function norm(s){return String(s||"").toLowerCase().normalize("NFKC").replace(/\\s+/g," ").trim();}',
-    'function subseq(n,h){var i=0;for(var k=0;k<h.length;k++){if(h[k]===n[i])i++;if(i>=n.length)return true;}return n.length===0;}',
-    'function dist(a,b){if(a===b)return 0;if(!a.length)return b.length;if(!b.length)return a.length;var p=[];for(var j=0;j<=b.length;j++)p[j]=j;for(var i=1;i<=a.length;i++){var c=[i];for(var j2=1;j2<=b.length;j2++){c[j2]=Math.min(p[j2]+1,c[j2-1]+1,p[j2-1]+(a[i-1]===b[j2-1]?0:1));}p=c;}return p[b.length];}',
-    'function score(tok,it){var n=norm(it.n),d=norm(it.d),t=norm((it.t||[]).join(" ")),c=norm(it.c);if(n.indexOf(tok)===0)return 100;if(n.indexOf(tok)>=0)return 80;if(t.indexOf(tok)>=0)return 60;if(c.indexOf(tok)>=0)return 50;if(d.indexOf(tok)>=0)return 40;if(tok.length>=4&&subseq(tok,n))return 20;if(tok.length>=4&&dist(tok,n)<=1)return 15;return 0;}',
-    'function run(){var toks=norm(q.value).split(" ").filter(Boolean);var tsel=tg.value, csel=ch.value;var out=[];for(var i=0;i<items.length;i++){var it=items[i];if(tsel&&(it.ti||[]).indexOf(tsel)<0)continue;if(csel&&it.c!==csel)continue;var total=0,ok=true;for(var k=0;k<toks.length;k++){var s=score(toks[k],it);if(!s){ok=false;break;}total+=s;}if(!ok)continue;out.push([total,it]);}if(!toks.length)out.sort(function(a,b){return (b[1].s||0)-(a[1].s||0);});else out.sort(function(a,b){return (b[0]-a[0])||((b[1].s||0)-(a[1].s||0));});render(out.map(function(x){return x[1];}));}',
-    'function esc(s){return String(s||"").replace(/[&<>\"\x27]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","\x27":"&#39;"}[c];});}',
-    'function render(rows){count.textContent="共 "+rows.length+" 个条目";var h="";for(var i=0;i<rows.length;i++){var r=rows[i];h+="<li><a href=\""+esc(r.u)+"\" target=\"_blank\" rel=\"noopener\">"+esc(r.n)+"</a>";h+="<div class=\"meta\">"+(r.s?"★"+r.s+" · ":"")+esc(r.l)+(r.c?" · "+esc(r.c):"")+"</div>";if(r.t&&r.t.length){h+="<div class=\"meta\">";for(var k=0;k<r.t.length;k++)h+="<span class=\"tag\">"+esc(r.t[k])+"</span>";h+="</div>";}if(r.d)h+="<div class=\"desc\">"+esc(r.d)+"</div>";h+="</li>";}list.innerHTML=h;}',
-    'q.addEventListener("input",run);tg.addEventListener("change",run);ch.addEventListener("change",run);',
-    'var p=new URLSearchParams(location.search);if(p.get("q"))q.value=p.get("q");if(p.get("tag"))tg.value=p.get("tag");if(p.get("char"))ch.value=p.get("char");',
-    'run();',
-    '})();'
   ].join('\n');
 }
 
@@ -101,12 +146,15 @@ function main() {
   const source = fs.existsSync(aggPath) ? JSON.parse(fs.readFileSync(aggPath, 'utf8')).entries : JSON.parse(fs.readFileSync(listedPath, 'utf8')).entries;
   const tagsConfig = JSON.parse(fs.readFileSync(path.join(root, 'data/tags.json'), 'utf8'));
   const charactersConfig = JSON.parse(fs.readFileSync(path.join(root, 'data/characters.json'), 'utf8'));
-  const items = payload(source, tagsConfig, charactersConfig);
+  const featuredFile = path.join(root, 'data/curated/featured-aggregate.json');
+  const featuredNames = fs.existsSync(featuredFile) ? (JSON.parse(fs.readFileSync(featuredFile, 'utf8')).entries || []).map((e) => e.full_name) : [];
+  const items = payload(source, tagsConfig, charactersConfig, featuredNames);
   fs.mkdirSync(outDir, { recursive: true });
-  fs.writeFileSync(path.join(outDir, 'index.html'), html(items, tagsConfig, charactersConfig, { runtime: runtimeSource() }));
+  const runtime = fs.readFileSync(path.join(root, 'scripts/site-runtime.js'), 'utf8');
+  fs.writeFileSync(path.join(outDir, 'index.html'), html(items, tagsConfig, charactersConfig, { runtime }));
   fs.writeFileSync(path.join(outDir, 'data.json'), JSON.stringify(items) + '\n');
   fs.writeFileSync(path.join(outDir, '.nojekyll'), '');
-  console.log(JSON.stringify({ outDir, items: items.length }, null, 2));
+  console.log(JSON.stringify({ outDir, items: items.length, featured: featuredNames.length }, null, 2));
 }
 
 main();

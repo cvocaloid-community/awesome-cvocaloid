@@ -1,5 +1,7 @@
 # 中V 开源生态索引 · Awesome 中V
 
+**中文** | [English](README_EN.md)
+
 <div align="center">
 
 **中V（中文虚拟歌手）相关开源仓库、工具、资源与二创项目的总索引**
@@ -207,6 +209,7 @@ _暂无。_
 | 苍穹 | [awesome-cangqiong](https://github.com/cvocaloid-community/awesome-cangqiong) |
 | 心华 | [awesome-xinhua](https://github.com/cvocaloid-community/awesome-xinhua) |
 | 其他中V角色 | [awesome-cvocaloid-others](https://github.com/cvocaloid-community/awesome-cvocaloid-others) |
+| 中V综合 | [awesome-cvocaloid-general](https://github.com/cvocaloid-community/awesome-cvocaloid-general) |
 
 → 在线搜索站：https://cvocaloid-community.github.io/awesome-cvocaloid/
 

@@ -106,6 +106,14 @@
       "group": "其他",
       "repo": "awesome-cvocaloid-others",
       "color": "#95A5A6"
+    },
+    {
+      "character": "general",
+      "zh": "中V综合",
+      "en": "General Chinese VOCALOID",
+      "group": "综合",
+      "repo": "awesome-cvocaloid-general",
+      "color": "#66CCFF"
     }
   ]
 }

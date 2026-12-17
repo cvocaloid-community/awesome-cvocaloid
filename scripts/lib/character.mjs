@@ -59,6 +59,7 @@ export function characterById(charactersConfig, id) {
   const hit = roster.find((c) => c.id === id);
   if (hit) return hit;
   if (charactersConfig && charactersConfig.other && charactersConfig.other.id === id) return charactersConfig.other;
+  if (charactersConfig && charactersConfig.general && charactersConfig.general.id === id) return charactersConfig.general;
   return null;
 }
 
@@ -66,5 +67,6 @@ export function allCharacterIds(charactersConfig) {
   const roster = (charactersConfig && charactersConfig.characters) || [];
   const ids = roster.map((c) => c.id);
   if (charactersConfig && charactersConfig.other) ids.push(charactersConfig.other.id);
+  if (charactersConfig && charactersConfig.general) ids.push(charactersConfig.general.id);
   return ids;
 }

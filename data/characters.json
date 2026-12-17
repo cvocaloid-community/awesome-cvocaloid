@@ -237,5 +237,13 @@
     "repo": "awesome-cvocaloid-others",
     "group": "其他",
     "color": "#95A5A6"
+  },
+  "general": {
+    "id": "general",
+    "zh": "中V综合",
+    "en": "General Chinese VOCALOID",
+    "repo": "awesome-cvocaloid-general",
+    "group": "综合",
+    "color": "#66CCFF"
   }
 }
