@@ -1,4 +1,4 @@
-# Community (36)
+# Community (38)
 
 ← [Back to tag index](../TAGS.en.md)
 
@@ -25,16 +25,18 @@
 21. [zb23333ww/koishi-plugin-vsinger-gacha](https://github.com/zb23333ww/koishi-plugin-vsinger-gacha) `★1 · JavaScript · tags: Game & Mod, Community, MCP / Agent` — 基于js的一套VSinger b站收藏集模拟抽卡插件
 22. [2362371984/luotianyi-website](https://github.com/2362371984/luotianyi-website) `HTML · tags: Community, Theme & Skin, Data & Tools, Web` — 洛天依主题网站页面改动方案与修改版页面（含 index.html 与修改脚本）
 23. [Aoi-Karlin/astrbot_plugin_luoyiba](https://github.com/Aoi-Karlin/astrbot_plugin_luoyiba) `Python · tags: TTS & AI, Audio & Assets, Community, MCP / Agent, Music` — 洛一把 · 中V 猜曲：内置洛天依入门曲库与经典曲目预设
-24. [fzr110911G/luotianyi](https://github.com/fzr110911G/luotianyi) `HTML · tags: Community, Web` — 洛天依介绍页（HTML 静态站）
-25. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · tags: Desktop Pet, Audio & Assets, Community, MCP / Agent` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
-26. [jmgay114514/LuoTianyi](https://github.com/jmgay114514/LuoTianyi) `HTML · tags: Audio & Assets, Community` — Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页
-27. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · tags: TTS & AI, Desktop Pet, Community` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
-28. [Kotokowa/luotianyiPost](https://github.com/Kotokowa/luotianyiPost) `JavaScript · tags: Community, Theme & Skin, Images` — 来自瓦纳海姆 · LUOTY：天依蓝 #66ccff 主题个人站，含天依立绘素材
-29. [LIGHT-just/luotianyi.github.io](https://github.com/LIGHT-just/luotianyi.github.io) `HTML · tags: Community, Audio & Assets, Voicebank` — 洛天依百科：单页资料站
-30. [lishu620/luotianyi-wiki](https://github.com/lishu620/luotianyi-wiki) `TypeScript · tags: Community, Data & Tools, Audio & Assets` — 虚拟歌手 洛天依 的资料站：介绍角色、管理她的歌，并把同好制作的页面整理成一套可以一键跳转的导航。
-31. [Not-the-same/luotianyi](https://github.com/Not-the-same/luotianyi) `HTML · tags: Community, Theme & Skin` — 洛天依 · 天依蓝档案：Next.js 搭建的天依主题站点
-32. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
-33. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
-34. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · tags: Audio & Assets, Community, Voicebank, Music` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
-35. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · tags: Game & Mod, Audio & Assets, Community` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
-36. [ZYZXYYDS/LuoTianYi](https://github.com/ZYZXYYDS/LuoTianYi) `HTML · tags: Community, Theme & Skin, Web` — 洛天依主题前端练习页
+24. [baobao1270/lrc-sharing-vc-albums](https://github.com/baobao1270/lrc-sharing-vc-albums) `JavaScript · tags: Data & Tools, Audio & Assets, Community, Voicebank, Music` — VC歌词分享网：以专辑为单位浏览与下载 LRC 的中文 VOCALOID 静态站
+25. [fzr110911G/luotianyi](https://github.com/fzr110911G/luotianyi) `HTML · tags: Community, Web` — 洛天依介绍页（HTML 静态站）
+26. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · tags: Desktop Pet, Audio & Assets, Community, MCP / Agent` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
+27. [jmgay114514/LuoTianyi](https://github.com/jmgay114514/LuoTianyi) `HTML · tags: Audio & Assets, Community` — Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页
+28. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · tags: TTS & AI, Desktop Pet, Community` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
+29. [Kotokowa/luotianyiPost](https://github.com/Kotokowa/luotianyiPost) `JavaScript · tags: Community, Theme & Skin, Images` — 来自瓦纳海姆 · LUOTY：天依蓝 #66ccff 主题个人站，含天依立绘素材
+30. [LIGHT-just/luotianyi.github.io](https://github.com/LIGHT-just/luotianyi.github.io) `HTML · tags: Community, Audio & Assets, Voicebank` — 洛天依百科：单页资料站
+31. [lishu620/luotianyi-wiki](https://github.com/lishu620/luotianyi-wiki) `TypeScript · tags: Community, Data & Tools, Audio & Assets` — 虚拟歌手 洛天依 的资料站：介绍角色、管理她的歌，并把同好制作的页面整理成一套可以一键跳转的导航。
+32. [Not-the-same/luotianyi](https://github.com/Not-the-same/luotianyi) `HTML · tags: Community, Theme & Skin` — 洛天依 · 天依蓝档案：Next.js 搭建的天依主题站点
+33. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
+34. [snowrabbit-top/vsinger](https://github.com/snowrabbit-top/vsinger) `HTML · tags: Data & Tools, Audio & Assets, Community` — VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据
+35. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
+36. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · tags: Audio & Assets, Community, Voicebank, Music` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
+37. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · tags: Game & Mod, Audio & Assets, Community` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
+38. [ZYZXYYDS/LuoTianYi](https://github.com/ZYZXYYDS/LuoTianYi) `HTML · tags: Community, Theme & Skin, Web` — 洛天依主题前端练习页

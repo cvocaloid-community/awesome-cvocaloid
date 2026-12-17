@@ -1,4 +1,4 @@
-# Data & Tools (25)
+# Data & Tools (28)
 
 ← [Back to tag index](../TAGS.en.md)
 
@@ -16,14 +16,17 @@
 12. [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python · tags: TTS & AI, Desktop Pet, Live2D, Data & Tools, MCP / Agent` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
 13. [1449256968-dev/ace-studio-ling-tianyi](https://github.com/1449256968-dev/ace-studio-ling-tianyi) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Voicebank, MCP / Agent` — ACE Studio 中文歌声调教 Skill：乐正绫主唱、洛天依和声，含双声部案例与离线检查工具
 14. [2362371984/luotianyi-website](https://github.com/2362371984/luotianyi-website) `HTML · tags: Community, Theme & Skin, Data & Tools, Web` — 洛天依主题网站页面改动方案与修改版页面（含 index.html 与修改脚本）
-15. [dmnkx/vsinger-rn](https://github.com/dmnkx/vsinger-rn) `TypeScript · tags: Data & Tools, Web` — React Native List App
-16. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · tags: Data & Tools, Audio & Assets, Music` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
-17. [Fujishima-Rurino/vsinger-song-finder](https://github.com/Fujishima-Rurino/vsinger-song-finder) `JavaScript · tags: Data & Tools, Music` — node.js utility to search through vsinger/tuber streams for specific songs
-18. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · tags: Theme & Skin, Data & Tools` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
-19. [koibi2/Vocaloid-singer-name-in-VSQX](https://github.com/koibi2/Vocaloid-singer-name-in-VSQX) `tags: Data & Tools, Audio & Assets, Voicebank` — Vocaloid歌手信息的对应表。vocaloid singer's name in vsqx(vocaloid3、4)。
-20. [lishu620/luotianyi-wiki](https://github.com/lishu620/luotianyi-wiki) `TypeScript · tags: Community, Data & Tools, Audio & Assets` — 虚拟歌手 洛天依 的资料站：介绍角色、管理她的歌，并把同好制作的页面整理成一套可以一键跳转的导航。
-21. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
-22. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
-23. [XinChengP/Luo_Tianyi_Image](https://github.com/XinChengP/Luo_Tianyi_Image) `tags: Data & Tools, Images` — 这是一个用于存放洛天依相关图片的图床仓库，方便统一管理和引用素材。
-24. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · tags: Game & Mod, Data & Tools, Audio & Assets, Music, Game` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
-25. [zxt4230980/LuoTianyiVOCALOID](https://github.com/zxt4230980/LuoTianyiVOCALOID) `tags: Data & Tools, Audio & Assets, Voicebank` — 洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等
+15. [baobao1270/lrc-sharing-vc-albums](https://github.com/baobao1270/lrc-sharing-vc-albums) `JavaScript · tags: Data & Tools, Audio & Assets, Community, Voicebank, Music` — VC歌词分享网：以专辑为单位浏览与下载 LRC 的中文 VOCALOID 静态站
+16. [dmnkx/vsinger-rn](https://github.com/dmnkx/vsinger-rn) `TypeScript · tags: Data & Tools, Web` — React Native List App
+17. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · tags: Data & Tools, Audio & Assets, Music` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
+18. [Fujishima-Rurino/vsinger-song-finder](https://github.com/Fujishima-Rurino/vsinger-song-finder) `JavaScript · tags: Data & Tools, Music` — node.js utility to search through vsinger/tuber streams for specific songs
+19. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · tags: Theme & Skin, Data & Tools` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
+20. [Jeffreyz8102/vsinger-live-track](https://github.com/Jeffreyz8102/vsinger-live-track) `TypeScript · tags: Data & Tools, Audio & Assets` — VSinger 演出歌单追踪：Vsinger 六人 + 嘉宾演出者，events/setlists 数据
+21. [koibi2/Vocaloid-singer-name-in-VSQX](https://github.com/koibi2/Vocaloid-singer-name-in-VSQX) `tags: Data & Tools, Audio & Assets, Voicebank` — Vocaloid歌手信息的对应表。vocaloid singer's name in vsqx(vocaloid3、4)。
+22. [lishu620/luotianyi-wiki](https://github.com/lishu620/luotianyi-wiki) `TypeScript · tags: Community, Data & Tools, Audio & Assets` — 虚拟歌手 洛天依 的资料站：介绍角色、管理她的歌，并把同好制作的页面整理成一套可以一键跳转的导航。
+23. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
+24. [snowrabbit-top/vsinger](https://github.com/snowrabbit-top/vsinger) `HTML · tags: Data & Tools, Audio & Assets, Community` — VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据
+25. [sunny-luoyun/bilibili_vc](https://github.com/sunny-luoyun/bilibili_vc) `Python · tags: Data & Tools, Audio & Assets, Community, Voicebank` — B 站中文 VOCALOID 周刊统计数据整理
+26. [XinChengP/Luo_Tianyi_Image](https://github.com/XinChengP/Luo_Tianyi_Image) `tags: Data & Tools, Images` — 这是一个用于存放洛天依相关图片的图床仓库，方便统一管理和引用素材。
+27. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · tags: Game & Mod, Data & Tools, Audio & Assets, Music, Game` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
+28. [zxt4230980/LuoTianyiVOCALOID](https://github.com/zxt4230980/LuoTianyiVOCALOID) `tags: Data & Tools, Audio & Assets, Voicebank` — 洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等

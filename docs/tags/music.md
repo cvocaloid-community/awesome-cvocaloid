@@ -1,4 +1,4 @@
-# 音乐作品 (25)
+# 音乐作品 (26)
 
 ← [返回标签索引](../TAGS.md)
 
@@ -20,10 +20,11 @@
 16. [qqwqqk/Vocaloid.github.io](https://github.com/qqwqqk/Vocaloid.github.io) `★1 · TypeScript · 标签: 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — vsinger music player
 17. [SomeVincentZyuMaths/luo-tianyi-chuang-pv](https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv) `★1 · Python · 标签: 音频·乐谱·素材, 社区站点与服务, 音乐作品` — 张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV：渲染源码与版本备份
 18. [Aoi-Karlin/astrbot_plugin_luoyiba](https://github.com/Aoi-Karlin/astrbot_plugin_luoyiba) `Python · 标签: 语音合成与对话 AI, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件, 音乐作品` — 洛一把 · 中V 猜曲：内置洛天依入门曲库与经典曲目预设
-19. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
-20. [Fujishima-Rurino/vsinger-song-finder](https://github.com/Fujishima-Rurino/vsinger-song-finder) `JavaScript · 标签: 数据·知识库·工具链, 音乐作品` — node.js utility to search through vsinger/tuber streams for specific songs
-21. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 音频·乐谱·素材, Web 前端, 音乐作品` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
-22. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 音乐作品, 游戏` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
-23. [mistrain1128/rainlove-opensource](https://github.com/mistrain1128/rainlove-opensource) `Python · 标签: 音频·乐谱·素材, 声库与调教, 音乐作品` — 洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜
-24. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · 标签: 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
-25. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · 标签: 游戏·模组·硬件, 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品, 游戏` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
+19. [baobao1270/lrc-sharing-vc-albums](https://github.com/baobao1270/lrc-sharing-vc-albums) `JavaScript · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — VC歌词分享网：以专辑为单位浏览与下载 LRC 的中文 VOCALOID 静态站
+20. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
+21. [Fujishima-Rurino/vsinger-song-finder](https://github.com/Fujishima-Rurino/vsinger-song-finder) `JavaScript · 标签: 数据·知识库·工具链, 音乐作品` — node.js utility to search through vsinger/tuber streams for specific songs
+22. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 音频·乐谱·素材, Web 前端, 音乐作品` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
+23. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 音乐作品, 游戏` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
+24. [mistrain1128/rainlove-opensource](https://github.com/mistrain1128/rainlove-opensource) `Python · 标签: 音频·乐谱·素材, 声库与调教, 音乐作品` — 洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜
+25. [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript · 标签: 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
+26. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · 标签: 游戏·模组·硬件, 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品, 游戏` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
