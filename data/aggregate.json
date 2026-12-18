@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T15:57:27.345Z",
+  "generated_at": "2026-12-18T20:48:18.760Z",
   "total": 126,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "03cdb76",
+      "sha": "ab24f9c",
       "entries": 92,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "fc2fcd2",
+      "sha": "41ac82e",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "cb19881",
+      "sha": "cc80a11",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "42cce7d",
+      "sha": "1f12e31",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "86cb2b7",
+      "sha": "bebe3b2",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "a2ed078",
+      "sha": "44c1f9c",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "f5680bb",
+      "sha": "4e018ef",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "a492b7b",
+      "sha": "9d6c44d",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "6f8d9a5",
+      "sha": "e34e191",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "aae2afb",
+      "sha": "e75e542",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "43d462c",
+      "sha": "46d59f8",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "1fbbc0d",
+      "sha": "0143c9c",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "0b93342",
+      "sha": "c0c9c25",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "2c95093",
+      "sha": "f79c204",
       "entries": 34,
       "featured": 0
     }
@@ -970,7 +970,7 @@
       "desc": "鸣依阁 —— 洛天依个人站·在线访问：https://mingyige.pages.dev/",
       "stars": 2,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18T11:37:39Z",
+      "pushed_at": "2026-12-18T12:38:56Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-12",
