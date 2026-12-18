@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T08:46:20.260Z",
+  "generated_at": "2026-12-18T15:57:27.345Z",
   "total": 126,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "a98ba36",
+      "sha": "03cdb76",
       "entries": 92,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "76630f2",
+      "sha": "fc2fcd2",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "57c14a7",
+      "sha": "cb19881",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "c1b7571",
+      "sha": "42cce7d",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "fd9fcd2",
+      "sha": "86cb2b7",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "cf7e3c4",
+      "sha": "a2ed078",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "a7e87ac",
+      "sha": "f5680bb",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "1ed30f1",
+      "sha": "a492b7b",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "2f223af",
+      "sha": "6f8d9a5",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "c75f0bf",
+      "sha": "aae2afb",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "9173ee2",
+      "sha": "43d462c",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "ffcf141",
+      "sha": "1fbbc0d",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "6a96fb1",
+      "sha": "0b93342",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "a15b2ce",
+      "sha": "2c95093",
       "entries": 34,
       "featured": 0
     }
@@ -369,7 +369,7 @@
       "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
       "stars": 11,
       "language": null,
-      "pushed_at": "2026-12-17T17:57:57Z",
+      "pushed_at": "2026-12-18T09:28:01Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
@@ -970,7 +970,7 @@
       "desc": "鸣依阁 —— 洛天依个人站·在线访问：https://mingyige.pages.dev/",
       "stars": 2,
       "language": "TypeScript",
-      "pushed_at": "2026-11-17T10:08:23Z",
+      "pushed_at": "2026-12-18T11:37:39Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-12",
