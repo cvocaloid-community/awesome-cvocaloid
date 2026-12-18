@@ -57,23 +57,31 @@ const T = {
     random: '随机看看', again: '换一个',
     all: '全部项目', allSub: '按 Star 数排列，可搜索与筛选',
     tagsTitle: '标签', tagsSub: '每个标签下的项目',
-    about: '关于',
+    about: '关于与参与',
     count: (n) => n + ' 个项目',
     allTag: '全部标签', allChar: '全部角色',
     footerLeft: '中V社区 · 非官方社区索引', footerRight: '数据每日自动更新',
     drawHeader: '🎲 随机抽卡', drawOpen: '打开仓库', fabRandom: '🎲 随机',
-    aboutEyebrow: 'ABOUT',
-    aboutDesc: '非官方社区索引，数据每日自动同步。应援色、语言与明暗主题保存在本地浏览器。',
-    aboutCards: [
-      ['收录什么', '中V（中文虚拟歌手）相关的开源仓库：语音合成、AI Agent、Live2D、游戏模组、主题美化与社区站点。'],
-      ['怎么来的', '自动化每日扫描 GitHub 公开仓库，按相关性评分入队；是否收录由维护者人工裁决。'],
-      ['数据在哪', '全部数据来自公开 GitHub 仓库。本页只是静态展示，不存储任何用户数据。']
+    aboutEyebrow: 'ABOUT & CONTRIBUTE',
+    aboutDesc: '本索引由社区维护。推荐新项目、修正条目或参与建设，请到对应的角色分卷仓库操作。',
+    aboutActionsTitle: '如何参与',
+    aboutActions: [
+      ['推荐新项目', '在对应角色分卷仓库的 Issues 里选择「新增条目」模板，填写仓库与相关性证据。', '去提交 →', 'https://github.com/cvocaloid-community/awesome-luotianyi/issues/new/choose'],
+      ['条目有误', '在条目所在分卷仓库的 Issues 里选择「修正条目」模板，说明哪里错了。', '去修正 →', 'https://github.com/cvocaloid-community/awesome-luotianyi/issues/new/choose'],
+      ['直接改数据', '编辑分卷仓库的 data/entries/listed.json 并提 PR，流程见贡献指南。', '看贡献指南 →', 'https://github.com/cvocaloid-community/awesome-luotianyi/blob/main/docs/CONTRIBUTING.md'],
+      ['了解规则', '收录标准见 CRITERIA，名单制度与治理见 GOVERNANCE。', '看收录标准 →', 'https://github.com/cvocaloid-community/awesome-luotianyi/blob/main/docs/CRITERIA.md']
     ],
-    aboutCriteriaTitle: '收录标准',
-    aboutCriteria: ['主题明确相关：仓库名、描述、README 或 topics 出现中V 角色或相关术语；', '有实际内容：仓库非空且与中V 相关；', '可访问：仓库未归档。'],
-    aboutStatesTitle: '名单制度',
-    aboutStates: [['listed', '已收录'], ['low', '相关性较低'], ['excluded', '技术性排除'], ['rejected', '人工否决（附理由）'], ['candidate', '候选，等待裁决']],
-    aboutLinks: '链接'
+    aboutVolumesTitle: '角色分卷仓库',
+    aboutVolumesSub: '每个角色一个独立仓库，条目归属以该卷为准。',
+    aboutDecideTitle: '裁决命令',
+    aboutDecideDesc: '有 write 权限的维护者在候选 Issue 里评论：',
+    aboutDecide: ['/approve <tag-id>', '/reject <理由>', '/exclude <理由>'],
+    aboutLinks: '相关链接',
+    aboutLinksList: [
+      ['主仓库（索引与聚合）', 'https://github.com/cvocaloid-community/awesome-cvocaloid'],
+      ['组织主页', 'https://github.com/cvocaloid-community'],
+      ['在线搜索站', 'https://cvocaloid-community.github.io/awesome-cvocaloid/']
+    ]
   },
   en: {
     brand: 'Awesome 中V',
@@ -91,23 +99,31 @@ const T = {
     random: 'Random pick', again: 'Another',
     all: 'All projects', allSub: 'Sorted by stars; searchable and filterable',
     tagsTitle: 'Tags', tagsSub: 'Projects under each tag',
-    about: 'About',
+    about: 'About & Contribute',
     count: (n) => n + ' projects',
     allTag: 'All tags', allChar: 'All characters',
     footerLeft: '中V community · unofficial index', footerRight: 'updated daily',
     drawHeader: '🎲 Random Pick', drawOpen: 'Open Repo', fabRandom: '🎲 Roll',
-    aboutEyebrow: 'ABOUT',
-    aboutDesc: 'An unofficial community index, synced daily. Accent colour, language and theme are kept in your browser.',
-    aboutCards: [
-      ['What is listed', 'Open-source repositories about 中V (Chinese VOCALOID): speech synthesis, AI agents, Live2D, game mods, themes and community sites.'],
-      ['How it is built', 'Automated daily scans of public GitHub repositories are scored and queued; inclusion is decided by a maintainer.'],
-      ['Where data lives', 'All data comes from public GitHub repositories. This page is static and stores no user data.']
+    aboutEyebrow: 'ABOUT & CONTRIBUTE',
+    aboutDesc: 'This index is maintained by the community. To suggest a project, fix an entry or contribute, go to the relevant character volume repository.',
+    aboutActionsTitle: 'How to contribute',
+    aboutActions: [
+      ['Suggest a project', 'Open an issue in the matching character volume using the "Add repository" template, with evidence of relevance.', 'Open an issue →', 'https://github.com/cvocaloid-community/awesome-luotianyi/issues/new/choose'],
+      ['Report a problem', 'Open an issue in that volume using the "Report a correction" template and explain what is wrong.', 'Report →', 'https://github.com/cvocaloid-community/awesome-luotianyi/issues/new/choose'],
+      ['Edit data directly', 'Edit data/entries/listed.json in the volume repository and open a PR; see the contributing guide.', 'Contributing guide →', 'https://github.com/cvocaloid-community/awesome-luotianyi/blob/main/docs/CONTRIBUTING.md'],
+      ['Read the rules', 'Inclusion criteria live in CRITERIA; list policy and governance in GOVERNANCE.', 'Inclusion criteria →', 'https://github.com/cvocaloid-community/awesome-luotianyi/blob/main/docs/CRITERIA.md']
     ],
-    aboutCriteriaTitle: 'Inclusion criteria',
-    aboutCriteria: ['Clearly on topic: the name, description, README or topics name a 中V character or term;', 'Substantial: the repository is not empty and is about 中V;', 'Accessible: the repository is not archived.'],
-    aboutStatesTitle: 'List states',
-    aboutStates: [['listed', 'included'], ['low', 'low relevance'], ['excluded', 'technically excluded'], ['rejected', 'rejected by a maintainer (with reason)'], ['candidate', 'awaiting a decision']],
-    aboutLinks: 'Links'
+    aboutVolumesTitle: 'Character volumes',
+    aboutVolumesSub: 'One repository per character; ownership of an entry is decided by that volume.',
+    aboutDecideTitle: 'Decision commands',
+    aboutDecideDesc: 'A maintainer with write access comments on a candidate issue:',
+    aboutDecide: ['/approve <tag-id>', '/reject <reason>', '/exclude <reason>'],
+    aboutLinks: 'Links',
+    aboutLinksList: [
+      ['Main repository (index & aggregation)', 'https://github.com/cvocaloid-community/awesome-cvocaloid'],
+      ['Organisation', 'https://github.com/cvocaloid-community'],
+      ['Search site', 'https://cvocaloid-community.github.io/awesome-cvocaloid/']
+    ]
   }
 };
 
@@ -225,22 +241,25 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
       + '</div></div></div></main>';
     out[pageUrl('tags', lang)] = shell(lang, 2, tagBody, null, css, runtime);
 
-    // --- about ---
+    // --- about: a guide that sends readers to the repositories to act ---
+    const volumes = ((charactersConfig.characters || []).map((c) => ({ repo: c.repo, zh: c.zh, en: c.en || c.id })))
+      .concat(charactersConfig.other ? [{ repo: charactersConfig.other.repo, zh: charactersConfig.other.zh, en: charactersConfig.other.en || charactersConfig.other.zh }] : [])
+      .concat(charactersConfig.general ? [{ repo: charactersConfig.general.repo, zh: charactersConfig.general.zh, en: charactersConfig.general.en || charactersConfig.general.zh }] : []);
     const aboutBody = '<main class="container"><div class="page-view is-active">'
       + '<section class="hero" style="padding-bottom:8px"><div>'
       + '<span class="hero-eyebrow">' + esc(t.aboutEyebrow) + '</span>'
       + '<h1 class="hero-title" style="font-size:clamp(24px,3vw,32px)">' + esc(t.about) + '</h1>'
       + '<p class="hero-desc">' + esc(t.aboutDesc) + '</p></div></section>'
-      + '<section class="section"><div class="card-grid">'
-      + t.aboutCards.map(([h, body]) => '<div class="repo-card"><h3 class="repo-name">' + esc(h) + '</h3><p class="repo-desc" style="-webkit-line-clamp:unset">' + esc(body) + '</p></div>').join('')
+      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutActionsTitle) + '</h2></div><div class="card-grid">'
+      + t.aboutActions.map(([h, body, cta, href]) => '<div class="repo-card"><h3 class="repo-name">' + esc(h) + '</h3><p class="repo-desc" style="-webkit-line-clamp:unset">' + esc(body) + '</p><div class="card-foot"><a class="btn ripple-host" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(cta) + '</a></div></div>').join('')
       + '</div></section>'
-      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutCriteriaTitle) + '</h2></div>'
-      + '<div class="repo-card"><ol style="margin:0;padding-left:20px;font-size:13.5px;color:var(--text-2);line-height:1.9">' + t.aboutCriteria.map((c) => '<li>' + esc(c) + '</li>').join('') + '</ol></div></section>'
-      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutStatesTitle) + '</h2></div>'
-      + '<div class="repo-card"><div class="card-foot" style="border:0;gap:10px">' + t.aboutStates.map(([k, v]) => '<span class="tag-pill" style="font-size:12.5px;padding:5px 11px"><code>' + esc(k) + '</code> · ' + esc(v) + '</span>').join('') + '</div></div></section>'
+      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutVolumesTitle) + '</h2><span class="section-meta">' + esc(t.aboutVolumesSub) + '</span></div>'
+      + '<div class="card-foot" style="border:0;gap:8px">' + volumes.map((v) => '<a class="tag-pill" style="font-size:13px;padding:6px 12px" href="https://github.com/cvocaloid-community/' + esc(v.repo) + '" target="_blank" rel="noopener">' + esc(isEn ? v.en : v.zh) + '</a>').join('') + '</div></section>'
+      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutDecideTitle) + '</h2></div>'
+      + '<div class="repo-card"><p class="repo-desc" style="-webkit-line-clamp:unset">' + esc(t.aboutDecideDesc) + '</p>'
+      + '<div class="card-foot" style="border:0;gap:8px">' + t.aboutDecide.map((c) => '<code style="font-size:12.5px;padding:4px 8px;background:var(--surface-muted);border-radius:4px">' + esc(c) + '</code>').join('') + '</div></div></section>'
       + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutLinks) + '</h2></div>'
-      + '<div class="card-foot" style="border:0;gap:10px"><a class="btn ripple-host" href="https://github.com/cvocaloid-community/awesome-cvocaloid" target="_blank" rel="noopener">awesome-cvocaloid</a>'
-      + '<a class="btn ripple-host" href="https://github.com/cvocaloid-community" target="_blank" rel="noopener">cvocaloid-community</a></div></section>'
+      + '<div class="card-foot" style="border:0;gap:10px">' + t.aboutLinksList.map(([label, href]) => '<a class="btn ripple-host" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(label) + '</a>').join('') + '</div></section>'
       + '</div></main>';
     out[pageUrl('about', lang)] = shell(lang, 3, aboutBody, null, css, runtime);
   }
