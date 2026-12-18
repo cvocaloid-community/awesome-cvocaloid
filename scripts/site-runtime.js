@@ -57,13 +57,42 @@
     rb.addEventListener('click', rnd);
     rnd();
   }
+  // Accent swatches: the colour is remembered so it survives page changes.
   var sws = document.querySelectorAll('.sw');
+  var savedAccent = null;
+  try { savedAccent = localStorage.getItem('cv-accent'); } catch (e) {}
   for (var i = 0; i < sws.length; i++) {
+    if (savedAccent && sws[i].getAttribute('data-color').toLowerCase() === savedAccent.toLowerCase()) {
+      for (var k0 = 0; k0 < sws.length; k0++) sws[k0].classList.remove('on');
+      sws[i].classList.add('on');
+    }
     sws[i].addEventListener('click', function () {
-      document.documentElement.style.setProperty('--accent', this.getAttribute('data-color'));
-      document.documentElement.style.setProperty('--soft', this.getAttribute('data-soft'));
+      var c = this.getAttribute('data-color');
+      document.documentElement.style.setProperty('--accent', c);
+      document.documentElement.style.setProperty('--accent2', c);
       for (var j = 0; j < sws.length; j++) sws[j].classList.remove('on');
       this.classList.add('on');
+      try { localStorage.setItem('cv-accent', c); localStorage.setItem('cv-accent2', c); } catch (e) {}
+    });
+  }
+
+  // Light/dark toggle. The initial value is applied by the inline boot script in <head>
+  // so there is no flash of the wrong theme; this only flips and remembers it.
+  var themeBtn = document.getElementById('themeBtn');
+  function currentTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  }
+  function paintThemeButton() {
+    if (!themeBtn) return;
+    themeBtn.textContent = currentTheme() === 'dark' ? '☀' : '☾';
+  }
+  if (themeBtn) {
+    paintThemeButton();
+    themeBtn.addEventListener('click', function () {
+      var next = currentTheme() === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('cv-theme', next); } catch (e) {}
+      paintThemeButton();
     });
   }
 
