@@ -19,11 +19,11 @@
     return p[b.length];
   }
   function score(tok, it) {
-    var n = norm(it.n), d = norm(it.d), t = norm((it.t || []).join(' ')), c = norm(it.c), ce = norm(it.ce || '');
+    var n = norm(it.n), d = norm(it.d), t = norm((it.t || []).join(' ')) + ' ' + norm((it.te || []).join(' ')), c = norm(it.c) + ' ' + norm(it.ce || '');
     if (n.indexOf(tok) === 0) return 100;
     if (n.indexOf(tok) >= 0) return 80;
-    if (t.indexOf(tok) >= 0 || norm((it.te || []).join(' ')).indexOf(tok) >= 0) return 60;
-    if (c.indexOf(tok) >= 0 || ce.indexOf(tok) >= 0) return 50;
+    if (t.indexOf(tok) >= 0) return 60;
+    if (c.indexOf(tok) >= 0) return 50;
     if (d.indexOf(tok) >= 0) return 40;
     if (tok.length >= 4 && subseq(tok, n)) return 20;
     if (tok.length >= 4 && dist(tok, n) <= 1) return 15;
@@ -34,20 +34,18 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  function card(it) {
-    var h = '<a class="card" href="' + esc(it.u) + '" target="_blank" rel="noopener">';
-    h += '<div class="nm">' + esc(it.n) + '</div>';
-    h += '<div class="meta">' + (it.s ? '<span class="star">★' + it.s + '</span> · ' : '') + esc(it.l) + ' · ' + esc(it.c) + '</div>';
-    if (it.d) h += '<div class="ds">' + esc(it.d) + '</div>';
-    if (it.t && it.t.length) {
-      h += '<div class="tags">';
-      for (var k = 0; k < it.t.length; k++) h += '<span class="tg">' + esc(it.t[k]) + '</span>';
-      h += '</div>';
-    }
-    return h + '</a>';
+  function card(it, rank) {
+    var tags = (it.t || []).map(function (x) { return '<span class="tag-pill">' + esc(x) + '</span>'; }).join('');
+    return '<a class="repo-card" href="' + esc(it.u) + '" target="_blank" rel="noopener">'
+      + '<div class="card-top"><div class="card-top-left">' + (rank ? '<span class="rank">#' + rank + '</span>' : '') + '<span>' + esc(it.l || '—') + '</span></div>'
+      + (it.s ? '<span class="stars">★ ' + it.s + '</span>' : '') + '</div>'
+      + '<h3 class="repo-name">' + esc(it.n) + '</h3>'
+      + (it.d ? '<p class="repo-desc">' + esc(it.d) + '</p>' : '<p class="repo-desc"></p>')
+      + '<div class="card-foot">' + (it.c ? '<span class="singer-chip">' + esc(it.c) + '</span>' : '') + tags + '</div>'
+      + '</a>';
   }
 
-  // --- index page: random pick + theme swatches ---
+  // --- random pick (home) ---
   var rb = document.getElementById('randomBtn');
   if (rb) {
     var rnd = function () {
@@ -57,66 +55,57 @@
     rb.addEventListener('click', rnd);
     rnd();
   }
-  // Accent swatches: the colour is remembered so it survives page changes.
-  var sws = document.querySelectorAll('.sw');
-  var savedAccent = null;
-  try { savedAccent = localStorage.getItem('cv-accent'); } catch (e) {}
+
+  // --- accent swatches ---
+  var sws = document.querySelectorAll('.swatch');
   for (var i = 0; i < sws.length; i++) {
-    if (savedAccent && sws[i].getAttribute('data-color').toLowerCase() === savedAccent.toLowerCase()) {
-      for (var k0 = 0; k0 < sws.length; k0++) sws[k0].classList.remove('on');
-      sws[i].classList.add('on');
-    }
     sws[i].addEventListener('click', function () {
       var c = this.getAttribute('data-color');
       document.documentElement.style.setProperty('--accent', c);
-      document.documentElement.style.setProperty('--accent2', c);
-      for (var j = 0; j < sws.length; j++) sws[j].classList.remove('on');
-      this.classList.add('on');
-      try { localStorage.setItem('cv-accent', c); localStorage.setItem('cv-accent2', c); } catch (e) {}
+      document.documentElement.setAttribute('data-singer', this.getAttribute('data-singer') || '');
+      for (var j = 0; j < sws.length; j++) sws[j].classList.remove('is-active');
+      this.classList.add('is-active');
+      try { localStorage.setItem('cv-accent', c); localStorage.setItem('cv-singer', this.getAttribute('data-singer') || ''); } catch (e) {}
     });
   }
 
-  // Light/dark toggle. The initial value is applied by the inline boot script in <head>
-  // so there is no flash of the wrong theme; this only flips and remembers it.
+  // --- light/dark ---
   var themeBtn = document.getElementById('themeBtn');
-  function currentTheme() {
-    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-  }
-  function paintThemeButton() {
-    if (!themeBtn) return;
-    themeBtn.textContent = currentTheme() === 'dark' ? '☀' : '☾';
-  }
+  function theme() { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
+  function paint() { if (themeBtn) themeBtn.textContent = theme() === 'dark' ? '☀' : '☾'; }
   if (themeBtn) {
-    paintThemeButton();
+    paint();
     themeBtn.addEventListener('click', function () {
-      var next = currentTheme() === 'dark' ? 'light' : 'dark';
+      var next = theme() === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
       try { localStorage.setItem('cv-theme', next); } catch (e) {}
-      paintThemeButton();
+      paint();
     });
   }
 
-  // --- projects page: search + filters ---
+  // --- cursor aura (design detail) ---
+  var aura = document.querySelector('.cursor-aura');
+  if (aura) {
+    document.addEventListener('mousemove', function (e) {
+      aura.style.setProperty('--cursor-x', e.clientX + 'px');
+      aura.style.setProperty('--cursor-y', e.clientY + 'px');
+    }, { passive: true });
+  }
+
+  // --- projects page ---
   if (!list) return;
   function render(rows) {
-    if (count) count.textContent = '共 ' + rows.length + ' 个条目';
-    var h = '';
-    for (var i = 0; i < rows.length; i++) {
-      var r = rows[i];
-      h += '<li><a href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(r.n) + '</a> <span class="muted">' + (r.s ? '★' + r.s + ' · ' : '') + esc(r.l) + ' · ' + esc(r.c) + '</span>';
-      if (r.d) h += '<div class="muted">' + esc(r.d) + '</div>';
-      h += '</li>';
-    }
-    list.innerHTML = h;
+    if (count) count.textContent = rows.length + ' / ' + items.length;
+    list.innerHTML = rows.map(function (r, n) { return card(r, n + 1); }).join('');
   }
   function run() {
-    var toks = norm(q.value).split(' ').filter(Boolean);
+    var toks = norm(q && q.value ? q.value : '').split(' ').filter(Boolean);
     var tsel = tg ? tg.value : '', csel = ch ? ch.value : '';
     var out = [];
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
       if (tsel && (it.ti || []).indexOf(tsel) < 0) continue;
-      if (csel && ((it.ce || '') !== csel) && it.c !== csel) continue;
+      if (csel && it.c !== csel && it.ce !== csel) continue;
       var total = 0, ok = true;
       for (var k = 0; k < toks.length; k++) { var s = score(toks[k], it); if (!s) { ok = false; break; } total += s; }
       if (!ok) continue;
