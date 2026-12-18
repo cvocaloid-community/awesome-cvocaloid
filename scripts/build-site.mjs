@@ -79,8 +79,7 @@ const T = {
     aboutLinks: '相关链接',
     aboutLinksList: [
       ['主仓库（索引与聚合）', 'https://github.com/cvocaloid-community/awesome-cvocaloid'],
-      ['组织主页', 'https://github.com/cvocaloid-community'],
-      ['在线搜索站', 'https://cvocaloid-community.github.io/awesome-cvocaloid/']
+      ['组织主页', 'https://github.com/cvocaloid-community']
     ]
   },
   en: {
@@ -121,8 +120,7 @@ const T = {
     aboutLinks: 'Links',
     aboutLinksList: [
       ['Main repository (index & aggregation)', 'https://github.com/cvocaloid-community/awesome-cvocaloid'],
-      ['Organisation', 'https://github.com/cvocaloid-community'],
-      ['Search site', 'https://cvocaloid-community.github.io/awesome-cvocaloid/']
+      ['Organisation', 'https://github.com/cvocaloid-community']
     ]
   }
 };
