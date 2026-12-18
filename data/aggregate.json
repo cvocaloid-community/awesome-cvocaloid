@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T01:46:30.280Z",
+  "generated_at": "2026-12-18T08:46:20.260Z",
   "total": 126,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "6a69a9a",
+      "sha": "a98ba36",
       "entries": 92,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "3b33690",
+      "sha": "76630f2",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "dd47c63",
+      "sha": "57c14a7",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "344dc75",
+      "sha": "c1b7571",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "7ea4066",
+      "sha": "fd9fcd2",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "e1f50e3",
+      "sha": "cf7e3c4",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "dab8dc3",
+      "sha": "a7e87ac",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "8e489be",
+      "sha": "1ed30f1",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "9a44343",
+      "sha": "2f223af",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "7187907",
+      "sha": "c75f0bf",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "c40f381",
+      "sha": "9173ee2",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "18feb15",
+      "sha": "ffcf141",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "9aae0a3",
+      "sha": "6a96fb1",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "01736fc",
+      "sha": "a15b2ce",
       "entries": 34,
       "featured": 0
     }
@@ -800,7 +800,7 @@
       "desc": "洛佬の美图：洛天依图片素材仓库",
       "stars": 3,
       "language": "JavaScript",
-      "pushed_at": "2026-12-17T20:36:17Z",
+      "pushed_at": "2026-12-18T01:52:52Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-10",
