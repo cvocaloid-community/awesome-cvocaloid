@@ -60,8 +60,20 @@ const T = {
     about: '关于',
     count: (n) => n + ' 个项目',
     allTag: '全部标签', allChar: '全部角色',
-    footer: '中V社区 · 非官方社区索引 · 数据每日自动更新',
-    aboutBody: ['本页是一个静态的中V（中文虚拟歌手）开源项目索引，数据来自 GitHub 上的公开仓库。', '收录标准、名单制度与自动化流程见 GitHub 主仓库的文档。']
+    footerLeft: '中V社区 · 非官方社区索引', footerRight: '数据每日自动更新',
+    drawHeader: '🎲 随机抽卡', drawOpen: '打开仓库', fabRandom: '🎲 随机',
+    aboutEyebrow: 'ABOUT',
+    aboutDesc: '非官方社区索引，数据每日自动同步。应援色、语言与明暗主题保存在本地浏览器。',
+    aboutCards: [
+      ['收录什么', '中V（中文虚拟歌手）相关的开源仓库：语音合成、AI Agent、Live2D、游戏模组、主题美化与社区站点。'],
+      ['怎么来的', '自动化每日扫描 GitHub 公开仓库，按相关性评分入队；是否收录由维护者人工裁决。'],
+      ['数据在哪', '全部数据来自公开 GitHub 仓库。本页只是静态展示，不存储任何用户数据。']
+    ],
+    aboutCriteriaTitle: '收录标准',
+    aboutCriteria: ['主题明确相关：仓库名、描述、README 或 topics 出现中V 角色或相关术语；', '有实际内容：仓库非空且与中V 相关；', '可访问：仓库未归档。'],
+    aboutStatesTitle: '名单制度',
+    aboutStates: [['listed', '已收录'], ['low', '相关性较低'], ['excluded', '技术性排除'], ['rejected', '人工否决（附理由）'], ['candidate', '候选，等待裁决']],
+    aboutLinks: '链接'
   },
   en: {
     brand: 'Awesome 中V',
@@ -82,8 +94,20 @@ const T = {
     about: 'About',
     count: (n) => n + ' projects',
     allTag: 'All tags', allChar: 'All characters',
-    footer: '中V community · unofficial community index · updated daily',
-    aboutBody: ['A static index of Chinese VOCALOID open-source projects, built from public GitHub repositories.', 'See the main repository for inclusion criteria, list policy and automation.']
+    footerLeft: '中V community · unofficial index', footerRight: 'updated daily',
+    drawHeader: '🎲 Random Pick', drawOpen: 'Open Repo', fabRandom: '🎲 Roll',
+    aboutEyebrow: 'ABOUT',
+    aboutDesc: 'An unofficial community index, synced daily. Accent colour, language and theme are kept in your browser.',
+    aboutCards: [
+      ['What is listed', 'Open-source repositories about 中V (Chinese VOCALOID): speech synthesis, AI agents, Live2D, game mods, themes and community sites.'],
+      ['How it is built', 'Automated daily scans of public GitHub repositories are scored and queued; inclusion is decided by a maintainer.'],
+      ['Where data lives', 'All data comes from public GitHub repositories. This page is static and stores no user data.']
+    ],
+    aboutCriteriaTitle: 'Inclusion criteria',
+    aboutCriteria: ['Clearly on topic: the name, description, README or topics name a 中V character or term;', 'Substantial: the repository is not empty and is about 中V;', 'Accessible: the repository is not archived.'],
+    aboutStatesTitle: 'List states',
+    aboutStates: [['listed', 'included'], ['low', 'low relevance'], ['excluded', 'technically excluded'], ['rejected', 'rejected by a maintainer (with reason)'], ['candidate', 'awaiting a decision']],
+    aboutLinks: 'Links'
   }
 };
 
@@ -95,7 +119,7 @@ const BOOT = "(function(){try{var r=document.documentElement;var t=localStorage.
 function card(i, lang, rank, featured) {
   const isEn = lang === 'en';
   const tags = (isEn ? i.te : i.t).map((x) => '<span class="tag-pill">' + esc(x) + '</span>').join('');
-  return '<a class="repo-card' + (featured ? ' repo-card--featured' : '') + '" href="' + esc(i.u) + '" target="_blank" rel="noopener">'
+  return '<a class="repo-card ripple-host' + (featured ? ' repo-card--featured' : '') + '" href="' + esc(i.u) + '" target="_blank" rel="noopener">'
     + '<div class="card-top"><div class="card-top-left">'
     + (rank ? '<span class="rank">#' + rank + '</span>' : '')
     + '<span>' + esc(i.l || '—') + '</span></div>'
@@ -134,7 +158,15 @@ function shell(lang, cur, body, items, css, runtime) {
     '<div class="mobile-subbar">' + t.nav.map((label, i) => '<a class="nav-link' + (i === cur ? ' is-active' : '') + '" href="' + t.pages[i] + '">' + esc(label) + '</a>').join('') + '</div>',
     '</header>',
     body,
-    '<footer class="site-footer"><div class="footer-inner">' + esc(t.footer) + '</div></footer>',
+    '<div id="drawPopover" class="draw-popover" role="dialog">',
+    '<div class="draw-top"><span>' + esc(t.drawHeader) + '</span><button id="closeDrawBtn" class="icon-btn" style="height:24px;min-width:24px;padding:0 6px" type="button">✕</button></div>',
+    '<h3 id="drawTitle" class="draw-title">—</h3>',
+    '<p id="drawDesc" class="draw-desc">—</p>',
+    '<div class="draw-actions"><button id="nextDrawBtn" class="btn ripple-host" type="button">' + esc(t.again) + '</button>',
+    '<a id="drawLink" class="btn btn-primary ripple-host" href="#" target="_blank" rel="noopener">' + esc(t.drawOpen) + '</a></div>',
+    '</div>',
+    '<button id="fabRandom" class="fab-random ripple-host" type="button">' + esc(t.fabRandom) + '</button>',
+    '<footer class="site-footer"><div class="footer-inner"><span>' + esc(t.footerLeft) + '</span><span>' + esc(t.footerRight) + '</span></div></footer>',
     '<script>window.__ITEMS__=' + JSON.stringify(items || []) + ';</script>',
     '<script>' + runtime + '</script>',
     '</body></html>'
@@ -197,12 +229,21 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
 
     // --- about ---
     const aboutBody = '<main class="container"><div class="page-view is-active">'
-      + '<section class="hero" style="padding-bottom:8px"><div><h1 class="hero-title" style="font-size:clamp(24px,3vw,32px)">' + esc(t.about) + '</h1></div></section>'
-      + '<div class="section"><div class="repo-card" style="max-width:720px">'
-      + '<p class="repo-desc" style="-webkit-line-clamp:unset">' + esc(t.aboutBody[0]) + '</p>'
-      + '<p class="repo-desc" style="-webkit-line-clamp:unset">' + esc(t.aboutBody[1]) + '</p>'
-      + '<div class="card-foot"><a class="section-link" href="https://github.com/cvocaloid-community/awesome-cvocaloid" target="_blank" rel="noopener">awesome-cvocaloid</a><a class="section-link" href="https://github.com/cvocaloid-community" target="_blank" rel="noopener">cvocaloid-community</a></div>'
-      + '</div></div></div></main>';
+      + '<section class="hero" style="padding-bottom:8px"><div>'
+      + '<span class="hero-eyebrow">' + esc(t.aboutEyebrow) + '</span>'
+      + '<h1 class="hero-title" style="font-size:clamp(24px,3vw,32px)">' + esc(t.about) + '</h1>'
+      + '<p class="hero-desc">' + esc(t.aboutDesc) + '</p></div></section>'
+      + '<section class="section"><div class="card-grid">'
+      + t.aboutCards.map(([h, body]) => '<div class="repo-card"><h3 class="repo-name">' + esc(h) + '</h3><p class="repo-desc" style="-webkit-line-clamp:unset">' + esc(body) + '</p></div>').join('')
+      + '</div></section>'
+      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutCriteriaTitle) + '</h2></div>'
+      + '<div class="repo-card"><ol style="margin:0;padding-left:20px;font-size:13.5px;color:var(--text-2);line-height:1.9">' + t.aboutCriteria.map((c) => '<li>' + esc(c) + '</li>').join('') + '</ol></div></section>'
+      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutStatesTitle) + '</h2></div>'
+      + '<div class="repo-card"><div class="card-foot" style="border:0;gap:10px">' + t.aboutStates.map(([k, v]) => '<span class="tag-pill" style="font-size:12.5px;padding:5px 11px"><code>' + esc(k) + '</code> · ' + esc(v) + '</span>').join('') + '</div></div></section>'
+      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutLinks) + '</h2></div>'
+      + '<div class="card-foot" style="border:0;gap:10px"><a class="btn ripple-host" href="https://github.com/cvocaloid-community/awesome-cvocaloid" target="_blank" rel="noopener">awesome-cvocaloid</a>'
+      + '<a class="btn ripple-host" href="https://github.com/cvocaloid-community" target="_blank" rel="noopener">cvocaloid-community</a></div></section>'
+      + '</div></main>';
     out[pageUrl('about', lang)] = shell(lang, 3, aboutBody, null, css, runtime);
   }
   return out;
