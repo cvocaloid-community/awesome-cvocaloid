@@ -141,13 +141,6 @@
   var closeBtn = document.getElementById('closeDrawBtn');
   if (closeBtn) closeBtn.addEventListener('click', function () { if (popover) popover.classList.remove('is-open'); });
 
-  var rbtn = document.getElementById('randomBtn');
-  var rbox = document.getElementById('randomBox');
-  if (rbtn && rbox) {
-    var rr = function () { var it = items[Math.floor(Math.random() * items.length)]; rbox.innerHTML = card(it); };
-    rbtn.addEventListener('click', rr);
-    rr();
-  }
 
   // ---- projects page ----
   if (!list) return;

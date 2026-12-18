@@ -198,8 +198,6 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
       + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.featured) + '<span class="section-meta">' + esc(t.featuredMeta) + '</span></h2></div>' + featBlock + '</section>'
       + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.rec) + '<span class="section-meta">' + esc(t.recMeta) + '</span></h2><a class="section-link" href="' + t.pages[1] + '">' + esc(t.all) + ' →</a></div>'
       + '<div class="card-grid">' + rec.map((i, n) => card(i, lang, n + 1)).join('') + '</div></section>'
-      + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.random) + '</h2><button class="btn ripple-host" id="randomBtn" type="button">' + esc(t.again) + '</button></div>'
-      + '<div id="randomBox" class="featured-grid"></div></section>'
       + '</div></main>';
     out[pageUrl('index', lang)] = shell(lang, 0, homeBody, items, css, runtime);
 
