@@ -241,7 +241,7 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
       + '<div class="section"><div class="card-foot" style="border:0;gap:8px">'
       + tagsSorted.map((x) => '<a class="tag-pill" style="font-size:13px;padding:6px 12px" href="' + t.pages[1] + '?tag=' + encodeURIComponent(x.id) + '">' + esc(isEn ? (x.en || x.zh) : x.zh) + ' <span class="section-meta">' + cntTag.get(x.id) + '</span></a>').join('')
       + '</div></div></div></main>';
-    out[pageUrl('tags', lang)] = shell(lang, 2, tagBody, null, css, runtime);
+    out[pageUrl('tags', lang)] = shell(lang, 2, tagBody, items, css, runtime);
 
     // --- about: a guide that sends readers to the repositories to act ---
     const volumes = ((charactersConfig.characters || []).map((c) => ({ repo: c.repo, zh: c.zh, en: c.en || c.id })))
@@ -270,7 +270,7 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
       + volumes.map((v) => '<button class="vol-pick" type="button" data-repo="' + esc(v.repo) + '">' + esc(isEn ? v.en : v.zh) + ' <span class="section-meta">' + esc(v.repo.replace('awesome-', '')) + '</span></button>').join('')
       + '</div></div></div>'
       + '</div></main>';
-    out[pageUrl('about', lang)] = shell(lang, 3, aboutBody, null, css, runtime);
+    out[pageUrl('about', lang)] = shell(lang, 3, aboutBody, items, css, runtime);
   }
   return out;
 }
