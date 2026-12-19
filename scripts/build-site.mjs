@@ -66,16 +66,18 @@ const T = {
     aboutDesc: '本索引由社区维护。推荐新项目、修正条目或参与建设，请到对应的角色分卷仓库操作。',
     aboutActionsTitle: '如何参与',
     aboutActions: [
-      ['推荐新项目', '在对应角色分卷仓库的 Issues 里选择「新增条目」模板，填写仓库与相关性证据。', '去提交 →', 'https://github.com/cvocaloid-community/awesome-luotianyi/issues/new/choose'],
-      ['条目有误', '在条目所在分卷仓库的 Issues 里选择「修正条目」模板，说明哪里错了。', '去修正 →', 'https://github.com/cvocaloid-community/awesome-luotianyi/issues/new/choose'],
-      ['直接改数据', '编辑分卷仓库的 data/entries/listed.json 并提 PR，流程见贡献指南。', '看贡献指南 →', 'https://github.com/cvocaloid-community/awesome-luotianyi/blob/main/docs/CONTRIBUTING.md'],
-      ['了解规则', '收录标准见 CRITERIA，名单制度与治理见 GOVERNANCE。', '看收录标准 →', 'https://github.com/cvocaloid-community/awesome-luotianyi/blob/main/docs/CRITERIA.md']
+      ['推荐新项目', '在对应角色分卷仓库的 Issues 里选择「新增条目」模板，填写仓库与相关性证据。', '去提交 →', 'https://github.com/cvocaloid-community/{repo}/issues/new/choose'],
+      ['条目有误', '在条目所在分卷仓库的 Issues 里选择「修正条目」模板，说明哪里错了。', '去修正 →', 'https://github.com/cvocaloid-community/{repo}/issues/new/choose'],
+      ['直接改数据', '编辑分卷仓库的 data/entries/listed.json 并提 PR，流程见贡献指南。', '看贡献指南 →', 'https://github.com/cvocaloid-community/{repo}/blob/main/data/entries/listed.json'],
+      ['了解规则', '收录标准见 CRITERIA，名单制度与治理见 GOVERNANCE。', '看收录标准 →', 'https://github.com/cvocaloid-community/{repo}#readme']
     ],
     aboutVolumesTitle: '角色分卷仓库',
     aboutVolumesSub: '每个角色一个独立仓库，条目归属以该卷为准。',
     aboutDecideTitle: '裁决命令',
     aboutDecideDesc: '有 write 权限的维护者在候选 Issue 里评论：',
     aboutDecide: ['/approve <tag-id>', '/reject <理由>', '/exclude <理由>'],
+    volTitle: '选择角色分卷',
+    volDesc: '在哪个分卷仓库操作？选一个进入对应仓库。',
     aboutLinks: '相关链接',
     aboutLinksList: [
       ['主仓库（索引与聚合）', 'https://github.com/cvocaloid-community/awesome-cvocaloid'],
@@ -107,16 +109,18 @@ const T = {
     aboutDesc: 'This index is maintained by the community. To suggest a project, fix an entry or contribute, go to the relevant character volume repository.',
     aboutActionsTitle: 'How to contribute',
     aboutActions: [
-      ['Suggest a project', 'Open an issue in the matching character volume using the "Add repository" template, with evidence of relevance.', 'Open an issue →', 'https://github.com/cvocaloid-community/awesome-luotianyi/issues/new/choose'],
-      ['Report a problem', 'Open an issue in that volume using the "Report a correction" template and explain what is wrong.', 'Report →', 'https://github.com/cvocaloid-community/awesome-luotianyi/issues/new/choose'],
-      ['Edit data directly', 'Edit data/entries/listed.json in the volume repository and open a PR; see the contributing guide.', 'Contributing guide →', 'https://github.com/cvocaloid-community/awesome-luotianyi/blob/main/docs/CONTRIBUTING.md'],
-      ['Read the rules', 'Inclusion criteria live in CRITERIA; list policy and governance in GOVERNANCE.', 'Inclusion criteria →', 'https://github.com/cvocaloid-community/awesome-luotianyi/blob/main/docs/CRITERIA.md']
+      ['Suggest a project', 'Open an issue in the matching character volume using the "Add repository" template, with evidence of relevance.', 'Open an issue →', 'https://github.com/cvocaloid-community/{repo}/issues/new/choose'],
+      ['Report a problem', 'Open an issue in that volume using the "Report a correction" template and explain what is wrong.', 'Report →', 'https://github.com/cvocaloid-community/{repo}/issues/new/choose'],
+      ['Edit data directly', 'Edit data/entries/listed.json in the volume repository and open a PR; see the contributing guide.', 'Contributing guide →', 'https://github.com/cvocaloid-community/{repo}/blob/main/data/entries/listed.json'],
+      ['Read the rules', 'Inclusion criteria live in CRITERIA; list policy and governance in GOVERNANCE.', 'Inclusion criteria →', 'https://github.com/cvocaloid-community/{repo}#readme']
     ],
     aboutVolumesTitle: 'Character volumes',
     aboutVolumesSub: 'One repository per character; ownership of an entry is decided by that volume.',
     aboutDecideTitle: 'Decision commands',
     aboutDecideDesc: 'A maintainer with write access comments on a candidate issue:',
     aboutDecide: ['/approve <tag-id>', '/reject <reason>', '/exclude <reason>'],
+    volTitle: 'Choose a character volume',
+    volDesc: 'Which volume do you want to open?',
     aboutLinks: 'Links',
     aboutLinksList: [
       ['Main repository (index & aggregation)', 'https://github.com/cvocaloid-community/awesome-cvocaloid'],
@@ -249,7 +253,7 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
       + '<h1 class="hero-title" style="font-size:clamp(24px,3vw,32px)">' + esc(t.about) + '</h1>'
       + '<p class="hero-desc">' + esc(t.aboutDesc) + '</p></div></section>'
       + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutActionsTitle) + '</h2></div><div class="card-grid">'
-      + t.aboutActions.map(([h, body, cta, href]) => '<div class="repo-card"><h3 class="repo-name">' + esc(h) + '</h3><p class="repo-desc" style="-webkit-line-clamp:unset">' + esc(body) + '</p><div class="card-foot"><a class="btn ripple-host" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(cta) + '</a></div></div>').join('')
+      + t.aboutActions.map(([h, body, cta, href]) => '<div class="repo-card"><h3 class="repo-name">' + esc(h) + '</h3><p class="repo-desc" style="-webkit-line-clamp:unset">' + esc(body) + '</p><div class="card-foot"><button class="btn ripple-host vol-open" type="button" data-vol-tpl="' + esc(href) + '">' + esc(cta) + '</button></div></div>').join('')
       + '</div></section>'
       + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutVolumesTitle) + '</h2><span class="section-meta">' + esc(t.aboutVolumesSub) + '</span></div>'
       + '<div class="card-foot" style="border:0;gap:8px">' + volumes.map((v) => '<a class="tag-pill" style="font-size:13px;padding:6px 12px" href="https://github.com/cvocaloid-community/' + esc(v.repo) + '" target="_blank" rel="noopener">' + esc(isEn ? v.en : v.zh) + '</a>').join('') + '</div></section>'
@@ -258,6 +262,13 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
       + '<div class="card-foot" style="border:0;gap:8px">' + t.aboutDecide.map((c) => '<code style="font-size:12.5px;padding:4px 8px;background:var(--surface-muted);border-radius:4px">' + esc(c) + '</code>').join('') + '</div></div></section>'
       + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutLinks) + '</h2></div>'
       + '<div class="card-foot" style="border:0;gap:10px">' + t.aboutLinksList.map(([label, href]) => '<a class="btn ripple-host" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(label) + '</a>').join('') + '</div></section>'
+      + '<div id="volDialog" class="vol-dialog" role="dialog" aria-modal="true">'
+      + '<div class="vol-dialog-card"><div class="draw-top"><span>' + esc(t.volTitle) + '</span>'
+      + '<button id="volClose" class="icon-btn" type="button" aria-label="close">✕</button></div>'
+      + '<p class="draw-desc">' + esc(t.volDesc) + '</p>'
+      + '<div class="vol-grid">'
+      + volumes.map((v) => '<button class="vol-pick" type="button" data-repo="' + esc(v.repo) + '">' + esc(isEn ? v.en : v.zh) + ' <span class="section-meta">' + esc(v.repo.replace('awesome-', '')) + '</span></button>').join('')
+      + '</div></div></div>'
       + '</div></main>';
     out[pageUrl('about', lang)] = shell(lang, 3, aboutBody, null, css, runtime);
   }

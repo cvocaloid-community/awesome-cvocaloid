@@ -143,6 +143,31 @@
 
 
   // ---- projects page ----
+  // ---- volume chooser dialog (about page): pick a character volume, then go ---
+  var volDialog = document.getElementById('volDialog');
+  if (volDialog) {
+    var volTpl = '';
+    var volOpens = document.querySelectorAll('.vol-open');
+    for (var vi = 0; vi < volOpens.length; vi++) {
+      volOpens[vi].addEventListener('click', function () {
+        volTpl = this.getAttribute('data-vol-tpl') || '';
+        volDialog.classList.add('is-open');
+      });
+    }
+    var volClose = document.getElementById('volClose');
+    if (volClose) volClose.addEventListener('click', function () { volDialog.classList.remove('is-open'); });
+    volDialog.addEventListener('click', function (e) { if (e.target === volDialog) volDialog.classList.remove('is-open'); });
+    var picks = volDialog.querySelectorAll('.vol-pick');
+    for (var pi = 0; pi < picks.length; pi++) {
+      picks[pi].addEventListener('click', function () {
+        var repo = this.getAttribute('data-repo');
+        window.open(volTpl.replace('{repo}', repo), '_blank', 'noopener');
+        volDialog.classList.remove('is-open');
+      });
+    }
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') volDialog.classList.remove('is-open'); });
+  }
+
   if (!list) return;
   function render(rows) {
     if (count) count.textContent = rows.length + ' / ' + items.length;
