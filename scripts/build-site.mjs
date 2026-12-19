@@ -68,8 +68,8 @@ const T = {
     aboutActions: [
       ['推荐新项目', '在对应角色分卷仓库的 Issues 里选择「新增条目」模板，填写仓库与相关性证据。', '去提交 →', 'https://github.com/cvocaloid-community/{repo}/issues/new/choose'],
       ['条目有误', '在条目所在分卷仓库的 Issues 里选择「修正条目」模板，说明哪里错了。', '去修正 →', 'https://github.com/cvocaloid-community/{repo}/issues/new/choose'],
-      ['直接改数据', '编辑分卷仓库的 data/entries/listed.json 并提 PR，流程见贡献指南。', '看贡献指南 →', 'https://github.com/cvocaloid-community/{repo}/blob/main/data/entries/listed.json'],
-      ['了解规则', '收录标准见 CRITERIA，名单制度与治理见 GOVERNANCE。', '看收录标准 →', 'https://github.com/cvocaloid-community/{repo}#readme']
+      ['直接改数据', '编辑分卷仓库的 data/entries/listed.json 并提 PR，流程见贡献指南。', '看贡献指南 →', 'https://github.com/cvocaloid-community/{repo}/blob/main/docs/CONTRIBUTING.md'],
+      ['了解规则', '收录标准见 CRITERIA，名单制度与治理见 GOVERNANCE。', '看收录标准 →', 'https://github.com/cvocaloid-community/{repo}/blob/main/docs/CRITERIA.md']
     ],
     aboutVolumesTitle: '角色分卷仓库',
     aboutVolumesSub: '每个角色一个独立仓库，条目归属以该卷为准。',
@@ -111,8 +111,8 @@ const T = {
     aboutActions: [
       ['Suggest a project', 'Open an issue in the matching character volume using the "Add repository" template, with evidence of relevance.', 'Open an issue →', 'https://github.com/cvocaloid-community/{repo}/issues/new/choose'],
       ['Report a problem', 'Open an issue in that volume using the "Report a correction" template and explain what is wrong.', 'Report →', 'https://github.com/cvocaloid-community/{repo}/issues/new/choose'],
-      ['Edit data directly', 'Edit data/entries/listed.json in the volume repository and open a PR; see the contributing guide.', 'Contributing guide →', 'https://github.com/cvocaloid-community/{repo}/blob/main/data/entries/listed.json'],
-      ['Read the rules', 'Inclusion criteria live in CRITERIA; list policy and governance in GOVERNANCE.', 'Inclusion criteria →', 'https://github.com/cvocaloid-community/{repo}#readme']
+      ['Edit data directly', 'Edit data/entries/listed.json in the volume repository and open a PR; see the contributing guide.', 'Contributing guide →', 'https://github.com/cvocaloid-community/{repo}/blob/main/docs/CONTRIBUTING.en.md'],
+      ['Read the rules', 'Inclusion criteria live in CRITERIA; list policy and governance in GOVERNANCE.', 'Inclusion criteria →', 'https://github.com/cvocaloid-community/{repo}/blob/main/docs/CRITERIA.en.md']
     ],
     aboutVolumesTitle: 'Character volumes',
     aboutVolumesSub: 'One repository per character; ownership of an entry is decided by that volume.',
