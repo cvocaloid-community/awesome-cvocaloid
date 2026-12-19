@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T17:54:54.714Z",
+  "generated_at": "2026-12-19T21:41:04.646Z",
   "total": 126,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "db47992",
+      "sha": "6de3a52",
       "entries": 92,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "14fb8bd",
+      "sha": "c099c59",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "faa293b",
+      "sha": "8808635",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "d8aeea6",
+      "sha": "00b875b",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "11890eb",
+      "sha": "4c7b34c",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "4413e25",
+      "sha": "5f2496e",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "15682fd",
+      "sha": "f8166c3",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "1197b38",
+      "sha": "cddc0fc",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "6d90ecd",
+      "sha": "6602eb4",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "ba9bbde",
+      "sha": "60ed474",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "6a598aa",
+      "sha": "36d1bc6",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "fb16224",
+      "sha": "6e01dd1",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "454720a",
+      "sha": "ab7201d",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "bc35283",
+      "sha": "27ba2d1",
       "entries": 34,
       "featured": 0
     }
@@ -97,7 +97,7 @@
       "desc": "虚拟歌手洛天依（Luo Tianyi）智能对话Agent。",
       "stars": 106,
       "language": "Python",
-      "pushed_at": "2026-12-19T15:58:25Z",
+      "pushed_at": "2026-12-19T16:50:21Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
