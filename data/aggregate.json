@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T20:18:05.096Z",
+  "generated_at": "2026-12-20T23:50:51.908Z",
   "total": 126,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "7bd4f61",
+      "sha": "33eb59d",
       "entries": 92,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "7d00140",
+      "sha": "834b15b",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "4cbe40e",
+      "sha": "a80fe1d",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "0e37010",
+      "sha": "7076c41",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "1ca6683",
+      "sha": "ada62c4",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "a58c9c2",
+      "sha": "5cc4505",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "84158fd",
+      "sha": "35d029c",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "3321490",
+      "sha": "63b38e1",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "cc961c6",
+      "sha": "9a22951",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "bb1d1c0",
+      "sha": "e3bb22f",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "1e946d3",
+      "sha": "1569a5a",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "025904f",
+      "sha": "caa7a27",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "6ff9b5a",
+      "sha": "e2d5373",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "3cb4c17",
+      "sha": "4d3b9e8",
       "entries": 34,
       "featured": 0
     }
@@ -345,7 +345,7 @@
       "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
       "stars": 12,
       "language": null,
-      "pushed_at": "2026-12-20T09:15:18Z",
+      "pushed_at": "2026-12-20T17:24:32Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
