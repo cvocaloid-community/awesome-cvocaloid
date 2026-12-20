@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T21:41:04.646Z",
+  "generated_at": "2026-12-20T00:02:25.137Z",
   "total": 126,
   "sources": [
     {
@@ -11,79 +11,79 @@
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "c099c59",
+      "sha": "ec9da81",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "8808635",
+      "sha": "d049759",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "00b875b",
+      "sha": "747693b",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "4c7b34c",
+      "sha": "ef2dcb9",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "5f2496e",
+      "sha": "ebae393",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "f8166c3",
+      "sha": "edb0888",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "cddc0fc",
+      "sha": "b05afb7",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "6602eb4",
+      "sha": "1a9d21b",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "60ed474",
+      "sha": "29df958",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "36d1bc6",
+      "sha": "1a4e2bc",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "6e01dd1",
+      "sha": "fe0b97d",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "ab7201d",
+      "sha": "e587280",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "27ba2d1",
+      "sha": "1439d60",
       "entries": 34,
       "featured": 0
     }
