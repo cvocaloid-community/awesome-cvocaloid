@@ -6,8 +6,8 @@
 2. [luotianyi-dev/stickers-bilibili-chinese-vocaloid](https://github.com/luotianyi-dev/stickers-bilibili-chinese-vocaloid) `★18 · Python · 标签: 主题·美化·壁纸, 音频·乐谱·素材, 声库与调教, 表情包` — 哔哩哔哩 V 家表情包合集，提供 Telegram Sticker 与 CDN 分发
 3. [Pearl-Luo/Tianyicraft](https://github.com/Pearl-Luo/Tianyicraft) `★14 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, Minecraft` — Tianyicraft 是美化 Minecraft 的洛天依主题资源包，覆盖死亡提示到界面文案
 4. [1a57danc3/chrome-luotianyi-theme](https://github.com/1a57danc3/chrome-luotianyi-theme) `★13 · 标签: 主题·美化·壁纸, 其他` — Chrome 擴展商店的舊版本不再更新, 我也想上傳到官方平臺， 可惜註冊費用太貴算了。。。
-5. [lty-hongsejinwei/dsh-luotianyi-skin](https://github.com/lty-hongsejinwei/dsh-luotianyi-skin) `★12 · JavaScript · 标签: 主题·美化·壁纸, MCP / Agent 插件` — 洛天依主题皮肤 for DeepSeek Harness (DSH) — /洛天依和雅音宫羽 #66CCFF
-6. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★11 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 纪念与倒计时, 硬件与实体` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
+5. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★12 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 纪念与倒计时, 硬件与实体` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
+6. [lty-hongsejinwei/dsh-luotianyi-skin](https://github.com/lty-hongsejinwei/dsh-luotianyi-skin) `★12 · JavaScript · 标签: 主题·美化·壁纸, MCP / Agent 插件` — 洛天依主题皮肤 for DeepSeek Harness (DSH) — /洛天依和雅音宫羽 #66CCFF
 7. [luotianyi-dev/stickers-luotianyi-http-code](https://github.com/luotianyi-dev/stickers-luotianyi-http-code) `★8 · Python · 标签: 数据·知识库·工具链, 主题·美化·壁纸, 表情包` — 洛天依 HTTP 状态码表情包生成
 8. [LinusTrevian/New-Singer-Grub](https://github.com/LinusTrevian/New-Singer-Grub) `★4 · 标签: 主题·美化·壁纸, 音频·乐谱·素材, 声库与调教, 壁纸与主题` — 少女乐队 GRUB 主题合集，含天依、初音等主题
 9. [llly712/tianyi-desktop-pet](https://github.com/llly712/tianyi-desktop-pet) `★4 · Python · 标签: 桌面宠物, Live2D, 语音合成与对话 AI, 主题·美化·壁纸, 社区站点与服务` — 洛天依桌面AI助手 - PMX/Live2D渲染 + TTS + 本地Agent + AstrBot接入

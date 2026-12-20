@@ -5,7 +5,7 @@
 1. [cyjin-yl/tianyitap](https://github.com/cyjin-yl/tianyitap) `★32 · JavaScript · tags: Game & Mod, Audio & Assets` — TianyiTap：Mikutap 的多音源改版，支持多歌姬音源
 2. [include-xb/LuoPulse_Adornment](https://github.com/include-xb/LuoPulse_Adornment) `★14 · GDScript · tags: Game & Mod, Audio & Assets, Music, Game` — 中文虚拟歌手同人音乐游戏（Godot），曲目含洛天依作品
 3. [Pearl-Luo/Tianyicraft](https://github.com/Pearl-Luo/Tianyicraft) `★14 · tags: Game & Mod, Theme & Skin, Minecraft` — Tianyicraft 是美化 Minecraft 的洛天依主题资源包，覆盖死亡提示到界面文案
-4. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★11 · tags: Game & Mod, Theme & Skin, Countdown, Hardware` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
+4. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★12 · tags: Game & Mod, Theme & Skin, Countdown, Hardware` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
 5. [wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world](https://github.com/wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world) `★9 · C# · tags: TTS & AI, Game & Mod, Audio & Assets, AI Agent` — 《Outer Wilds》世末歌者同人剧情 MOD，洛天依作为可对话 NPC 登场，另含乐正绫
 6. [LonakoBc/luo-yi-ba](https://github.com/LonakoBc/luo-yi-ba) `★6 · JavaScript · tags: Game & Mod, Audio & Assets, Web, Music, Game` — 洛一把：洛天依等 14 位歌姬的猜歌网页游戏，540 首曲库，含多人联机与曲目喜好表
 7. [Cartethyia-0612/Tianyicraft-Soundpack](https://github.com/Cartethyia-0612/Tianyicraft-Soundpack) `★3 · tags: Game & Mod, Audio & Assets, Sticker, Music` — 存储Tianyicraft音乐附加包的仓库

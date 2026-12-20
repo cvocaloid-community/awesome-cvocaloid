@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T11:10:02.621Z",
+  "generated_at": "2026-12-20T16:20:33.686Z",
   "total": 126,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "4a38fd3",
+      "sha": "a93d079",
       "entries": 92,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "50526bb",
+      "sha": "4c1ce25",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "45779c1",
+      "sha": "0de4143",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "c8802a7",
+      "sha": "1acfa5c",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "884c73f",
+      "sha": "ea000da",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "8babae8",
+      "sha": "137f0c5",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "ca3ac66",
+      "sha": "672f055",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "e93ab61",
+      "sha": "ab55b0e",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "c61be11",
+      "sha": "3c8b42e",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "06a3cc9",
+      "sha": "8c67a88",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "88d914c",
+      "sha": "72d7c3d",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "04ce5f8",
+      "sha": "a037c2f",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "8c60b8c",
+      "sha": "5e3ea7a",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "0944034",
+      "sha": "bb8fad0",
       "entries": 34,
       "featured": 0
     }
@@ -338,6 +338,32 @@
       "subrepo": "awesome-luotianyi"
     },
     {
+      "id": 1350635162,
+      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
+      "stars": 12,
+      "language": null,
+      "pushed_at": "2026-12-20T09:15:18Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:131"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "theme-skin",
+        "countdown",
+        "hardware"
+      ],
+      "subrepo": "awesome-luotianyi"
+    },
+    {
       "id": 1447110730,
       "full_name": "lty-hongsejinwei/dsh-luotianyi-skin",
       "aliases": [],
@@ -358,32 +384,6 @@
       "tags": [
         "theme-skin",
         "mcp"
-      ],
-      "subrepo": "awesome-luotianyi"
-    },
-    {
-      "id": 1350635162,
-      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
-      "aliases": [],
-      "category": "game-mod",
-      "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
-      "stars": 11,
-      "language": null,
-      "pushed_at": "2026-12-19T09:04:33Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:131"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "game-mod",
-        "theme-skin",
-        "countdown",
-        "hardware"
       ],
       "subrepo": "awesome-luotianyi"
     },
@@ -970,7 +970,7 @@
       "desc": "鸣依阁 —— 洛天依个人站·在线访问：https://mingyige.pages.dev/",
       "stars": 2,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T01:07:23Z",
+      "pushed_at": "2026-12-20T04:00:04Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-12",
