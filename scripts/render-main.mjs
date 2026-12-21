@@ -34,7 +34,7 @@ function main() {
     const file = path.join(root, lang === 'zh' ? 'README.md' : 'README_EN.md');
     if (!fs.existsSync(file)) continue;
     const template = fs.readFileSync(file, 'utf8');
-    const stats = renderStats(entries, tagsConfig, lang);
+    const stats = renderStats(entries, tagsConfig, lang, { day: String(aggregate.generated_at || '').slice(0, 10) });
     const sections = renderSections({
       entries, featuredNames, tagsConfig, lang, lowEntries: low.entries || [],
       excludedCount, siteUrl, isMain: true, subrepos: subrepos.subrepos || []

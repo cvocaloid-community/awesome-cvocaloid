@@ -56,7 +56,8 @@ export function entryLine(entry, options) {
   return line;
 }
 
-export function renderStats(entries, tagsConfig, lang) {
+export function renderStats(entries, tagsConfig, lang, opts) {
+  const build = opts || {};
   const counts = tagCounts(entries);
   const topics = (tagsConfig.tags || []).filter((t) => t.kind === 'topic');
   const languages = new Map();
@@ -67,7 +68,9 @@ export function renderStats(entries, tagsConfig, lang) {
   const topLanguages = Array.from(languages.entries())
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, 6);
-  const day = new Date().toISOString().slice(0, 10);
+  // The day comes from the caller (the aggregate's generated_at) so the generated
+  // documents are a pure function of the data, not of when CI happens to run.
+  const day = build.day || new Date().toISOString().slice(0, 10);
   let newest = '';
   for (const entry of entries) {
     const stamp = String(entry.pushed_at || '');
@@ -282,7 +285,7 @@ export function renderExcludedDoc(excluded, rejected, lang) {
 export function renderReadme(template, registry, lang, extra) {
   const opts = extra || {};
   const entries = registry.listed.entries;
-  const stats = renderStats(entries, opts.tagsConfig || { tags: [] }, lang);
+  const stats = renderStats(entries, opts.tagsConfig || { tags: [] }, lang, { day: opts.day });
   const withStats = replaceBlock(template, MARKERS.statsBegin, MARKERS.statsEnd, stats);
   const sections = renderSections({ ...opts, entries, lang });
   return replaceBlock(withStats, MARKERS.entriesBegin, MARKERS.entriesEnd, sections);
