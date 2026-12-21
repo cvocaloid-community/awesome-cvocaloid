@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { parseArgs } from './lib/util.mjs';
 
 // Static multi-page site. The visual system (CSS) is a designed stylesheet; this file
@@ -23,6 +24,7 @@ export function payload(entries, tagsConfig, charactersConfig, featuredNames) {
     t: (e.tags || []).map((id) => tagName.get(id) || id),
     te: (e.tags || []).map((id) => tagNameEn.get(id) || tagName.get(id) || id),
     ti: e.tags || [],
+    ci: e.character || '',
     c: charName.get(e.character) || e.character || '',
     ce: charNameEn.get(e.character) || e.character || '',
     s: Number(e.stars || 0), u: 'https://github.com/' + e.full_name,
@@ -36,22 +38,23 @@ export function themeList(charactersConfig) {
   for (const c of charactersConfig.characters || []) {
     if (c.color && c.id !== 'luotianyi') out.push({ id: c.id, zh: c.zh, en: c.en || c.id, color: c.color });
   }
-  if (charactersConfig.general) out.push({ id: charactersConfig.general.id, zh: charactersConfig.general.zh, en: charactersConfig.general.en || charactersConfig.general.zh, color: charactersConfig.general.color || '#95A5A6' });
   return out;
 }
 
 const T = {
   zh: {
     brand: '中V 开源索引',
+    pageTitles: ['', '全部项目', '标签', '关于与参与'],
     nav: ['首页', '索引', '标签', '关于'],
     pages: ['index.html', 'projects.html', 'tags.html', 'about.html'],
-    langLabel: 'EN', langHref: (p) => p.replace('.html', '.en.html'),
+    langLabel: 'EN', langSwitch: '切换到英文', langHref: (p) => p.replace('.html', '.en.html'),
     search: '搜索项目…',
     eyebrow: (n) => n + ' REPOSITORIES · UPDATED DAILY',
     heroTitle: '中V 开源生态索引',
     heroDesc: '收录中文虚拟歌手相关的语音合成、AI Agent、Live2D、游戏模组与主题美化项目。',
     enterIndex: '进入索引 →',
     paletteLabel: '应援色',
+    themeLabel: '切换明暗主题', close: '关闭',
     featured: '精选推荐', featuredMeta: '由维护者人工认定', featuredEmpty: '暂无精选，欢迎在 GitHub 提名。',
     rec: '推荐优秀项目', recMeta: '按 Star 排名',
     random: '随机看看', again: '换一个',
@@ -60,6 +63,8 @@ const T = {
     about: '关于与参与',
     count: (n) => n + ' 个项目',
     allTag: '全部标签', allChar: '全部角色',
+    noResults: '无匹配结果',
+    noscript: '搜索与筛选需要启用 JavaScript；下面列出全部项目。',
     footerLeft: '中V社区 · 非官方社区索引', footerRight: '数据每日自动更新',
     drawHeader: '🎲 随机抽卡', drawOpen: '打开仓库', fabRandom: '🎲 随机',
     aboutEyebrow: 'ABOUT & CONTRIBUTE',
@@ -86,15 +91,17 @@ const T = {
   },
   en: {
     brand: 'Awesome 中V',
+    pageTitles: ['', 'All projects', 'Tags', 'About & Contribute'],
     nav: ['Home', 'Index', 'Tags', 'About'],
     pages: ['index.en.html', 'projects.en.html', 'tags.en.html', 'about.en.html'],
-    langLabel: '中文', langHref: (p) => p.replace('.en.html', '.html'),
+    langLabel: '中文', langSwitch: 'Switch to Chinese', langHref: (p) => p.replace('.en.html', '.html'),
     search: 'Search projects…',
     eyebrow: (n) => n + ' REPOSITORIES · UPDATED DAILY',
     heroTitle: 'Awesome 中V',
     heroDesc: 'Chinese VOCALOID projects: speech synthesis, AI agents, Live2D, game mods and themes.',
     enterIndex: 'Browse the index →',
     paletteLabel: 'Accent',
+    themeLabel: 'Toggle light or dark theme', close: 'Close',
     featured: 'Featured', featuredMeta: 'Chosen by the maintainers', featuredEmpty: 'No featured entries yet — nominate one on GitHub.',
     rec: 'Top by stars', recMeta: 'Ranked by stars',
     random: 'Random pick', again: 'Another',
@@ -103,6 +110,8 @@ const T = {
     about: 'About & Contribute',
     count: (n) => n + ' projects',
     allTag: 'All tags', allChar: 'All characters',
+    noResults: 'No matching repositories',
+    noscript: 'Search and filtering need JavaScript; every project is listed below.',
     footerLeft: '中V community · unofficial index', footerRight: 'updated daily',
     drawHeader: '🎲 Random Pick', drawOpen: 'Open Repo', fabRandom: '🎲 Roll',
     aboutEyebrow: 'ABOUT & CONTRIBUTE',
@@ -131,6 +140,8 @@ const T = {
 
 export function pageUrl(page, lang) { return lang === 'en' ? page + '.en.html' : page + '.html'; }
 
+const FAVICON = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="#66CCFF"/></svg>');
+
 // Applied before first paint so the chosen theme and accent never flash.
 const BOOT = "(function(){try{var r=document.documentElement;var t=localStorage.getItem('cv-theme');r.setAttribute('data-theme',t==='dark'||t==='light'?t:(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));var s=localStorage.getItem('cv-singer');if(s)r.setAttribute('data-singer',s);var a=localStorage.getItem('cv-accent');if(a&&/^#[0-9a-fA-F]{6}$/.test(a))r.style.setProperty('--accent',a);}catch(e){}})();";
 
@@ -151,8 +162,10 @@ function card(i, lang, rank, featured) {
 
 function shell(lang, cur, body, items, css, runtime) {
   const t = T[lang];
-  const nav = t.nav.map((label, i) => '<a class="nav-link' + (i === cur ? ' is-active' : '') + '" href="' + t.pages[i] + '">' + esc(label) + '</a>').join('');
+  const nav = t.nav.map((label, i) => '<a class="nav-link' + (i === cur ? ' is-active' : '') + '"' + (i === cur ? ' aria-current="page"' : '') + ' href="' + t.pages[i] + '">' + esc(label) + '</a>').join('');
   const curPage = ['index.html', 'projects.html', 'tags.html', 'about.html'][cur];
+  const pageTitle = cur === 0 ? t.brand : t.pageTitles[cur] + ' · ' + t.brand;
+  const pageDesc = [t.heroDesc, t.allSub, t.tagsSub, t.aboutDesc][cur];
   return [
     '<!doctype html>',
     '<html lang="' + (lang === 'en' ? 'en' : 'zh-CN') + '" data-theme="light">',
@@ -160,7 +173,9 @@ function shell(lang, cur, body, items, css, runtime) {
     '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width,initial-scale=1">',
     '<meta name="color-scheme" content="light dark">',
-    '<title>' + esc(t.brand) + '</title>',
+    '<title>' + esc(pageTitle) + '</title>',
+    '<meta name="description" content="' + esc(pageDesc) + '">',
+    '<link rel="icon" href="' + FAVICON + '">',
     '<script>' + BOOT + '</script>',
     '<style>' + css + '</style>',
     '</head><body>',
@@ -169,23 +184,26 @@ function shell(lang, cur, body, items, css, runtime) {
     '<a class="brand" href="' + t.pages[0] + '"><span class="brand-dot" aria-hidden="true"></span><span>' + esc(t.brand) + '</span></a>',
     '<nav class="site-nav" aria-label="Primary">' + nav + '</nav>',
     '<div class="header-actions">',
-    '<label class="search-box"><input id="q" class="search-input" type="search" placeholder="' + esc(t.search) + '" autocomplete="off"><span class="search-kbd">/</span></label>',
-    '<button id="themeBtn" class="icon-btn ripple-host" type="button" aria-label="Toggle theme">◐</button>',
-    '<a id="langBtn" class="icon-btn" href="' + t.langHref(curPage) + '">' + esc(t.langLabel) + '</a>',
+    '<form class="search-box" action="' + t.pages[1] + '" method="get" role="search">',
+    '<input id="q" name="q" class="search-input" type="search" placeholder="' + esc(t.search) + '" aria-label="' + esc(t.search) + '" autocomplete="off">',
+    '<button type="submit" class="sr-only">' + esc(t.search) + '</button>',
+    '<span class="search-kbd" aria-hidden="true">/</span></form>',
+    '<button id="themeBtn" class="icon-btn ripple-host" type="button" aria-label="' + esc(t.themeLabel) + '">◐</button>',
+    '<a id="langBtn" class="icon-btn" href="' + t.langHref(curPage) + '" aria-label="' + esc(t.langSwitch) + '">' + esc(t.langLabel) + '</a>',
     '</div></div>',
-    '<div class="mobile-subbar">' + t.nav.map((label, i) => '<a class="nav-link' + (i === cur ? ' is-active' : '') + '" href="' + t.pages[i] + '">' + esc(label) + '</a>').join('') + '</div>',
+    '<div class="mobile-subbar">' + t.nav.map((label, i) => '<a class="nav-link' + (i === cur ? ' is-active' : '') + '"' + (i === cur ? ' aria-current="page"' : '') + ' href="' + t.pages[i] + '">' + esc(label) + '</a>').join('') + '</div>',
     '</header>',
     body,
-    '<div id="drawPopover" class="draw-popover" role="dialog">',
-    '<div class="draw-top"><span>' + esc(t.drawHeader) + '</span><button id="closeDrawBtn" class="icon-btn" style="height:24px;min-width:24px;padding:0 6px" type="button">✕</button></div>',
+    '<div id="drawPopover" class="draw-popover" role="dialog" aria-label="' + esc(t.drawHeader) + '">',
+    '<div class="draw-top"><span>' + esc(t.drawHeader) + '</span><button id="closeDrawBtn" class="icon-btn" style="height:24px;min-width:24px;padding:0 6px" type="button" aria-label="' + esc(t.close) + '">✕</button></div>',
     '<h3 id="drawTitle" class="draw-title">—</h3>',
     '<p id="drawDesc" class="draw-desc">—</p>',
     '<div class="draw-actions"><button id="nextDrawBtn" class="btn ripple-host" type="button">' + esc(t.again) + '</button>',
     '<a id="drawLink" class="btn btn-primary ripple-host" href="#" target="_blank" rel="noopener">' + esc(t.drawOpen) + '</a></div>',
     '</div>',
-    '<button id="fabRandom" class="fab-random ripple-host" type="button">' + esc(t.fabRandom) + '</button>',
+    '<button id="fabRandom" class="fab-random ripple-host" type="button" aria-expanded="false">' + esc(t.fabRandom) + '</button>',
     '<footer class="site-footer"><div class="footer-inner"><span>' + esc(t.footerLeft) + '</span><span>' + esc(t.footerRight) + '</span></div></footer>',
-    '<script>window.__ITEMS__=' + JSON.stringify(items || []) + ';</script>',
+    '<script>window.__ITEMS__=' + JSON.stringify(items || []).replace(/</g, '\\u003c') + ';</script>',
     '<script>' + runtime + '</script>',
     '</body></html>'
   ].join('\n');
@@ -201,7 +219,7 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
     const isEn = lang === 'en';
     const rec = items.filter((i) => !i.f && (i.s || 0) > 0).sort((a, b) => (b.s || 0) - (a.s || 0)).slice(0, 9);
     const feat = items.filter((i) => i.f).slice(0, 6);
-    const swatches = singers.map((s, i) => '<button class="swatch' + (i === 0 ? ' is-active' : '') + '" style="--swatch-color:' + esc(s.color) + '" data-singer="' + esc(s.id) + '" data-color="' + esc(s.color) + '" title="' + esc(isEn ? s.en : s.zh) + '" type="button"></button>').join('');
+    const swatches = singers.map((s, i) => '<button class="swatch' + (i === 0 ? ' is-active' : '') + '" style="--swatch-color:' + esc(s.color) + '" data-singer="' + esc(s.id) + '" data-color="' + esc(s.color) + '" title="' + esc(isEn ? s.en : s.zh) + '" aria-label="' + esc(isEn ? s.en : s.zh) + '" aria-pressed="' + (i === 0 ? 'true' : 'false') + '" type="button"></button>').join('');
 
     // --- home ---
     const hero = '<section class="hero"><div><span class="hero-eyebrow">' + esc(t.eyebrow(items.length)) + '</span>'
@@ -225,13 +243,18 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
       .concat(charactersConfig.other ? [[charactersConfig.other.id, isEn ? (charactersConfig.other.en || charactersConfig.other.zh) : charactersConfig.other.zh]] : [])
       .concat(charactersConfig.general ? [[charactersConfig.general.id, isEn ? (charactersConfig.general.en || charactersConfig.general.zh) : charactersConfig.general.zh]] : [])
       .map(([id, nm]) => '<option value="' + esc(id) + '">' + esc(nm) + '</option>').join('');
+    // The list is rendered into the HTML so the page still works without JavaScript.
+    const sorted = items.slice().sort((a, b) => (b.s || 0) - (a.s || 0));
+    const initialCards = sorted.map((i, n) => card(i, lang, n + 1)).join('');
+    const initialCount = sorted.length + ' / ' + items.length;
     const projBody = '<main class="container"><div class="page-view is-active">'
       + '<section class="hero" style="padding-bottom:8px"><div><h1 class="hero-title" style="font-size:clamp(24px,3vw,32px)">' + esc(t.all) + '</h1><p class="hero-desc">' + esc(t.allSub) + '</p></div></section>'
       + '<div class="section"><div class="header-actions" style="margin-bottom:14px">'
-      + '<select id="tag" class="search-input" style="max-width:220px"><option value="">' + esc(t.allTag) + '</option>' + tagOpts + '</select>'
-      + '<select id="char" class="search-input" style="max-width:200px"><option value="">' + esc(t.allChar) + '</option>' + charOpts + '</select>'
-      + '<span class="section-meta" id="count"></span></div>'
-      + '<div class="card-grid" id="list"></div></div></div></main>';
+      + '<select id="tag" class="search-input" style="max-width:220px" aria-label="' + esc(t.allTag) + '"><option value="">' + esc(t.allTag) + '</option>' + tagOpts + '</select>'
+      + '<select id="char" class="search-input" style="max-width:200px" aria-label="' + esc(t.allChar) + '"><option value="">' + esc(t.allChar) + '</option>' + charOpts + '</select>'
+      + '<span class="section-meta" id="count">' + esc(initialCount) + '</span></div>'
+      + '<noscript><p class="section-meta">' + esc(t.noscript) + '</p></noscript>'
+      + '<div class="card-grid" id="list">' + initialCards + '</div></div></div></main>';
     out[pageUrl('projects', lang)] = shell(lang, 1, projBody, items, css, runtime);
 
     // --- tags ---
@@ -262,9 +285,9 @@ export function htmlPages(items, tagsConfig, charactersConfig, featuredNames, ru
       + '<div class="card-foot" style="border:0;gap:8px">' + t.aboutDecide.map((c) => '<code style="font-size:12.5px;padding:4px 8px;background:var(--surface-muted);border-radius:4px">' + esc(c) + '</code>').join('') + '</div></div></section>'
       + '<section class="section"><div class="section-head"><h2 class="section-title">' + esc(t.aboutLinks) + '</h2></div>'
       + '<div class="card-foot" style="border:0;gap:10px">' + t.aboutLinksList.map(([label, href]) => '<a class="btn ripple-host" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(label) + '</a>').join('') + '</div></section>'
-      + '<div id="volDialog" class="vol-dialog" role="dialog" aria-modal="true">'
-      + '<div class="vol-dialog-card"><div class="draw-top"><span>' + esc(t.volTitle) + '</span>'
-      + '<button id="volClose" class="icon-btn" type="button" aria-label="close">✕</button></div>'
+      + '<div id="volDialog" class="vol-dialog" role="dialog" aria-modal="true" aria-labelledby="volTitle">'
+      + '<div class="vol-dialog-card"><div class="draw-top"><span id="volTitle">' + esc(t.volTitle) + '</span>'
+      + '<button id="volClose" class="icon-btn" type="button" aria-label="' + esc(t.close) + '">✕</button></div>'
       + '<p class="draw-desc">' + esc(t.volDesc) + '</p>'
       + '<div class="vol-grid">'
       + volumes.map((v) => '<button class="vol-pick" type="button" data-repo="' + esc(v.repo) + '">' + esc(isEn ? v.en : v.zh) + ' <span class="section-meta">' + esc(v.repo.replace('awesome-', '')) + '</span></button>').join('')
@@ -297,4 +320,4 @@ function main() {
   console.log(JSON.stringify({ outDir, items: items.length, pages: Object.keys(pages).length }, null, 2));
 }
 
-main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();

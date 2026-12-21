@@ -38,3 +38,13 @@ jobs:
         run: |
           node scripts/render-main.mjs
           git diff --exit-code -- README.md README_EN.md docs/ || (echo 'docs not rendered from data'; exit 1)
+
+      # build-site tests: payload/filter ids, page count, titles, pre-rendered list
+      - name: Build-site tests
+        run: node --test tests/*.test.mjs
+
+      # site/dist must be regenerable from data; build is deterministic
+      - name: Site is up to date
+        run: |
+          node scripts/build-site.mjs
+          git diff --exit-code -- site/ || (echo 'site not rebuilt from data'; exit 1)

@@ -6,6 +6,7 @@
   var ch = document.getElementById('char');
   var list = document.getElementById('list');
   var count = document.getElementById('count');
+  var IS_EN = root.lang === 'en';
 
   function norm(s) { return String(s || '').toLowerCase().normalize('NFKC').replace(/\s+/g, ' ').trim(); }
   function subseq(n, h) { var i = 0; for (var k = 0; k < h.length; k++) { if (h[k] === n[i]) i++; if (i >= n.length) return true; } return n.length === 0; }
@@ -35,7 +36,6 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  var IS_EN = document.documentElement.lang === 'en';
   function card(it, rank) {
     var tags = (IS_EN ? (it.te || it.t) : (it.t || [])).map(function (x) { return '<span class="tag-pill">' + esc(x) + '</span>'; }).join('');
     return '<a class="repo-card ripple-host" href="' + esc(it.u) + '" target="_blank" rel="noopener">'
@@ -83,18 +83,33 @@
     dot.addEventListener('animationend', function () { dot.remove(); }, { once: true });
   });
 
-  // ---- accent swatches ----
+  // ---- accent swatches: remember the chosen colour, including the active ring ----
   var sws = document.querySelectorAll('.swatch');
+  var savedAccent = null, savedSinger = null;
+  try { savedAccent = localStorage.getItem('cv-accent'); savedSinger = localStorage.getItem('cv-singer'); } catch (e) {}
+  function paintSwatches() {
+    for (var j = 0; j < sws.length; j++) {
+      var hit = (savedSinger && sws[j].getAttribute('data-singer') === savedSinger) ||
+        (savedAccent && String(sws[j].getAttribute('data-color')).toLowerCase() === String(savedAccent).toLowerCase());
+      sws[j].classList.toggle('is-active', !!hit);
+      sws[j].setAttribute('aria-pressed', hit ? 'true' : 'false');
+    }
+    if (!document.querySelector('.swatch.is-active') && sws.length) {
+      sws[0].classList.add('is-active');
+      sws[0].setAttribute('aria-pressed', 'true');
+    }
+  }
   for (var i = 0; i < sws.length; i++) {
     sws[i].addEventListener('click', function () {
       var c = this.getAttribute('data-color');
       root.style.setProperty('--accent', c);
       root.setAttribute('data-singer', this.getAttribute('data-singer') || '');
-      for (var j = 0; j < sws.length; j++) sws[j].classList.remove('is-active');
-      this.classList.add('is-active');
-      try { localStorage.setItem('cv-accent', c); localStorage.setItem('cv-singer', this.getAttribute('data-singer') || ''); } catch (e) {}
+      savedAccent = c; savedSinger = this.getAttribute('data-singer') || '';
+      paintSwatches();
+      try { localStorage.setItem('cv-accent', c); localStorage.setItem('cv-singer', savedSinger); } catch (e) {}
     });
   }
+  if (sws.length) paintSwatches();
 
   // ---- light/dark ----
   var themeBtn = document.getElementById('themeBtn');
@@ -118,6 +133,12 @@
     }
   });
 
+  // ---- language switch keeps the current query (filters survive the switch) ----
+  var langBtn = document.getElementById('langBtn');
+  if (langBtn && location.search) {
+    langBtn.setAttribute('href', langBtn.getAttribute('href') + location.search);
+  }
+
   // ---- random pick: floating button + popover ----
   var popover = document.getElementById('drawPopover');
   var fab = document.getElementById('fabRandom');
@@ -130,48 +151,81 @@
     desc.textContent = it.d || '—';
     link.href = it.u;
   }
-  function roll() {
-    var it = items[Math.floor(Math.random() * items.length)];
-    fillDraw(it);
-    if (popover) popover.classList.add('is-open');
+  function setDraw(open) {
+    if (!popover) return;
+    popover.classList.toggle('is-open', open);
+    if (fab) fab.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
-  if (fab) fab.addEventListener('click', function () { if (popover && popover.classList.contains('is-open')) popover.classList.remove('is-open'); else roll(); });
+  function roll() {
+    if (!items.length) return;
+    fillDraw(items[Math.floor(Math.random() * items.length)]);
+    setDraw(true);
+  }
+  if (fab) fab.addEventListener('click', function () { if (popover && popover.classList.contains('is-open')) setDraw(false); else roll(); });
   var nextBtn = document.getElementById('nextDrawBtn');
   if (nextBtn) nextBtn.addEventListener('click', roll);
   var closeBtn = document.getElementById('closeDrawBtn');
-  if (closeBtn) closeBtn.addEventListener('click', function () { if (popover) popover.classList.remove('is-open'); });
+  if (closeBtn) closeBtn.addEventListener('click', function () { setDraw(false); });
+  document.addEventListener('pointerdown', function (e) {
+    if (popover && popover.classList.contains('is-open') && !popover.contains(e.target) && e.target !== fab && !fab.contains(e.target)) setDraw(false);
+  });
 
-
-  // ---- projects page ----
   // ---- volume chooser dialog (about page): pick a character volume, then go ---
   var volDialog = document.getElementById('volDialog');
+  var volFocusBack = null;
+  function closeVol() {
+    if (!volDialog) return;
+    volDialog.classList.remove('is-open');
+    if (volFocusBack && volFocusBack.focus) volFocusBack.focus();
+  }
   if (volDialog) {
     var volTpl = '';
     var volOpens = document.querySelectorAll('.vol-open');
     for (var vi = 0; vi < volOpens.length; vi++) {
       volOpens[vi].addEventListener('click', function () {
         volTpl = this.getAttribute('data-vol-tpl') || '';
+        volFocusBack = this;
         volDialog.classList.add('is-open');
+        var first = volDialog.querySelector('.vol-pick');
+        if (first) first.focus();
       });
     }
     var volClose = document.getElementById('volClose');
-    if (volClose) volClose.addEventListener('click', function () { volDialog.classList.remove('is-open'); });
-    volDialog.addEventListener('click', function (e) { if (e.target === volDialog) volDialog.classList.remove('is-open'); });
+    if (volClose) volClose.addEventListener('click', closeVol);
+    volDialog.addEventListener('click', function (e) { if (e.target === volDialog) closeVol(); });
     var picks = volDialog.querySelectorAll('.vol-pick');
     for (var pi = 0; pi < picks.length; pi++) {
       picks[pi].addEventListener('click', function () {
         var repo = this.getAttribute('data-repo');
         window.open(volTpl.replace('{repo}', repo), '_blank', 'noopener');
-        volDialog.classList.remove('is-open');
+        closeVol();
       });
     }
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') volDialog.classList.remove('is-open'); });
   }
 
+  // ---- Escape closes whichever overlay is open ----
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (popover && popover.classList.contains('is-open')) setDraw(false);
+    if (volDialog && volDialog.classList.contains('is-open')) closeVol();
+  });
+
+  // ---- projects page ----
   if (!list) return;
+  var NO_RESULTS = IS_EN ? 'No matching repositories' : '无匹配结果';
   function render(rows) {
     if (count) count.textContent = rows.length + ' / ' + items.length;
-    list.innerHTML = rows.map(function (r, n) { return card(r, n + 1); }).join('') || '<p class="section-meta">—</p>';
+    list.innerHTML = rows.map(function (r, n) { return card(r, n + 1); }).join('') || '<p class="section-meta">' + NO_RESULTS + '</p>';
+  }
+  function syncUrl() {
+    try {
+      var sp = new URLSearchParams();
+      if (q && q.value.trim()) sp.set('q', q.value.trim());
+      if (tg && tg.value) sp.set('tag', tg.value);
+      if (ch && ch.value) sp.set('char', ch.value);
+      var qs = sp.toString();
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
+    } catch (e) {}
   }
   function run() {
     var toks = norm(q && q.value ? q.value : '').split(' ').filter(Boolean);
@@ -180,7 +234,7 @@
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
       if (tsel && (it.ti || []).indexOf(tsel) < 0) continue;
-      if (csel && it.c !== csel && it.ce !== csel) continue;
+      if (csel && it.ci !== csel) continue;
       var total = 0, ok = true;
       for (var k = 0; k < toks.length; k++) { var s = score(toks[k], it); if (!s) { ok = false; break; } total += s; }
       if (!ok) continue;
@@ -189,8 +243,13 @@
     if (!toks.length) out.sort(function (a, b) { return (b[1].s || 0) - (a[1].s || 0); });
     else out.sort(function (a, b) { return (b[0] - a[0]) || ((b[1].s || 0) - (a[1].s || 0)); });
     render(out.map(function (x) { return x[1]; }));
+    syncUrl();
   }
-  if (q) q.addEventListener('input', run);
+  if (q) {
+    q.addEventListener('input', run);
+    var form = q.closest('form');
+    if (form) form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+  }
   if (tg) tg.addEventListener('change', run);
   if (ch) ch.addEventListener('change', run);
   var p = new URLSearchParams(location.search);

@@ -1,21 +1,8 @@
     /* =====================================================================
        site-css.txt — 完整单文件版（防穿模顶栏 + 精修控件 + 双语 + 鼠标动效）
        ===================================================================== */
-    :root,
-    [data-singer="luotianyi"]      { --accent: #66CCFF; }
-    [data-singer="yuezhengling"]   { --accent: #EE0000; }
-    [data-singer="yanhe"]          { --accent: #00E5B8; }
-    [data-singer="yuezhenglongya"] { --accent: #006666; }
-    [data-singer="moke"]           { --accent: #0080FF; }
-    [data-singer="qingxian"]       { --accent: #D4B800; }
-    [data-singer="stardust"]       { --accent: #8B8BFF; }
-    [data-singer="haiyi"]          { --accent: #3399FF; }
-    [data-singer="shian"]          { --accent: #F48C8C; }
-    [data-singer="cangqiong"]      { --accent: #FF5C8D; }
-    [data-singer="chiyu"]          { --accent: #FF3B30; }
-    [data-singer="yongye"]         { --accent: #F5B041; }
-    [data-singer="xinua"]          { --accent: #D870E8; }
-    [data-singer="zhixian"]        { --accent: #EAB308; }
+    /* Accent comes from characters.json via an inline --accent (see build-site.mjs). */
+    :root { --accent: #66CCFF; }
 
     :root {
       --font-sans: ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
@@ -444,3 +431,9 @@
     .vol-pick { cursor: pointer; font: inherit; font-size: 13.5px; text-align: left; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-muted); color: var(--text-2); }
     .vol-pick:hover { border-color: var(--accent-line); color: var(--accent-ink); }
     .vol-pick .section-meta { display: block; }
+    /* keyboard focus and screen-reader helpers */
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
