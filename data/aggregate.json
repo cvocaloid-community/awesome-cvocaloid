@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T04:13:09.051Z",
-  "total": 126,
+  "generated_at": "2026-12-22T12:06:22.662Z",
+  "total": 129,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "de5ad53",
-      "entries": 92,
+      "sha": "bab2be2",
+      "entries": 95,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "4357772",
+      "sha": "48df656",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "17740de",
+      "sha": "989b049",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "ecc8461",
+      "sha": "19d8dca",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "02a3aba",
+      "sha": "912904e",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "8765f96",
+      "sha": "c5f29a7",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "29e1f79",
+      "sha": "7caf9e6",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "5aa5e0f",
+      "sha": "942f125",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "824f7e0",
+      "sha": "667782c",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "764f68b",
+      "sha": "875fedf",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "f9805a1",
+      "sha": "47a8354",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "beea5fd",
+      "sha": "06bf250",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "926ebb1",
+      "sha": "766a5ef",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "bd393be",
+      "sha": "471c3ae",
       "entries": 34,
       "featured": 0
     }
@@ -345,7 +345,7 @@
       "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
       "stars": 12,
       "language": null,
-      "pushed_at": "2026-12-21T21:10:12Z",
+      "pushed_at": "2026-12-22T10:03:10Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
@@ -1505,7 +1505,7 @@
       "desc": "小洛包桌面宠物：天依蓝配色与「羽」印记 Logo，含粉丝二创角色素材",
       "stars": 1,
       "language": "JavaScript",
-      "pushed_at": "2026-12-06T14:20:15Z",
+      "pushed_at": "2026-12-22T02:45:19Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-12-16",
@@ -1597,6 +1597,25 @@
         "countdown"
       ],
       "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1502195092,
+      "full_name": "Damon666666/luotianyi-recycle-bin-pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-18T15:36:22Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-22",
+      "source": "issue:48",
+      "evidence": [
+        "issue:48 approved by IPF-Sinon"
+      ],
+      "subrepo": "awesome-luotianyi",
+      "character": "luotianyi"
     },
     {
       "id": 1379840955,
@@ -1804,7 +1823,7 @@
       "desc": "洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网",
       "stars": 0,
       "language": "TypeScript",
-      "pushed_at": "2026-12-15T07:46:41Z",
+      "pushed_at": "2026-12-22T06:58:08Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-12-16",
@@ -1843,6 +1862,25 @@
         "hardware"
       ],
       "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1504067848,
+      "full_name": "jinyiwei2012/Agent-LuoTianyi-Lite",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-20T11:10:54Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-22",
+      "source": "issue:51",
+      "evidence": [
+        "issue:51 approved by IPF-Sinon"
+      ],
+      "subrepo": "awesome-luotianyi",
+      "character": "luotianyi"
     },
     {
       "id": 1136747471,
@@ -2228,6 +2266,25 @@
         "game"
       ],
       "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1502896889,
+      "full_name": "YINGBH/ying-usb-design",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-19T12:50:59Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-22",
+      "source": "issue:49",
+      "evidence": [
+        "issue:49 approved by IPF-Sinon"
+      ],
+      "subrepo": "awesome-luotianyi",
+      "character": "luotianyi"
     },
     {
       "id": 1420279806,

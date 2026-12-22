@@ -15,7 +15,7 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**126 个仓库 · 9 个分类 · 构建于 2026-12-22 · 最新仓库活动 2026-12-21**
+**129 个仓库 · 9 个分类 · 构建于 2026-12-22 · 最新仓库活动 2026-12-22**
 
 | 分类 | 仓库数 |
 | --- | --- |
@@ -29,7 +29,7 @@
 | 社区站点与服务 | 38 |
 | 教程与文档 | 5 |
 
-**主要语言**：other (34) · Python (28) · JavaScript (24) · HTML (14) · TypeScript (7) · Java (5)
+**主要语言**：other (35) · Python (30) · JavaScript (24) · HTML (14) · TypeScript (7) · Java (5)
 
 <!-- END:STATS -->
 
@@ -136,23 +136,23 @@ _程序自动取排行前 5 位，已排除精选与 Star 数为 0 的项目。_
 81. [Arce0406/vsinger-translation](https://github.com/Arce0406/vsinger-translation) `HTML · 标签: 教程与文档, 其他` — VSinger 相關公告、訪談與募資說明的中文翻譯，以及從海外贈送花籃（スタンド花）到日本的教學文件
 82. [baobao1270/lrc-sharing-vc-albums](https://github.com/baobao1270/lrc-sharing-vc-albums) `JavaScript · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 社区站点与服务, 声库与调教, 音乐作品` — VC歌词分享网：以专辑为单位浏览与下载 LRC 的中文 VOCALOID 静态站
 83. [dajunHuang/Luotianyi_Firework_Fabric_Mod](https://github.com/dajunHuang/Luotianyi_Firework_Fabric_Mod) `Java · 标签: 游戏·模组·硬件, Minecraft, 纪念与倒计时` — Add some fireworks for Luo's 11th birthday.
-84. [dmnkx/vsinger-rn](https://github.com/dmnkx/vsinger-rn) `TypeScript · 标签: 数据·知识库·工具链, Web 前端` — React Native List App
-85. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
-86. [Fujishima-Rurino/vsinger-song-finder](https://github.com/Fujishima-Rurino/vsinger-song-finder) `JavaScript · 标签: 数据·知识库·工具链, 音乐作品` — node.js utility to search through vsinger/tuber streams for specific songs
-87. [FunnyMudTureGoPee/CK3_Vsinger_mod](https://github.com/FunnyMudTureGoPee/CK3_Vsinger_mod) `标签: 游戏·模组·硬件, 其他` — CK3（十字军之王3）Vsinger 肖像 mod
-88. [fzr110911G/luotianyi](https://github.com/fzr110911G/luotianyi) `HTML · 标签: 社区站点与服务, Web 前端` — 洛天依介绍页（HTML 静态站）
-89. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 音频·乐谱·素材, Web 前端, 音乐作品` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
-90. [hiluoxiaohe/luo-tianyi-sddm-login](https://github.com/hiluoxiaohe/luo-tianyi-sddm-login) `QML · 标签: 主题·美化·壁纸, 其他` — Luo Tianyi theme for SDDM (Qt6)
-91. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `标签: 桌面宠物, 游戏·模组·硬件, Minecraft` — AstroBox 洛天依资源包
-92. [HuxiaoRoar/Poilive2dNLTY1lingshi](https://github.com/HuxiaoRoar/Poilive2dNLTY1lingshi) `JavaScript · 标签: Live2D, 语音合成与对话 AI, MCP / Agent 插件` — 新·洛天依 Live2D：WordPress 插件，支持新旧模型自由切换与后台自定义样式
-93. [indoly/celestial-grub](https://github.com/indoly/celestial-grub) `标签: 主题·美化·壁纸, 壁纸与主题` — 洛天依 GRUB 启动菜单主题
-94. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · 标签: 桌面宠物, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
-95. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · 标签: 主题·美化·壁纸, 数据·知识库·工具链` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
-96. [J-SLY/LuoTianyi](https://github.com/J-SLY/LuoTianyi) `标签: 主题·美化·壁纸, 硬件与实体` — 洛天依概念表盘（Wear OS）
-97. [Jeffreyz8102/vsinger-live-track](https://github.com/Jeffreyz8102/vsinger-live-track) `TypeScript · 标签: 数据·知识库·工具链, 音频·乐谱·素材` — VSinger 演出歌单追踪：Vsinger 六人 + 嘉宾演出者，events/setlists 数据
-98. [jmgay114514/LuoTianyi](https://github.com/jmgay114514/LuoTianyi) `HTML · 标签: 音频·乐谱·素材, 社区站点与服务` — Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页
-99. [Karunari-luoling/LuoTianYi_GrubTheme](https://github.com/Karunari-luoling/LuoTianYi_GrubTheme) `标签: 主题·美化·壁纸, 壁纸与主题` — 洛天依 GRUB 启动菜单主题（含效果预览图）
-100. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · 标签: 语音合成与对话 AI, 桌面宠物, 社区站点与服务` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
+84. [Damon666666/luotianyi-recycle-bin-pet](https://github.com/Damon666666/luotianyi-recycle-bin-pet) `Python` — 由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。
+85. [dmnkx/vsinger-rn](https://github.com/dmnkx/vsinger-rn) `TypeScript · 标签: 数据·知识库·工具链, Web 前端` — React Native List App
+86. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · 标签: 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
+87. [Fujishima-Rurino/vsinger-song-finder](https://github.com/Fujishima-Rurino/vsinger-song-finder) `JavaScript · 标签: 数据·知识库·工具链, 音乐作品` — node.js utility to search through vsinger/tuber streams for specific songs
+88. [FunnyMudTureGoPee/CK3_Vsinger_mod](https://github.com/FunnyMudTureGoPee/CK3_Vsinger_mod) `标签: 游戏·模组·硬件, 其他` — CK3（十字军之王3）Vsinger 肖像 mod
+89. [fzr110911G/luotianyi](https://github.com/fzr110911G/luotianyi) `HTML · 标签: 社区站点与服务, Web 前端` — 洛天依介绍页（HTML 静态站）
+90. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 音频·乐谱·素材, Web 前端, 音乐作品` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
+91. [hiluoxiaohe/luo-tianyi-sddm-login](https://github.com/hiluoxiaohe/luo-tianyi-sddm-login) `QML · 标签: 主题·美化·壁纸, 其他` — Luo Tianyi theme for SDDM (Qt6)
+92. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `标签: 桌面宠物, 游戏·模组·硬件, Minecraft` — AstroBox 洛天依资源包
+93. [HuxiaoRoar/Poilive2dNLTY1lingshi](https://github.com/HuxiaoRoar/Poilive2dNLTY1lingshi) `JavaScript · 标签: Live2D, 语音合成与对话 AI, MCP / Agent 插件` — 新·洛天依 Live2D：WordPress 插件，支持新旧模型自由切换与后台自定义样式
+94. [indoly/celestial-grub](https://github.com/indoly/celestial-grub) `标签: 主题·美化·壁纸, 壁纸与主题` — 洛天依 GRUB 启动菜单主题
+95. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · 标签: 桌面宠物, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
+96. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · 标签: 主题·美化·壁纸, 数据·知识库·工具链` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
+97. [J-SLY/LuoTianyi](https://github.com/J-SLY/LuoTianyi) `标签: 主题·美化·壁纸, 硬件与实体` — 洛天依概念表盘（Wear OS）
+98. [Jeffreyz8102/vsinger-live-track](https://github.com/Jeffreyz8102/vsinger-live-track) `TypeScript · 标签: 数据·知识库·工具链, 音频·乐谱·素材` — VSinger 演出歌单追踪：Vsinger 六人 + 嘉宾演出者，events/setlists 数据
+99. [jinyiwei2012/Agent-LuoTianyi-Lite](https://github.com/jinyiwei2012/Agent-LuoTianyi-Lite) `Python` — 独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。
+100. [jmgay114514/LuoTianyi](https://github.com/jmgay114514/LuoTianyi) `HTML · 标签: 音频·乐谱·素材, 社区站点与服务` — Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页
 
 → 第 101 位起见 [docs/RANKING.md](docs/RANKING.md)
 
