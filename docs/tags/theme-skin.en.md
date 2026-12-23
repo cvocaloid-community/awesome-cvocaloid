@@ -1,4 +1,4 @@
-# Theme & Skin (35)
+# Theme & Skin (37)
 
 ← [Back to tag index](../TAGS.en.md)
 
@@ -25,15 +25,17 @@
 21. [ssYanhuo/LuoTianyi-Watchface](https://github.com/ssYanhuo/LuoTianyi-Watchface) `★1 · Java · tags: Theme & Skin, Hardware` — 洛天依概念表盘，适用于Wear OS by Google。A Wear OS watchface based on Vsinger official Luo Tianyi concept watch.
 22. [XEsx630/xiaoluobao-pet](https://github.com/XEsx630/xiaoluobao-pet) `★1 · JavaScript · tags: Desktop Pet, Theme & Skin, Community` — 小洛包桌面宠物：天依蓝配色与「羽」印记 Logo，含粉丝二创角色素材
 23. [2362371984/luotianyi-website](https://github.com/2362371984/luotianyi-website) `HTML · tags: Community, Theme & Skin, Data & Tools, Web` — 洛天依主题网站页面改动方案与修改版页面（含 index.html 与修改脚本）
-24. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · tags: Game & Mod, Theme & Skin, Audio & Assets, Web, Music` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
-25. [hiluoxiaohe/luo-tianyi-sddm-login](https://github.com/hiluoxiaohe/luo-tianyi-sddm-login) `QML · tags: Theme & Skin, Other` — Luo Tianyi theme for SDDM (Qt6)
-26. [indoly/celestial-grub](https://github.com/indoly/celestial-grub) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题
-27. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · tags: Theme & Skin, Data & Tools` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
-28. [J-SLY/LuoTianyi](https://github.com/J-SLY/LuoTianyi) `tags: Theme & Skin, Hardware` — 洛天依概念表盘（Wear OS）
-29. [Karunari-luoling/LuoTianYi_GrubTheme](https://github.com/Karunari-luoling/LuoTianYi_GrubTheme) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题（含效果预览图）
-30. [Kotokowa/luotianyiPost](https://github.com/Kotokowa/luotianyiPost) `JavaScript · tags: Community, Theme & Skin, Images` — 来自瓦纳海姆 · LUOTY：天依蓝 #66ccff 主题个人站，含天依立绘素材
-31. [Nico-cop/luotianyi-qwen3-14b-beta](https://github.com/Nico-cop/luotianyi-qwen3-14b-beta) `tags: TTS & AI, Live2D, Theme & Skin, AI Agent` — 洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端
-32. [Not-the-same/luotianyi](https://github.com/Not-the-same/luotianyi) `HTML · tags: Community, Theme & Skin` — 洛天依 · 天依蓝档案：Next.js 搭建的天依主题站点
-33. [Yiying-P/VOCAL-Browser](https://github.com/Yiying-P/VOCAL-Browser) `HTML · tags: Theme & Skin, Wallpaper` — 洛天依主题的轻量级 Electron 浏览器：天依蓝 #66ccff 主题 UI，多标签／书签／下载管理，新标签页为洛天依壁纸，提供 Windows MSI 安装包
-34. [Zenflash233/luotianyi-10th-grub-theme](https://github.com/Zenflash233/luotianyi-10th-grub-theme) `tags: Theme & Skin, Wallpaper, Countdown` — 洛天依 10 周年纪念 GRUB 主题: 光与影的对白
-35. [ZYZXYYDS/LuoTianYi](https://github.com/ZYZXYYDS/LuoTianYi) `HTML · tags: Community, Theme & Skin, Web` — 洛天依主题前端练习页
+24. [Damon666666/luotianyi-recycle-bin-pet](https://github.com/Damon666666/luotianyi-recycle-bin-pet) `Python · tags: Desktop Pet, Theme & Skin, Community` — 由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。
+25. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · tags: Game & Mod, Theme & Skin, Audio & Assets, Web, Music` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
+26. [hiluoxiaohe/luo-tianyi-sddm-login](https://github.com/hiluoxiaohe/luo-tianyi-sddm-login) `QML · tags: Theme & Skin, Other` — Luo Tianyi theme for SDDM (Qt6)
+27. [indoly/celestial-grub](https://github.com/indoly/celestial-grub) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题
+28. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · tags: Theme & Skin, Data & Tools` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
+29. [J-SLY/LuoTianyi](https://github.com/J-SLY/LuoTianyi) `tags: Theme & Skin, Hardware` — 洛天依概念表盘（Wear OS）
+30. [jinyiwei2012/Agent-LuoTianyi-Lite](https://github.com/jinyiwei2012/Agent-LuoTianyi-Lite) `Python · tags: TTS & AI, Theme & Skin, Community, MCP / Agent, AI Agent` — 独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。
+31. [Karunari-luoling/LuoTianYi_GrubTheme](https://github.com/Karunari-luoling/LuoTianYi_GrubTheme) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题（含效果预览图）
+32. [Kotokowa/luotianyiPost](https://github.com/Kotokowa/luotianyiPost) `JavaScript · tags: Community, Theme & Skin, Images` — 来自瓦纳海姆 · LUOTY：天依蓝 #66ccff 主题个人站，含天依立绘素材
+33. [Nico-cop/luotianyi-qwen3-14b-beta](https://github.com/Nico-cop/luotianyi-qwen3-14b-beta) `tags: TTS & AI, Live2D, Theme & Skin, AI Agent` — 洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端
+34. [Not-the-same/luotianyi](https://github.com/Not-the-same/luotianyi) `HTML · tags: Community, Theme & Skin` — 洛天依 · 天依蓝档案：Next.js 搭建的天依主题站点
+35. [Yiying-P/VOCAL-Browser](https://github.com/Yiying-P/VOCAL-Browser) `HTML · tags: Theme & Skin, Wallpaper` — 洛天依主题的轻量级 Electron 浏览器：天依蓝 #66ccff 主题 UI，多标签／书签／下载管理，新标签页为洛天依壁纸，提供 Windows MSI 安装包
+36. [Zenflash233/luotianyi-10th-grub-theme](https://github.com/Zenflash233/luotianyi-10th-grub-theme) `tags: Theme & Skin, Wallpaper, Countdown` — 洛天依 10 周年纪念 GRUB 主题: 光与影的对白
+37. [ZYZXYYDS/LuoTianYi](https://github.com/ZYZXYYDS/LuoTianYi) `HTML · tags: Community, Theme & Skin, Web` — 洛天依主题前端练习页

@@ -1,4 +1,4 @@
-# MCP / Agent (21)
+# MCP / Agent (22)
 
 ← [Back to tag index](../TAGS.en.md)
 
@@ -21,5 +21,6 @@
 17. [Aoi-Karlin/astrbot_plugin_luoyiba](https://github.com/Aoi-Karlin/astrbot_plugin_luoyiba) `Python · tags: TTS & AI, Audio & Assets, Community, MCP / Agent, Music` — 洛一把 · 中V 猜曲：内置洛天依入门曲库与经典曲目预设
 18. [HuxiaoRoar/Poilive2dNLTY1lingshi](https://github.com/HuxiaoRoar/Poilive2dNLTY1lingshi) `JavaScript · tags: Live2D, TTS & AI, MCP / Agent` — 新·洛天依 Live2D：WordPress 插件，支持新旧模型自由切换与后台自定义样式
 19. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · tags: Desktop Pet, Audio & Assets, Community, MCP / Agent` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
-20. [Oallay2/dsh-pet-luotianyi](https://github.com/Oallay2/dsh-pet-luotianyi) `tags: Desktop Pet, MCP / Agent` — 洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用
-21. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文
+20. [jinyiwei2012/Agent-LuoTianyi-Lite](https://github.com/jinyiwei2012/Agent-LuoTianyi-Lite) `Python · tags: TTS & AI, Theme & Skin, Community, MCP / Agent, AI Agent` — 独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。
+21. [Oallay2/dsh-pet-luotianyi](https://github.com/Oallay2/dsh-pet-luotianyi) `tags: Desktop Pet, MCP / Agent` — 洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用
+22. [orge-8/cv_lyric_context](https://github.com/orge-8/cv_lyric_context) `Python · tags: TTS & AI, Data & Tools, Audio & Assets, Community, MCP / Agent` — 中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文

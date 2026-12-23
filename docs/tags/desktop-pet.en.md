@@ -1,4 +1,4 @@
-# Desktop Pet (17)
+# Desktop Pet (18)
 
 ← [Back to tag index](../TAGS.en.md)
 
@@ -15,7 +15,8 @@
 11. [Maitokine/luotianyipet](https://github.com/Maitokine/luotianyipet) `★1 · JavaScript · tags: Desktop Pet, Theme & Skin` — 洛天依桌面宠物 - Windows 桌面陪伴桌宠（Electron 二创，个人自用）
 12. [XEsx630/xiaoluobao-pet](https://github.com/XEsx630/xiaoluobao-pet) `★1 · JavaScript · tags: Desktop Pet, Theme & Skin, Community` — 小洛包桌面宠物：天依蓝配色与「羽」印记 Logo，含粉丝二创角色素材
 13. [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python · tags: TTS & AI, Desktop Pet, Live2D, Data & Tools, MCP / Agent` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
-14. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `tags: Desktop Pet, Game & Mod, Minecraft` — AstroBox 洛天依资源包
-15. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · tags: Desktop Pet, Audio & Assets, Community, MCP / Agent` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
-16. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · tags: TTS & AI, Desktop Pet, Community` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
-17. [Oallay2/dsh-pet-luotianyi](https://github.com/Oallay2/dsh-pet-luotianyi) `tags: Desktop Pet, MCP / Agent` — 洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用
+14. [Damon666666/luotianyi-recycle-bin-pet](https://github.com/Damon666666/luotianyi-recycle-bin-pet) `Python · tags: Desktop Pet, Theme & Skin, Community` — 由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。
+15. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `tags: Desktop Pet, Game & Mod, Minecraft` — AstroBox 洛天依资源包
+16. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · tags: Desktop Pet, Audio & Assets, Community, MCP / Agent` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
+17. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · tags: TTS & AI, Desktop Pet, Community` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
+18. [Oallay2/dsh-pet-luotianyi](https://github.com/Oallay2/dsh-pet-luotianyi) `tags: Desktop Pet, MCP / Agent` — 洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用

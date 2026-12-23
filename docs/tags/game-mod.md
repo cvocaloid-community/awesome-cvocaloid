@@ -1,4 +1,4 @@
-# 游戏·模组·硬件 (23)
+# 游戏·模组·硬件 (24)
 
 ← [返回标签索引](../TAGS.md)
 
@@ -24,4 +24,5 @@
 20. [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C# · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 音乐作品, 游戏` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
 21. [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 社区站点与服务` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
 22. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · 标签: 游戏·模组·硬件, 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品, 游戏` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
-23. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `标签: 游戏·模组·硬件, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质
+23. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) `标签: 游戏·模组·硬件, 其他` — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0
+24. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `标签: 游戏·模组·硬件, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质

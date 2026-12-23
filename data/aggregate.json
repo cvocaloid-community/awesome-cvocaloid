@@ -1,47 +1,47 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T02:20:16.311Z",
-  "total": 129,
+  "generated_at": "2026-12-23T05:02:17.683Z",
+  "total": 131,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "e4a5567",
+      "sha": "efa19a1",
       "entries": 95,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "fa663a3",
-      "entries": 0,
+      "sha": "26056c5",
+      "entries": 1,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "4fe2230",
+      "sha": "0ae1b2b",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "a79c339",
+      "sha": "9aea6fc",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "b584425",
+      "sha": "8c348fc",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "53023f1",
+      "sha": "2a67b32",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "e13b463",
+      "sha": "eb7ab0b",
       "entries": 0,
       "featured": 0
     },
@@ -53,38 +53,38 @@
     },
     {
       "repo": "awesome-shian",
-      "sha": "780c1ab",
+      "sha": "8d92543",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "86f2263",
+      "sha": "b2f7c5f",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "08a347c",
+      "sha": "d6b89c8",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "770adf9",
+      "sha": "2a7f366",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "93bc516",
+      "sha": "0328408",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "f6a7412",
-      "entries": 34,
+      "sha": "82bedb9",
+      "entries": 35,
       "featured": 0
     }
   ],
@@ -1614,6 +1614,11 @@
       "evidence": [
         "issue:48 approved by IPF-Sinon"
       ],
+      "tags": [
+        "desktop-pet",
+        "theme-skin",
+        "community-site"
+      ],
       "subrepo": "awesome-luotianyi",
       "character": "luotianyi"
     },
@@ -1878,6 +1883,13 @@
       "source": "issue:51",
       "evidence": [
         "issue:51 approved by IPF-Sinon"
+      ],
+      "tags": [
+        "tts-ai",
+        "theme-skin",
+        "community-site",
+        "mcp",
+        "agent"
       ],
       "subrepo": "awesome-luotianyi",
       "character": "luotianyi"
@@ -2283,6 +2295,10 @@
       "evidence": [
         "issue:49 approved by IPF-Sinon"
       ],
+      "tags": [
+        "game-mod",
+        "other"
+      ],
       "subrepo": "awesome-luotianyi",
       "character": "luotianyi"
     },
@@ -2405,6 +2421,30 @@
         "web"
       ],
       "subrepo": "awesome-luotianyi"
+    },
+    {
+      "id": 1022493753,
+      "full_name": "jnj52016/yuezhengling-chat",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "乐正绫个人主页与聊天应用",
+      "stars": 3,
+      "language": "TypeScript",
+      "pushed_at": "2025-07-19T08:32:05Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-23",
+      "source": "manual",
+      "evidence": [
+        "README: 乐正绫个人主页与聊天应用，支持多种 AI 模型对话；粉丝自制"
+      ],
+      "tags": [
+        "tts-ai",
+        "audio-assets",
+        "community-site"
+      ],
+      "subrepo": "awesome-lezhengling",
+      "character": "lezhengling"
     },
     {
       "id": 442627209,
@@ -2582,6 +2622,29 @@
         "audio-assets"
       ],
       "subrepo": "awesome-cvocaloid-general"
+    },
+    {
+      "id": 873635685,
+      "full_name": "icedata-top/hantang-daily",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "寒棠 Daily/Minute：采集 B 站中文 VOCALOID 视频数据的工具，用于统计月报、洛榜与殿堂计时",
+      "stars": 2,
+      "language": "Java",
+      "pushed_at": "2026-06-06T15:54:18Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-23",
+      "source": "manual",
+      "evidence": [
+        "README: 寒棠 Daily/Minute 采集 B 站中文 VOCALOID 视频数据（搜索关键词 洛天依 / 中文VOCALOID），用于统计月报、洛榜、年榜"
+      ],
+      "tags": [
+        "data-tools",
+        "audio-assets"
+      ],
+      "subrepo": "awesome-cvocaloid-general",
+      "character": "general"
     },
     {
       "id": 93931417,

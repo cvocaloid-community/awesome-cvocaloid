@@ -1,4 +1,4 @@
-# Other (12)
+# Other (13)
 
 ← [Back to tag index](../TAGS.en.md)
 
@@ -14,3 +14,4 @@
 10. [FunnyMudTureGoPee/CK3_Vsinger_mod](https://github.com/FunnyMudTureGoPee/CK3_Vsinger_mod) `tags: Game & Mod, Other` — CK3（十字军之王3）Vsinger 肖像 mod
 11. [hiluoxiaohe/luo-tianyi-sddm-login](https://github.com/hiluoxiaohe/luo-tianyi-sddm-login) `QML · tags: Theme & Skin, Other` — Luo Tianyi theme for SDDM (Qt6)
 12. [Vctrkk/JingHuaShuiYue-ShuangSheng](https://github.com/Vctrkk/JingHuaShuiYue-ShuangSheng) `Python · tags: Audio & Assets, Other` — 《镜花水月》唱谱：双笙 / 洛天依 等演唱，含 MIDI、MuseScore 源文件与差分程序
+13. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) `tags: Game & Mod, Other` — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0
