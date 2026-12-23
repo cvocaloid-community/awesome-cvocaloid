@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T05:02:17.683Z",
+  "generated_at": "2026-12-23T06:33:17.057Z",
   "total": 131,
   "sources": [
     {
@@ -23,19 +23,19 @@
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "9aea6fc",
+      "sha": "b8b0cbd",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "8c348fc",
+      "sha": "7a9f6ea",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "2a67b32",
+      "sha": "bfd0d6b",
       "entries": 0,
       "featured": 0
     },
@@ -47,19 +47,19 @@
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "ce41dd7",
+      "sha": "8f9cc69",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "8d92543",
+      "sha": "f95fa93",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "b2f7c5f",
+      "sha": "dcbe7a8",
       "entries": 0,
       "featured": 0
     },
