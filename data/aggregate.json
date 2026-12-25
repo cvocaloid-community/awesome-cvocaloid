@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T09:30:21.145Z",
+  "generated_at": "2026-12-25T16:51:27.906Z",
   "total": 131,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "873e675",
+      "sha": "5ebbc11",
       "entries": 95,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "0172cfb",
+      "sha": "38f8f5d",
       "entries": 1,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "0ce94cb",
+      "sha": "228be68",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "8106cc1",
+      "sha": "edb2079",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "cd703b8",
+      "sha": "2620a40",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "2740f57",
+      "sha": "787e3f2",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "18a97d5",
+      "sha": "dc60b7c",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "57c1e08",
+      "sha": "02f2b43",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "c3f1634",
+      "sha": "5219080",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "85a0a30",
+      "sha": "e2b96fe",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "86feefe",
+      "sha": "06745a1",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "a322857",
+      "sha": "0e7a106",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "a5bd28f",
+      "sha": "7c7cf42",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "3fe7b39",
+      "sha": "ccfc065",
       "entries": 35,
       "featured": 0
     }
