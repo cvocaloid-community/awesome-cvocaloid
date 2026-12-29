@@ -15,21 +15,21 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**131 repositories · 9 categories · built 2026-12-28 · newest repository activity 2026-12-22**
+**133 repositories · 9 categories · built 2026-12-29 · newest repository activity 2026-12-29**
 
 | Category | Repos |
 | --- | --- |
 | Desktop Pet | 18 |
-| Live2D | 20 |
-| TTS & AI | 31 |
-| Theme & Skin | 37 |
-| Data & Tools | 29 |
+| Live2D | 21 |
+| TTS & AI | 32 |
+| Theme & Skin | 38 |
+| Data & Tools | 30 |
 | Game & Mod | 24 |
-| Audio & Assets | 56 |
+| Audio & Assets | 57 |
 | Community | 41 |
 | Docs | 5 |
 
-**Primary languages**：other (35) · Python (30) · JavaScript (24) · HTML (14) · TypeScript (8) · Java (6)
+**Primary languages**：other (35) · Python (31) · JavaScript (24) · HTML (14) · TypeScript (8) · Java (6)
 
 <!-- END:STATS -->
 
@@ -169,12 +169,12 @@ _None._
 Full tag index: [docs/TAGS.md](docs/TAGS.md).
 
 - [Desktop Pet](docs/tags/desktop-pet.md) (18)
-- [Live2D](docs/tags/live2d.md) (20)
-- [TTS & AI](docs/tags/tts-ai.md) (31)
-- [Theme & Skin](docs/tags/theme-skin.md) (37)
-- [Data & Tools](docs/tags/data-tools.md) (29)
+- [Live2D](docs/tags/live2d.md) (21)
+- [TTS & AI](docs/tags/tts-ai.md) (32)
+- [Theme & Skin](docs/tags/theme-skin.md) (38)
+- [Data & Tools](docs/tags/data-tools.md) (30)
 - [Game & Mod](docs/tags/game-mod.md) (24)
-- [Audio & Assets](docs/tags/audio-assets.md) (56)
+- [Audio & Assets](docs/tags/audio-assets.md) (57)
 - [Community](docs/tags/community-site.md) (41)
 - [Docs](docs/tags/docs.md) (5)
 - [Minecraft](docs/tags/minecraft.md) (5)
@@ -182,10 +182,10 @@ Full tag index: [docs/TAGS.md](docs/TAGS.md).
 - [Voicebank](docs/tags/voicebank.md) (15)
 - [MCP / Agent](docs/tags/mcp.md) (22)
 - [Wallpaper](docs/tags/wallpaper.md) (6)
-- [Sticker](docs/tags/sticker.md) (4)
+- [Sticker](docs/tags/sticker.md) (5)
 - [Web](docs/tags/web.md) (14)
 - [AI Agent](docs/tags/agent.md) (10)
-- [Music](docs/tags/music.md) (26)
+- [Music](docs/tags/music.md) (27)
 - [Countdown](docs/tags/countdown.md) (5)
 - [Images](docs/tags/image.md) (3)
 - [Hardware](docs/tags/hardware.md) (4)

@@ -1,4 +1,4 @@
-# Live2D (20)
+# Live2D (21)
 
 ← [返回标签索引](../TAGS.md)
 
@@ -20,5 +20,6 @@
 16. [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python · 标签: 语音合成与对话 AI, 桌面宠物, Live2D, 数据·知识库·工具链, MCP / Agent 插件` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
 17. [HuxiaoRoar/Poilive2dNLTY1lingshi](https://github.com/HuxiaoRoar/Poilive2dNLTY1lingshi) `JavaScript · 标签: Live2D, 语音合成与对话 AI, MCP / Agent 插件` — 新·洛天依 Live2D：WordPress 插件，支持新旧模型自由切换与后台自定义样式
 18. [linhongyu3/Luo-Tianyi-cosplay-prompts](https://github.com/linhongyu3/Luo-Tianyi-cosplay-prompts) `标签: 语音合成与对话 AI, Live2D, 音频·乐谱·素材, AI Agent` — 洛天依角色扮演模型提示词集：面向长上下文模型的人设与对话提示工程
-19. [luo-tian-yi/lty](https://github.com/luo-tian-yi/lty) `标签: Live2D, 语音合成与对话 AI` — 洛天依 Live2D 模型文件（洛天依殿下的包子铺）
-20. [Nico-cop/luotianyi-qwen3-14b-beta](https://github.com/Nico-cop/luotianyi-qwen3-14b-beta) `标签: 语音合成与对话 AI, Live2D, 主题·美化·壁纸, AI Agent` — 洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端
+19. [linyuye/luotianyi-live2d](https://github.com/linyuye/luotianyi-live2d) `C++ · 标签: Live2D, 语音合成与对话 AI, 主题·美化·壁纸, 表情包` — 洛天依非官方同人 Live2D 模型 · 双发型、表情包、离线预览与构建代码 · 角色素材仅限非商业使用
+20. [luo-tian-yi/lty](https://github.com/luo-tian-yi/lty) `标签: Live2D, 语音合成与对话 AI` — 洛天依 Live2D 模型文件（洛天依殿下的包子铺）
+21. [Nico-cop/luotianyi-qwen3-14b-beta](https://github.com/Nico-cop/luotianyi-qwen3-14b-beta) `标签: 语音合成与对话 AI, Live2D, 主题·美化·壁纸, AI Agent` — 洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端

@@ -15,21 +15,21 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**131 个仓库 · 9 个分类 · 构建于 2026-12-28 · 最新仓库活动 2026-12-22**
+**133 个仓库 · 9 个分类 · 构建于 2026-12-29 · 最新仓库活动 2026-12-29**
 
 | 分类 | 仓库数 |
 | --- | --- |
 | 桌面宠物 | 18 |
-| Live2D | 20 |
-| 语音合成与对话 AI | 31 |
-| 主题·美化·壁纸 | 37 |
-| 数据·知识库·工具链 | 29 |
+| Live2D | 21 |
+| 语音合成与对话 AI | 32 |
+| 主题·美化·壁纸 | 38 |
+| 数据·知识库·工具链 | 30 |
 | 游戏·模组·硬件 | 24 |
-| 音频·乐谱·素材 | 56 |
+| 音频·乐谱·素材 | 57 |
 | 社区站点与服务 | 41 |
 | 教程与文档 | 5 |
 
-**主要语言**：other (35) · Python (30) · JavaScript (24) · HTML (14) · TypeScript (8) · Java (6)
+**主要语言**：other (35) · Python (31) · JavaScript (24) · HTML (14) · TypeScript (8) · Java (6)
 
 <!-- END:STATS -->
 
@@ -169,12 +169,12 @@ _暂无。_
 完整标签索引见 [docs/TAGS.md](docs/TAGS.md)。
 
 - [桌面宠物](docs/tags/desktop-pet.md) (18)
-- [Live2D](docs/tags/live2d.md) (20)
-- [语音合成与对话 AI](docs/tags/tts-ai.md) (31)
-- [主题·美化·壁纸](docs/tags/theme-skin.md) (37)
-- [数据·知识库·工具链](docs/tags/data-tools.md) (29)
+- [Live2D](docs/tags/live2d.md) (21)
+- [语音合成与对话 AI](docs/tags/tts-ai.md) (32)
+- [主题·美化·壁纸](docs/tags/theme-skin.md) (38)
+- [数据·知识库·工具链](docs/tags/data-tools.md) (30)
 - [游戏·模组·硬件](docs/tags/game-mod.md) (24)
-- [音频·乐谱·素材](docs/tags/audio-assets.md) (56)
+- [音频·乐谱·素材](docs/tags/audio-assets.md) (57)
 - [社区站点与服务](docs/tags/community-site.md) (41)
 - [教程与文档](docs/tags/docs.md) (5)
 - [Minecraft](docs/tags/minecraft.md) (5)
@@ -182,10 +182,10 @@ _暂无。_
 - [声库与调教](docs/tags/voicebank.md) (15)
 - [MCP / Agent 插件](docs/tags/mcp.md) (22)
 - [壁纸与主题](docs/tags/wallpaper.md) (6)
-- [表情包](docs/tags/sticker.md) (4)
+- [表情包](docs/tags/sticker.md) (5)
 - [Web 前端](docs/tags/web.md) (14)
 - [AI Agent](docs/tags/agent.md) (10)
-- [音乐作品](docs/tags/music.md) (26)
+- [音乐作品](docs/tags/music.md) (27)
 - [纪念与倒计时](docs/tags/countdown.md) (5)
 - [图像素材](docs/tags/image.md) (3)
 - [硬件与实体](docs/tags/hardware.md) (4)

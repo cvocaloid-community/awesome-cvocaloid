@@ -1,90 +1,90 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T22:58:59.988Z",
-  "total": 131,
+  "generated_at": "2026-12-29T02:09:05.229Z",
+  "total": 133,
   "sources": [
     {
       "repo": "awesome-luotianyi",
-      "sha": "4d752ef",
-      "entries": 95,
+      "sha": "3a68dbe",
+      "entries": 96,
       "featured": 0
     },
     {
       "repo": "awesome-lezhengling",
-      "sha": "49e1136",
+      "sha": "779e23c",
       "entries": 1,
       "featured": 0
     },
     {
       "repo": "awesome-yanhe",
-      "sha": "9ce676c",
+      "sha": "7a7768f",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-lezhenglongya",
-      "sha": "f58e490",
+      "sha": "a422efa",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-zhiyumoke",
-      "sha": "e382f84",
+      "sha": "fe33430",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-moqingxian",
-      "sha": "893f136",
+      "sha": "333de30",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xingchen",
-      "sha": "878e3de",
+      "sha": "a04b855",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-chiyu",
-      "sha": "d075b97",
+      "sha": "3e9a6b6",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-shian",
-      "sha": "ec46b00",
+      "sha": "1c95f8a",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-haiyi",
-      "sha": "cb55385",
+      "sha": "d19ecf3",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cangqiong",
-      "sha": "b44779a",
+      "sha": "214cd12",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-xinhua",
-      "sha": "6e651d8",
+      "sha": "71b9fda",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-others",
-      "sha": "3fd1438",
+      "sha": "ee0d484",
       "entries": 0,
       "featured": 0
     },
     {
       "repo": "awesome-cvocaloid-general",
-      "sha": "b25fef3",
-      "entries": 35,
+      "sha": "e54d1ce",
+      "entries": 36,
       "featured": 0
     }
   ],
@@ -2015,6 +2015,31 @@
       "subrepo": "awesome-luotianyi"
     },
     {
+      "id": 1515304590,
+      "full_name": "linyuye/luotianyi-live2d",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "洛天依非官方同人 Live2D 模型 · 双发型、表情包、离线预览与构建代码 · 角色素材仅限非商业使用",
+      "stars": 0,
+      "language": "C++",
+      "pushed_at": "2026-12-29T01:17:05Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-29",
+      "source": "manual",
+      "evidence": [
+        "README: 洛天依非官方同人 Live2D 模型（双发型、表情包、离线预览）"
+      ],
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "theme-skin",
+        "sticker"
+      ],
+      "subrepo": "awesome-luotianyi",
+      "character": "luotianyi"
+    },
+    {
       "id": 1263775584,
       "full_name": "lishu620/luotianyi-wiki",
       "aliases": [],
@@ -3164,6 +3189,30 @@
         "voicebank"
       ],
       "subrepo": "awesome-cvocaloid-general"
+    },
+    {
+      "id": 1510217591,
+      "full_name": "kun14s/Conts-VSinger",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "开放、结构化、可机读的 VSinger 曲目资料库：按成员/曲目组织 JSON 与歌词",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-28T15:16:15Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-29",
+      "source": "manual",
+      "evidence": [
+        "README: 开放、结构化、可机读的 VSinger 曲目资料库（成员/曲目 JSON + 歌词）"
+      ],
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "music"
+      ],
+      "subrepo": "awesome-cvocaloid-general",
+      "character": "general"
     },
     {
       "id": 468213689,
