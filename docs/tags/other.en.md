@@ -2,7 +2,7 @@
 
 ← [Back to tag index](../TAGS.en.md)
 
-1. [LazyCreeper/LuoTianyi](https://github.com/LazyCreeper/LuoTianyi) `★32 · CSS · tags: Theme & Skin, Other` — 该主题基于宝塔Linux面板 8.0.4 制作。
+1. [LazyCreeper/LuoTianyi](https://github.com/LazyCreeper/LuoTianyi) `★33 · CSS · tags: Theme & Skin, Other` — 该主题基于宝塔Linux面板 8.0.4 制作。
 2. [1a57danc3/chrome-luotianyi-theme](https://github.com/1a57danc3/chrome-luotianyi-theme) `★13 · tags: Theme & Skin, Other` — Chrome 擴展商店的舊版本不再更新, 我也想上傳到官方平臺， 可惜註冊費用太貴算了。。。
 3. [mcxianyujun/luo-tianyi-piano](https://github.com/mcxianyujun/luo-tianyi-piano) `★4 · JavaScript · tags: Audio & Assets, Other` — 中文 洛天依-midi-钢琴 / English luo-tianyi-midi-piano
 4. [Aoi-Karlin/Luo_Tianyi_v6Accel](https://github.com/Aoi-Karlin/Luo_Tianyi_v6Accel) `★2 · tags: Live2D, Other` — 本仓库存储来自Azured的第六版洛天依人设。请自行取用。

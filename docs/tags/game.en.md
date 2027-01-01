@@ -2,7 +2,7 @@
 
 ← [Back to tag index](../TAGS.en.md)
 
-1. [include-xb/LuoPulse_Adornment](https://github.com/include-xb/LuoPulse_Adornment) `★14 · GDScript · tags: Game & Mod, Audio & Assets, Music, Game` — 中文虚拟歌手同人音乐游戏（Godot），曲目含洛天依作品
+1. [include-xb/LuoPulse_Adornment](https://github.com/include-xb/LuoPulse_Adornment) `★15 · GDScript · tags: Game & Mod, Audio & Assets, Music, Game` — 中文虚拟歌手同人音乐游戏（Godot），曲目含洛天依作品
 2. [LonakoBc/luo-yi-ba](https://github.com/LonakoBc/luo-yi-ba) `★6 · JavaScript · tags: Game & Mod, Audio & Assets, Web, Music, Game` — 洛一把：洛天依等 14 位歌姬的猜歌网页游戏，540 首曲库，含多人联机与曲目喜好表
 3. [jinyiwei2012/ar-tianyi](https://github.com/jinyiwei2012/ar-tianyi) `★2 · C# · tags: Live2D, Game` — 洛天依 AR：把 Live2D 角色实时放入真实环境的 Android AR 应用（Unity 6 + ARCore）
 4. [Sakaki773/Vsinger_reversi](https://github.com/Sakaki773/Vsinger_reversi) `★1 · Python · tags: Theme & Skin, Game & Mod, Game` — 洛天依与言和主题的翻转棋小游戏
